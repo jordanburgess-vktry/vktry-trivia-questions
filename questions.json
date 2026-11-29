@@ -15550,7 +15550,119 @@
       "hint": "His biggest hit sampled the bassline from Queen and David Bowie's 'Under Pressure.'",
       "difficulty": 2,
       "id": 3415
+    },
+    {
+      "category": "Science",
+      "question": "What phenomenon causes the sky to appear red and orange at sunrise and sunset?",
+      "answer": "Rayleigh scattering",
+      "hint": "The same effect explains why the daytime sky is blue. Short wavelengths are scattered by tiny air molecules.",
+      "difficulty": 2,
+      "id": 3416
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What American author wrote the novel whose opening line is 'Call me Ishmael'?",
+      "answer": "Herman Melville",
+      "hint": "The book is a voyage in pursuit of a white whale that becomes an obsession.",
+      "difficulty": 2,
+      "id": 3417
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What animated Pixar film features an 11-year-old girl whose family moves to San Francisco, told through personified emotions including Joy, Sadness, and Anger?",
+      "answer": "Inside Out",
+      "hint": "Its 2024 sequel introduced a new emotion linked to teenage social anxiety.",
+      "difficulty": 2,
+      "id": 3418
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What Netflix series, set in a small Norwegian town, reimagines Norse mythology with teenagers and depicts a battle between gods and giants?",
+      "answer": "Ragnarok",
+      "hint": "Its protagonist discovers he may be a reincarnation of the thunder god.",
+      "difficulty": 3,
+      "id": 3419
+    },
+    {
+      "category": "Sports",
+      "question": "The Brewers and the Bucks both represent which Midwestern city?",
+      "answer": "Milwaukee",
+      "hint": "It's the largest city in Wisconsin.",
+      "difficulty": 2,
+      "id": 3420
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What fruit, native to Southeast Asia, is nicknamed the 'king of fruits' and is famous for its pungent smell, which has led to it being banned in many hotels and public transport systems?",
+      "answer": "Durian",
+      "hint": "Its outer shell is covered in sharp spikes and its smell has been compared to raw sewage by some and custard by others.",
+      "difficulty": 2,
+      "id": 3422
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the name of the cartilage structure in the throat that is commonly called the Adam's apple?",
+      "answer": "Laryngeal prominence (thyroid cartilage also accepted)",
+      "hint": "It's part of the voice box and is typically more visible in males after puberty.",
+      "difficulty": 3,
+      "id": 3423
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the name of the bone in the human body commonly called the collarbone?",
+      "answer": "Clavicle",
+      "hint": "It's one of the most commonly broken bones and connects the shoulder blade to the sternum.",
+      "difficulty": 2,
+      "id": 3424
+    },
+    {
+      "category": "Science",
+      "question": "What is the name of the cloud of gas and dust that surrounds the nucleus of a comet?",
+      "answer": "Coma",
+      "hint": "It's not to be confused with a medical term — this one glows as the comet approaches the sun.",
+      "difficulty": 3,
+      "id": 3425
+    },
+    {
+      "category": "History & Geography",
+      "question": "What Southeast Asian peninsula has Singapore just off its southern tip and is home to Kuala Lumpur?",
+      "answer": "Malay Peninsula",
+      "hint": "Thailand occupies its northern portion, and it separates the Strait of Malacca from the South China Sea.",
+      "difficulty": 2,
+      "id": 3426
+    },
+    {
+      "question": "Finish these lyrics: \"There's a club if you'd like to go, you could meet somebody who really...\"",
+      "answer": "loves you",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "The Smiths — How Soon Is Now",
+      "id": 3428
+    },
+    {
+      "question": "Finish these lyrics: \"But you and I, we've been through that, and this is not...\"",
+      "answer": "our fate",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Jimi Hendrix — All Along the Watchtower",
+      "id": 3435
+    },
+    {
+      "category": "Music",
+      "question": "Who originally performed 'Love Hurts' before Nazareth turned it into a 1975 hard rock ballad hit?",
+      "answer": "The Everly Brothers",
+      "hint": "The original was a gentler, country-flavored version from 1960",
+      "difficulty": 3,
+      "id": 3438
+    },
+    {
+      "category": "Music",
+      "question": "What country artist's real name is Harold Lloyd Jenkins, a rockabilly-turned-pop-country star who charted hits like 'It's Only Make Believe'?",
+      "answer": "Conway Twitty",
+      "hint": "He combined two town names — Conway, Arkansas and Twitty, Texas — for his stage name",
+      "difficulty": 3,
+      "id": 3439
     }
   ],
-  "updated": "2026-11-28T14:43:01Z"
+  "updated": "2026-11-29T14:43:51Z"
 }

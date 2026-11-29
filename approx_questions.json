@@ -1748,5 +1748,35 @@
     "question": "How many feet tall is the Willis Tower (formerly Sears Tower) in Chicago, including its antenna?",
     "answer": "1,730",
     "hint": "It was the world's tallest building when it was completed in 1973 and held that title for over two decades."
+  },
+  {
+    "question": "How many feet tall was Kingda Ka at Six Flags Great Adventure, which held the record as the world's tallest roller coaster until it closed in 2024?",
+    "answer": "456",
+    "hint": "It was taller than a 40-story building and was located in New Jersey."
+  },
+  {
+    "question": "How many career NBA championships did LeBron James win through the end of the 2023-24 season?",
+    "answer": "4",
+    "hint": "He won rings with three different franchises over his career."
+  },
+  {
+    "question": "What year did the construction of the Burj Khalifa in Dubai officially begin?",
+    "answer": "2004",
+    "hint": "It was completed in 2010, making it the world's tallest building."
+  },
+  {
+    "question": "How many worldwide box office dollars did The Passion of the Christ (2004) gross in its theatrical release?",
+    "answer": "612,000,000",
+    "hint": "It was produced on a relatively modest budget and became one of the highest-grossing R-rated films ever."
+  },
+  {
+    "question": "How many total episodes of 'The Wire' aired across all five seasons on HBO?",
+    "answer": "60",
+    "hint": "Each season focused on a different aspect of Baltimore society; the shortest, final season had 10 episodes."
+  },
+  {
+    "question": "How many career strikeouts did Greg Maddux accumulate in his MLB pitching career?",
+    "answer": "3,371",
+    "hint": "He was known more for precision than power, winning four consecutive Cy Young Awards in the 1990s."
   }
 ]
