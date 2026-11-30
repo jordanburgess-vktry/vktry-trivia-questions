@@ -15662,7 +15662,120 @@
       "hint": "He combined two town names — Conway, Arkansas and Twitty, Texas — for his stage name",
       "difficulty": 3,
       "id": 3439
+    },
+    {
+      "category": "History & Geography",
+      "question": "What short-lived conflict in 1969 lasted only about 100 hours and was triggered in part by a World Cup qualifying series between two Central American nations?",
+      "answer": "Football War (also accept Soccer War or Hundred Hours War)",
+      "hint": "The two countries involved were El Salvador and Honduras — the match was a flashpoint, not the root cause.",
+      "difficulty": 3,
+      "id": 3441
+    },
+    {
+      "category": "History & Geography",
+      "question": "What South American river carries roughly 20% of all the fresh water that flows into the world's oceans?",
+      "answer": "Amazon",
+      "hint": "It runs through the world's largest tropical rainforest and discharges into the Atlantic.",
+      "difficulty": 2,
+      "id": 3442
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What fashion trend name of 2022–23, fuelled by hype for a blockbuster movie about a famous doll, described an aesthetic celebrating bright pink maximalism and nostalgic femininity?",
+      "answer": "Barbiecore",
+      "hint": "It's a portmanteau of a doll's name and a suffix meaning a style or aesthetic.",
+      "difficulty": 2,
+      "id": 3443
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What John Grisham novel, his debut, introduced young lawyer Jake Brigance defending a client in the fictional Ford County, Mississippi?",
+      "answer": "A Time to Kill",
+      "hint": "It only became famous after his second book, The Firm, made him a household name.",
+      "difficulty": 3,
+      "id": 3445
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What sibling filmmaking duo made films including Fargo, No Country for Old Men, and True Grit?",
+      "answer": "Coen Brothers (Joel and Ethan Coen)",
+      "hint": "Their first names are Joel and Ethan, and they grew up in Minnesota.",
+      "difficulty": 2,
+      "id": 3447
+    },
+    {
+      "category": "Math",
+      "question": "If you wrote out all the whole numbers from one to one hundred and added them all up, what would the total be?",
+      "answer": "5050",
+      "hint": "A young Gauss reportedly solved this in seconds as a schoolboy — think about pairing numbers from opposite ends.",
+      "difficulty": 2,
+      "numeric_type": "exact",
+      "id": 3448
+    },
+    {
+      "category": "Sports",
+      "question": "In basketball, what term describes a jumper taken immediately on receiving a pass with no dribble — a specialty of snipers and stretch forwards?",
+      "answer": "Catch-and-shoot",
+      "hint": "It's the opposite of a pull-up jumper — the shooter's feet are set before the ball arrives.",
+      "difficulty": 2,
+      "id": 3450
+    },
+    {
+      "category": "Sports",
+      "question": "What running back for the San Francisco 49ers rushed for over 1,400 yards in the 2023 NFL regular season and was named Offensive Player of the Year?",
+      "answer": "Christian McCaffrey",
+      "hint": "He also led the league in touchdowns and was arguably the most versatile offensive player in football that season.",
+      "difficulty": 2,
+      "id": 3451
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "What does the 'P' in ZIP code stand for?",
+      "answer": "Plan",
+      "hint": "ZIP stands for Zone Improvement ___ — it was introduced by the US Postal Service in 1963.",
+      "difficulty": 3,
+      "id": 3454
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with W, what strip is fastened onto concertgoers or hospital patients to identify them?",
+      "answer": "Wristband",
+      "hint": "Security staff scan them at concerts, and nurses write your name on them in the ER.",
+      "difficulty": 2,
+      "id": 3455
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What film won Best Picture at the 2022 Oscars, following the only hearing member of a deaf family who discovers a passion for singing?",
+      "answer": "CODA",
+      "hint": "Its title is an acronym for 'Child of Deaf Adults' — it was an Apple TV+ film.",
+      "difficulty": 2,
+      "id": 3456
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Black Betty,' the 1977 hard rock hit that drew controversy for its lyrical content and reached the Top 20?",
+      "answer": "Ram Jam",
+      "hint": "One-hit wonder band whose name sounds like a casual phrase",
+      "difficulty": 2,
+      "id": 3468
+    },
+    {
+      "category": "Music",
+      "question": "What band released the album 'Emergency on Planet Earth' in 1993, a funk-influenced debut that hit number one in the UK?",
+      "answer": "Jamiroquai",
+      "hint": "The band's frontman is known for his eccentric hats and fluid dance moves",
+      "difficulty": 2,
+      "id": 3469
+    },
+    {
+      "category": "Music",
+      "question": "What band released the album 'Paul's Boutique' in 1989, a densely layered hip-hop record now regarded as a sampling masterpiece?",
+      "answer": "Beastie Boys",
+      "hint": "The album flopped commercially on release but is now considered ahead of its time",
+      "difficulty": 2,
+      "id": 3470
     }
   ],
-  "updated": "2026-11-29T14:43:51Z"
+  "updated": "2026-11-30T17:41:02Z"
 }
