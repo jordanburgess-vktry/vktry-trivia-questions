@@ -1783,5 +1783,15 @@
     "question": "What year did the Great Plague of Justinian begin, devastating the Byzantine Empire?",
     "answer": "541",
     "hint": "It happened roughly 800 years before the Black Death and during the reign of Emperor Justinian I."
+  },
+  {
+    "question": "How many career home runs did Babe Ruth hit in his MLB career?",
+    "answer": "714",
+    "hint": "He held the all-time record for decades until Hank Aaron surpassed him in 1974."
+  },
+  {
+    "question": "How many miles is it from London to Sydney, Australia, as the crow flies?",
+    "answer": "10,553",
+    "hint": "It's one of the longest possible flights on Earth — about halfway around the globe."
   }
 ]

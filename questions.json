@@ -15775,7 +15775,71 @@
       "hint": "The album flopped commercially on release but is now considered ahead of its time",
       "difficulty": 2,
       "id": 3470
+    },
+    {
+      "category": "History & Geography",
+      "question": "What 1914 assassination, carried out in a city now capital of Bosnia and Herzegovina, triggered the chain of events leading to World War I?",
+      "answer": "Assassination of Archduke Franz Ferdinand",
+      "hint": "The shooter was a Serbian nationalist named Gavrilo Princip, and the city was Sarajevo.",
+      "difficulty": 2,
+      "id": 3471
+    },
+    {
+      "category": "Math",
+      "question": "If you have a pizza cut into 8 equal slices and you eat 3, what percentage of the pizza remains?",
+      "answer": "62.5%",
+      "hint": "Five-eighths of the pizza is left — convert that fraction to a percentage.",
+      "difficulty": 2,
+      "id": 3473
+    },
+    {
+      "category": "Sports",
+      "question": "What Northern Irish golfer won the 2025 Masters to complete his career Grand Slam?",
+      "answer": "Rory McIlroy",
+      "hint": "He had won the other three majors by 2014 but waited over a decade for a green jacket.",
+      "difficulty": 2,
+      "id": 3475
+    },
+    {
+      "category": "Sports",
+      "question": "What baseball term describes a pitch that breaks sharply downward due to topspin, often called a '12-to-6' because of the direction it moves on a clock face?",
+      "answer": "Curveball",
+      "hint": "It's one of the classic breaking balls, contrasted with the slider which breaks more horizontally.",
+      "difficulty": 2,
+      "id": 3476
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the name for the bony structure behind your ear that you can feel as a hard bump — the same projection that connects to the muscles that turn your head?",
+      "answer": "Mastoid process",
+      "hint": "It's part of the temporal bone, and surgeons sometimes drill into it to treat inner ear infections.",
+      "difficulty": 3,
+      "id": 3481
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What large African bird, known for not actually burying its head in the sand, is the fastest-running bird on Earth?",
+      "answer": "Ostrich",
+      "hint": "It can sustain speeds of about 30 mph and sprint up to 45 mph, using its wings for balance.",
+      "difficulty": 2,
+      "id": 3482
+    },
+    {
+      "category": "Arts & Style",
+      "question": "Starting with V, what word refers to a musician or performer who displays dazzling technical skill, often used to describe a concert soloist?",
+      "answer": "Virtuoso",
+      "hint": "You'd use this word to describe someone whose playing makes other musicians' jaws drop.",
+      "difficulty": 2,
+      "id": 3483
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What Paris fashion house is known for its interlocking double-C logo and the iconic No. 5 perfume?",
+      "answer": "Chanel",
+      "hint": "Its founder's first name was Gabrielle, though the world knew her by a shorter nickname.",
+      "difficulty": 2,
+      "id": 3484
     }
   ],
-  "updated": "2026-11-30T17:41:02Z"
+  "updated": "2026-12-02T00:39:12Z"
 }
