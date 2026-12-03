@@ -2894,67 +2894,11 @@
       "category": "Music"
     },
     {
-      "question": "Finish these lyrics: \"I'm just a kid and life is a...\"",
-      "answer": "Nightmare",
-      "hint": "Simple Plan — I'm Just a Kid",
-      "difficulty": 2,
-      "id": 1020,
-      "category": "Music"
-    },
-    {
-      "question": "Finish these lyrics: \"I'm a creep, I'm a...\"",
-      "answer": "Weirdo",
-      "hint": "Radiohead — Creep",
-      "difficulty": 2,
-      "id": 1029,
-      "category": "Music"
-    },
-    {
       "question": "Finish these lyrics: \"Say you'll remember me standing in a nice dress staring at the sunset, babe, red lips and...\"",
       "answer": "Rosy cheeks",
       "hint": "Taylor Swift — Wildest Dreams",
       "difficulty": 2,
       "id": 1036,
-      "category": "Music"
-    },
-    {
-      "question": "Finish these lyrics: \"Take me to church, I'll worship like a dog at the shrine of your...\"",
-      "answer": "Lies",
-      "hint": "Hozier — Take Me to Church",
-      "difficulty": 2,
-      "id": 1041,
-      "category": "Music"
-    },
-    {
-      "question": "Finish these lyrics: \"Lights go out and I can't be saved, tides that I tried to...\"",
-      "answer": "Swim against",
-      "hint": "Coldplay — Clocks",
-      "difficulty": 2,
-      "id": 1046,
-      "category": "Music"
-    },
-    {
-      "question": "Finish these lyrics: \"Where it's at! I got two turntables and a...\"",
-      "answer": "Microphone",
-      "hint": "Beck — Where It's At",
-      "difficulty": 2,
-      "id": 1047,
-      "category": "Music"
-    },
-    {
-      "question": "Finish these lyrics: \"And I need you now tonight, and I need you more than...\"",
-      "answer": "Ever",
-      "hint": "Bonnie Tyler — Total Eclipse of the Heart",
-      "difficulty": 2,
-      "id": 1048,
-      "category": "Music"
-    },
-    {
-      "question": "Finish these lyrics: \"Under pressure pushing down on me, pressing down on...\"",
-      "answer": "You",
-      "hint": "Queen & David Bowie — Under Pressure",
-      "difficulty": 2,
-      "id": 1052,
       "category": "Music"
     },
     {
@@ -3938,238 +3882,6 @@
       "category": "Word Play",
       "open_ended": true,
       "hint": ""
-    },
-    {
-      "id": 1282,
-      "question": "Finish these lyrics: \"Can you tell a green field from a cold...\"",
-      "answer": "steel rail?",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Pink Floyd — Wish You Were Here"
-    },
-    {
-      "id": 1283,
-      "question": "Finish these lyrics: \"No more will my green sea go turn a...\"",
-      "answer": "deeper blue",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Rolling Stones — Paint It Black"
-    },
-    {
-      "id": 1284,
-      "question": "Finish these lyrics: \"Like a heartbeat drives...\"",
-      "answer": "you mad",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Fleetwood Mac — Dreams"
-    },
-    {
-      "id": 1285,
-      "question": "Finish these lyrics: \"His brain is squirmin' like...\"",
-      "answer": "a toad",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "The Doors — Riders on the Storm"
-    },
-    {
-      "id": 1286,
-      "question": "Finish these lyrics: \"Smoke on the water, fire in...\"",
-      "answer": "the sky",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Deep Purple — Smoke on the Water"
-    },
-    {
-      "id": 1287,
-      "question": "Finish these lyrics: \"Tell my wife I love her very much...\"",
-      "answer": "she knows",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "David Bowie — Space Oddity"
-    },
-    {
-      "id": 1288,
-      "question": "Finish these lyrics: \"I dream at night I can only see...\"",
-      "answer": "your face",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Police — Every Breath You Take"
-    },
-    {
-      "id": 1289,
-      "question": "Finish these lyrics: \"I wanna glide down...\"",
-      "answer": "over Mulholland",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Tom Petty — Free Fallin'"
-    },
-    {
-      "id": 1290,
-      "question": "Finish these lyrics: \"Silver horses run down moonbeams in your...\"",
-      "answer": "dark eyes",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Cream — White Room"
-    },
-    {
-      "id": 1291,
-      "question": "Finish these lyrics: \"Sittin' on the dock of...\"",
-      "answer": "the bay",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Otis Redding — Sittin' on the Dock of the Bay"
-    },
-    {
-      "id": 1292,
-      "question": "Finish these lyrics: \"Woah Woman, oh woman, don't treat me...\"",
-      "answer": "so mean",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Ray Charles — Hit the Road Jack"
-    },
-    {
-      "id": 1293,
-      "question": "Finish these lyrics: \"I just might have a problem that...\"",
-      "answer": "you'll understand",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bill Withers — Lean on Me"
-    },
-    {
-      "id": 1294,
-      "question": "Finish these lyrics: \"And do not obey - you must have...\"",
-      "answer": "your say",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Curtis Mayfield — Move On Up"
-    },
-    {
-      "id": 1295,
-      "question": "Finish these lyrics: \"I bet there's rich folks eating in a fancy...\"",
-      "answer": "dining car",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Johnny Cash — Folsom Prison Blues"
-    },
-    {
-      "id": 1296,
-      "question": "Finish these lyrics: \"Like a band of gypsies we go down...\"",
-      "answer": "the highway",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Willie Nelson — On the Road Again"
-    },
-    {
-      "id": 1297,
-      "question": "Finish these lyrics: \"My Mama seemed to know what lay...\"",
-      "answer": "in store",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Merle Haggard — Mama Tried"
-    },
-    {
-      "id": 1298,
-      "question": "Finish these lyrics: \"I'm crazy, crazy for feeling...\"",
-      "answer": "so blue",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Patsy Cline — Crazy"
-    },
-    {
-      "id": 1299,
-      "question": "Finish these lyrics: \"When my eyes were stabbed by the flash of a...\"",
-      "answer": "neon light",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Simon and Garfunkel — The Sound of Silence"
-    },
-    {
-      "id": 1300,
-      "question": "Finish these lyrics: \"But if I did, well really, what's it...\"",
-      "answer": "to you?",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Leonard Cohen — Hallelujah"
-    },
-    {
-      "id": 1301,
-      "question": "Finish these lyrics: \"By the hand of...\"",
-      "answer": "the Almighty",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Marley — Redemption Song"
-    },
-    {
-      "id": 1302,
-      "question": "Finish these lyrics: \"And he was taken from Africa, brought...\"",
-      "answer": "to America",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Bob Marley — Buffalo Soldier"
-    },
-    {
-      "id": 1303,
-      "question": "Finish these lyrics: \"Let me see what spring is like on Jupiter...\"",
-      "answer": "and Mars",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Frank Sinatra — Fly Me to the Moon"
-    },
-    {
-      "id": 1304,
-      "question": "Finish these lyrics: \"And I think to myself, what a...\"",
-      "answer": "wonderful world",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Louis Armstrong — What a Wonderful World"
-    },
-    {
-      "id": 1305,
-      "question": "Finish these lyrics: \"Wipe your feet really good on the...\"",
-      "answer": "rhythm rug",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "A Tribe Called Quest — Can I Kick It"
-    },
-    {
-      "id": 1306,
-      "question": "Finish these lyrics: \"Baby girl, respect is just...\"",
-      "answer": "a minimum",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Lauryn Hill — Doo Wop (That Thing)"
-    },
-    {
-      "id": 1307,
-      "question": "Finish these lyrics: \"But I think you're moving...\"",
-      "answer": "too fast",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "TLC — Waterfalls"
-    },
-    {
-      "id": 1308,
-      "question": "Finish these lyrics: \"The choice is yours, don't...\"",
-      "answer": "be late",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Nirvana — Come as You Are"
-    },
-    {
-      "id": 1309,
-      "question": "Finish these lyrics: \"Karma Police, I've given all I can, it's...\"",
-      "answer": "not enough",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Radiohead — Karma Police"
-    },
-    {
-      "id": 1310,
-      "question": "Finish these lyrics: \"No one sings like...\"",
-      "answer": "you anymore",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Soundgarden — Black Hole Sun"
     },
     {
       "id": 1311,
@@ -5538,22 +5250,6 @@
       "category": "Music"
     },
     {
-      "id": 1515,
-      "question": "What artist’s debut album was called \"Ready to Die\"?",
-      "answer": "The Notorious B.I.G.",
-      "hint": "Brooklyn rapper, also known as Biggie Smalls",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
-      "id": 1516,
-      "question": "Who originally performed \"Hallelujah\" before it was covered by Jeff Buckley?",
-      "answer": "Leonard Cohen",
-      "hint": "Canadian poet and singer-songwriter",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
       "id": 1517,
       "question": "Which artist released the 2016 album \"Blonde\", whose cover art spells the title without the final E?",
       "answer": "Frank Ocean",
@@ -5570,34 +5266,10 @@
       "category": "Music"
     },
     {
-      "id": 1520,
-      "question": "What artist had a number-one hit with \"Royals\" at age 16?",
-      "answer": "Lorde",
-      "hint": "She’s from New Zealand",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
-      "id": 1521,
-      "question": "Which rock band’s albums include \"Nevermind\" and \"In Utero\"?",
-      "answer": "Nirvana",
-      "hint": "Fronted by Kurt Cobain",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
       "id": 1522,
       "question": "Who sang \"A Thousand Miles,\" known for its piano riff featured in White Chicks?",
       "answer": "Vanessa Carlton",
       "hint": "Released in 2002, her biggest hit",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
-      "id": 1523,
-      "question": "What band had a 1997 hit called \"MMMBop\"?",
-      "answer": "Hanson",
-      "hint": "Three brothers from Tulsa, Oklahoma",
       "difficulty": 2,
       "category": "Music"
     },
@@ -5626,22 +5298,6 @@
       "category": "Music"
     },
     {
-      "id": 1527,
-      "question": "What British band released the album \"OK Computer\" in 1997?",
-      "answer": "Radiohead",
-      "hint": "Their lead singer is Thom Yorke",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
-      "id": 1528,
-      "question": "Who performed \"Bohemian Rhapsody\" — the song, not the movie?",
-      "answer": "Queen",
-      "hint": "Freddie Mercury was the vocalist",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
       "id": 1529,
       "question": "Which artist’s album \"Ctrl\" includes the songs \"Love Galore\" and \"The Weekend\"?",
       "answer": "SZA",
@@ -5650,82 +5306,10 @@
       "category": "Music"
     },
     {
-      "id": 1530,
-      "question": "What band featured brothers Noel and Liam Gallagher?",
-      "answer": "Oasis",
-      "hint": "Known for \"Wonderwall\" and \"Don’t Look Back in Anger\"",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
-      "id": 1532,
-      "question": "What band released the debut album \"Is This It\" in 2001, helping launch the garage rock revival?",
-      "answer": "The Strokes",
-      "hint": "New York City band fronted by Julian Casablancas",
-      "difficulty": 3,
-      "category": "Music"
-    },
-    {
-      "id": 1533,
-      "question": "Which artist’s concert film is called \"Stop Making Sense\"?",
-      "answer": "Talking Heads",
-      "hint": "David Byrne wore an oversized suit",
-      "difficulty": 3,
-      "category": "Music"
-    },
-    {
-      "id": 1534,
-      "question": "Who wrote and originally performed \"I Will Always Love You\" before Whitney Houston’s version?",
-      "answer": "Dolly Parton",
-      "hint": "Country legend and theme park owner",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
-      "id": 1535,
-      "question": "What band’s members included Flea, John Frusciante, and Anthony Kiedis?",
-      "answer": "Red Hot Chili Peppers",
-      "hint": "Known for \"Californication\" and \"Under the Bridge\"",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
       "id": 1536,
       "question": "Which rapper released \"To Pimp a Butterfly\" and \"good kid, m.A.A.d city\"?",
       "answer": "Kendrick Lamar",
       "hint": "From Compton, California",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
-      "id": 1537,
-      "question": "What singer recorded the original version of \"Tainted Love,\" later covered famously by Soft Cell?",
-      "answer": "Gloria Jones",
-      "hint": "The original was a 1964 Northern soul track",
-      "difficulty": 3,
-      "category": "Music"
-    },
-    {
-      "id": 1539,
-      "question": "What supergroup featured members of Soundgarden and Pearl Jam?",
-      "answer": "Temple of the Dog",
-      "hint": "Formed as a tribute to Andrew Wood of Mother Love Bone",
-      "difficulty": 3,
-      "category": "Music"
-    },
-    {
-      "id": 1541,
-      "question": "What garage rock duo did Jack and Meg form in Detroit in 1997?",
-      "answer": "The White Stripes",
-      "hint": "Known for \"Seven Nation Army\"",
-      "difficulty": 2,
-      "category": "Music"
-    },
-    {
-      "id": 1543,
-      "question": "What 1970s band was known for the album \"Rumours\" and internal romantic drama among its members?",
-      "answer": "Fleetwood Mac",
-      "hint": "Stevie Nicks and Lindsey Buckingham were a couple",
       "difficulty": 2,
       "category": "Music"
     },
@@ -5974,86 +5558,6 @@
       "id": 1583
     },
     {
-      "question": "Finish these lyrics: \"But if it wasn't for your misfortunes I'd be a...\"",
-      "answer": "heavenly person today",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "New Order — Blue Monday",
-      "id": 1587
-    },
-    {
-      "question": "Finish these lyrics: \"That someone so unforgettable thinks that I am...\"",
-      "answer": "unforgettable too",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Nat King Cole — Unforgettable",
-      "id": 1588
-    },
-    {
-      "question": "Finish these lyrics: \"You cry out in your sleep all my failings...\"",
-      "answer": "exposed",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Joy Division — Love Will Tear Us Apart",
-      "id": 1589
-    },
-    {
-      "question": "Finish these lyrics: \"Three little birds pitch by my...\"",
-      "answer": "doorstep",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Marley — Three Little Birds",
-      "id": 1591
-    },
-    {
-      "question": "Finish these lyrics: \"A walk on part in the war for a lead role in a...\"",
-      "answer": "cage",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Pink Floyd — Wish You Were Here",
-      "id": 1592
-    },
-    {
-      "question": "Finish these lyrics: \"He was turned to steel in the great magnetic...\"",
-      "answer": "field",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Black Sabbath — Iron Man",
-      "id": 1593
-    },
-    {
-      "question": "Finish these lyrics: \"In this great future you can't forget your...\"",
-      "answer": "past",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Marley — No Woman No Cry",
-      "id": 1595
-    },
-    {
-      "question": "Finish these lyrics: \"She broke your throne and she cut your...\"",
-      "answer": "hair",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Leonard Cohen — Hallelujah",
-      "id": 1596
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Fantasy' featuring Ol' Dirty Bastard in 1995?",
-      "answer": "Mariah Carey",
-      "hint": "This artist is known for her five-octave vocal range and Christmas dominance.",
-      "difficulty": 2,
-      "id": 1597
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Doolittle' in 1989, featuring the song 'Here Comes Your Man'?",
-      "answer": "Pixies",
-      "hint": "This Boston alternative rock band heavily influenced Nirvana's quiet-loud dynamic.",
-      "difficulty": 2,
-      "id": 1598
-    },
-    {
       "category": "Music",
       "question": "What artist's real name is Abel Tesfaye?",
       "answer": "The Weeknd",
@@ -6063,35 +5567,11 @@
     },
     {
       "category": "Music",
-      "question": "What band released the album 'Rid of Me' in 1993 and featured the track '50ft Queenie'?",
-      "answer": "PJ Harvey",
-      "hint": "This British artist, whose full name is Polly Jean Harvey, is known for raw, abrasive rock.",
-      "difficulty": 3,
-      "id": 1600
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Win Butler, Régine Chassagne, and Richard Reed Parry?",
-      "answer": "Arcade Fire",
-      "hint": "This Canadian indie rock collective released the album 'Funeral' in 2004.",
-      "difficulty": 2,
-      "id": 1601
-    },
-    {
-      "category": "Music",
       "question": "What artist's real name is Amala Ratna Zandile Dlamini?",
       "answer": "Doja Cat",
       "hint": "This Los Angeles-based artist broke through with 'Say So' and 'Kiss Me More'.",
       "difficulty": 2,
       "id": 1603
-    },
-    {
-      "category": "Music",
-      "question": "What artist released the album 'Either/Or' in 1997?",
-      "answer": "Elliott Smith",
-      "hint": "This Portland-based singer-songwriter is known for hushed, introspective acoustic folk tracks.",
-      "difficulty": 3,
-      "id": 1604
     },
     {
       "category": "Acronyms & Terms",
@@ -6298,108 +5778,12 @@
       "id": 1645
     },
     {
-      "question": "Finish these lyrics: \"Is my timing that flawed? Our respect runs...\"",
-      "answer": "so dry",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Joy Division — Love Will Tear Us Apart",
-      "id": 1646
-    },
-    {
-      "question": "Finish these lyrics: \"Now my bitter hands cradle broken...\"",
-      "answer": "glass",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Pearl Jam — Black",
-      "id": 1647
-    },
-    {
-      "question": "Finish these lyrics: \"And the papers want to know whose shirts...\"",
-      "answer": "you wear",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "David Bowie — Space Oddity",
-      "id": 1648
-    },
-    {
-      "question": "Finish these lyrics: \"In my thoughts I have seen rings of smoke...\"",
-      "answer": "through the trees",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Led Zeppelin — Stairway to Heaven",
-      "id": 1649
-    },
-    {
-      "question": "Finish these lyrics: \"The radio reminds me of my home...\"",
-      "answer": "far away",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "John Denver — Take Me Home Country Roads",
-      "id": 1650
-    },
-    {
-      "question": "Finish these lyrics: \"How long shall they kill our prophets while we...\"",
-      "answer": "stand aside",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Bob Marley — Redemption Song",
-      "id": 1651
-    },
-    {
-      "question": "Finish these lyrics: \"Suzanne the plans they made put an end...\"",
-      "answer": "to you",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "James Taylor — Fire and Rain",
-      "id": 1653
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Closing Time,' a 1998 alternative rock hit that became a staple of bar countdowns everywhere?",
-      "answer": "Semisonic",
-      "hint": "The band is from Minneapolis and the song's writer later revealed it was actually about the birth of his daughter.",
-      "difficulty": 2,
-      "id": 1656
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Isaac Brock, Jeremiah Green, and Eric Judy?",
-      "answer": "Modest Mouse",
-      "hint": "This indie rock band broke into mainstream radio with 'Float On' in 2004.",
-      "difficulty": 2,
-      "id": 1657
-    },
-    {
       "category": "Music",
       "question": "What artist's real name is Belcalis Marlenis Almánzar?",
       "answer": "Cardi B",
       "hint": "She rose to fame on a reality TV show before becoming one of the best-selling female rappers of all time.",
       "difficulty": 2,
       "id": 1658
-    },
-    {
-      "category": "Music",
-      "question": "Who originally performed 'Respect' before Aretha Franklin's iconic 1967 version?",
-      "answer": "Otis Redding",
-      "hint": "He wrote and recorded the song in 1965 — Franklin famously flipped the perspective of the lyrics.",
-      "difficulty": 2,
-      "id": 1659
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Dummy' in 1994, a landmark of trip-hop featuring the song 'Sour Times'?",
-      "answer": "Portishead",
-      "hint": "The band is named after a small town in Somerset, England.",
-      "difficulty": 3,
-      "id": 1660
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Mezzanine' in 1998, which included the track 'Teardrop' later used as the House MD theme?",
-      "answer": "Massive Attack",
-      "hint": "This Bristol-based group is considered one of the founding acts of the trip-hop genre.",
-      "difficulty": 3,
-      "id": 1662
     },
     {
       "category": "Science",
@@ -6596,102 +5980,6 @@
       "id": 1700
     },
     {
-      "question": "Finish these lyrics: \"He got monkey finger he shoot...\"",
-      "answer": "coca-cola",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "The Beatles — Come Together",
-      "id": 1702
-    },
-    {
-      "question": "Finish these lyrics: \"Crazy for thinking that my love could...\"",
-      "answer": "hold you",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Patsy Cline — Crazy",
-      "id": 1703
-    },
-    {
-      "question": "Finish these lyrics: \"Her mind is Tiffany-twisted, she got the...\"",
-      "answer": "Mercedes Benz",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Eagles — Hotel California",
-      "id": 1704
-    },
-    {
-      "question": "Finish these lyrics: \"I turned my collar to the cold and...\"",
-      "answer": "damp",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Simon and Garfunkel — The Sound of Silence",
-      "id": 1705
-    },
-    {
-      "question": "Finish these lyrics: \"Your voice is soft like...\"",
-      "answer": "summer rain",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Dolly Parton — Jolene",
-      "id": 1706
-    },
-    {
-      "question": "Finish these lyrics: \"And this old world is a new world and a...\"",
-      "answer": "bold world",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Nina Simone — Feeling Good",
-      "id": 1707
-    },
-    {
-      "question": "Finish these lyrics: \"All I'm askin' in return honey is to give me my...\"",
-      "answer": "propers",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Aretha Franklin — Respect",
-      "id": 1708
-    },
-    {
-      "question": "Finish these lyrics: \"But till that morning there's a nothin' can harm you with daddy and mammy...\"",
-      "answer": "standin' by",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Ella Fitzgerald — Summertime",
-      "id": 1709
-    },
-    {
-      "question": "Finish these lyrics: \"How many ears must one man have before he can hear...\"",
-      "answer": "people cry",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Dylan — Blowin in the Wind",
-      "id": 1710
-    },
-    {
-      "question": "Finish these lyrics: \"If you know your history then you would know where...\"",
-      "answer": "you coming from",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Marley — Buffalo Soldier",
-      "id": 1711
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Black Hole Sun,' a 1994 grunge-era hit with a surreal music video?",
-      "answer": "Soundgarden",
-      "hint": "The band was fronted by Chris Cornell",
-      "difficulty": 2,
-      "id": 1712
-    },
-    {
-      "category": "Music",
-      "question": "What artist released the album 'Odelay' in 1996, blending hip-hop, folk, and experimental rock?",
-      "answer": "Beck",
-      "hint": "The artist is known for the single 'Where It's At'",
-      "difficulty": 2,
-      "id": 1713
-    },
-    {
       "category": "Music",
       "question": "What artist's real name is Tramar Lacel Dillard?",
       "answer": "Flo Rida",
@@ -6701,35 +5989,11 @@
     },
     {
       "category": "Music",
-      "question": "Who originally performed 'I Love Rock and Roll' before Joan Jett's iconic 1982 version?",
-      "answer": "The Arrows",
-      "hint": "This British glam rock band recorded the original in 1975",
-      "difficulty": 3,
-      "id": 1716
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Foxbase Alpha' in 1991, a landmark of British indie-dance?",
-      "answer": "Saint Etienne",
-      "hint": "This UK act is named after a French football club",
-      "difficulty": 3,
-      "id": 1717
-    },
-    {
-      "category": "Music",
       "question": "Who performed the song 'Sk8er Boi,' a pop-punk hit from 2002?",
       "answer": "Avril Lavigne",
       "hint": "This Canadian artist's debut album was 'Let Go'",
       "difficulty": 2,
       "id": 1718
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Crooked Rain, Crooked Rain' in 1994, a defining record of 90s indie rock?",
-      "answer": "Pavement",
-      "hint": "This lo-fi band was fronted by Stephen Malkmus",
-      "difficulty": 3,
-      "id": 1719
     },
     {
       "category": "Music",
@@ -6917,110 +6181,6 @@
       "hint": "He threw seven no-hitters and pitched until he was 46 years old",
       "difficulty": 2,
       "id": 1750
-    },
-    {
-      "question": "Finish these lyrics: \"I found a thrill to press my cheek to, a thrill that I have...\"",
-      "answer": "never known",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Etta James — At Last",
-      "id": 1752
-    },
-    {
-      "question": "Finish these lyrics: \"I was swimmin' in the Caribbean, animals were hiding behind...\"",
-      "answer": "the rock",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Pixies — Where Is My Mind",
-      "id": 1753
-    },
-    {
-      "question": "Finish these lyrics: \"Times are gone for honest men, and sometimes far too long for...\"",
-      "answer": "snakes",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Soundgarden — Black Hole Sun",
-      "id": 1755
-    },
-    {
-      "question": "Finish these lyrics: \"He talks about you in his sleep, there's nothing I can do to keep from crying when he calls...\"",
-      "answer": "your name",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Dolly Parton — Jolene",
-      "id": 1756
-    },
-    {
-      "question": "Finish these lyrics: \"'Member when he told you he was 'bout...\"",
-      "answer": "the Benjamins",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Lauryn Hill — Doo Wop That Thing",
-      "id": 1757
-    },
-    {
-      "question": "Finish these lyrics: \"I can't do what ten people tell me to do, so I guess I'll...\"",
-      "answer": "remain the same",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Otis Redding — Sittin On The Dock of the Bay",
-      "id": 1758
-    },
-    {
-      "question": "Finish these lyrics: \"Remember your dreams are your only schemes, so keep on...\"",
-      "answer": "pushing",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Curtis Mayfield — Move On Up",
-      "id": 1759
-    },
-    {
-      "question": "Finish these lyrics: \"Players only love you when they're...\"",
-      "answer": "playing",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Fleetwood Mac — Dreams",
-      "id": 1760
-    },
-    {
-      "question": "Finish these lyrics: \"All the vampires walkin' through the valley, move west down...\"",
-      "answer": "Ventura Boulevard",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Tom Petty — Free Fallin",
-      "id": 1761
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'One Week,' a 1998 rapid-fire rap-rock hit from a Canadian band?",
-      "answer": "Barenaked Ladies",
-      "hint": "The band is Canadian and their name is deliberately provocative for a group of fully clothed men.",
-      "difficulty": 2,
-      "id": 1762
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Rivers Cuomo, Patrick Wilson, and Brian Bell, and released a self-titled debut called the 'Blue Album'?",
-      "answer": "Weezer",
-      "hint": "The band's frontman is known for his thick-rimmed glasses and the follow-up 'Pinkerton' became a cult classic.",
-      "difficulty": 2,
-      "id": 1763
-    },
-    {
-      "category": "Music",
-      "question": "What electronic artist's real name is Richard David James, known for releasing deeply unsettling music videos alongside ambient and breakbeat tracks?",
-      "answer": "Aphex Twin",
-      "hint": "His 1994 album 'Selected Ambient Works Volume II' is considered a landmark of ambient music.",
-      "difficulty": 3,
-      "id": 1766
-    },
-    {
-      "category": "Music",
-      "question": "What hip-hop group released the album 'Midnight Marauders' in 1993, featuring the singles 'Award Tour' and 'Electric Relaxation'?",
-      "answer": "A Tribe Called Quest",
-      "hint": "The group was founded in Queens, New York, and featured Q-Tip and Phife Dawg as lead MCs.",
-      "difficulty": 2,
-      "id": 1768
     },
     {
       "category": "Science",
@@ -7230,102 +6390,6 @@
       "id": 1805
     },
     {
-      "question": "Finish these lyrics: \"You're talkin' a lot, but you're not sayin'...\"",
-      "answer": "anything",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Talking Heads — Psycho Killer",
-      "id": 1807
-    },
-    {
-      "question": "Finish these lyrics: \"Funky Claude was running in and out, pulling kids out the...\"",
-      "answer": "ground",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Deep Purple — Smoke on the Water",
-      "id": 1808
-    },
-    {
-      "question": "Finish these lyrics: \"He say 'One and one and one is three,' got to be good-looking 'cause he's so hard to...\"",
-      "answer": "see",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "The Beatles — Come Together",
-      "id": 1810
-    },
-    {
-      "question": "Finish these lyrics: \"I see friends shakin' hands, sayin' how do you do, they're really saying...\"",
-      "answer": "I love you",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Louis Armstrong — What a Wonderful World",
-      "id": 1812
-    },
-    {
-      "question": "Finish these lyrics: \"Come dowsed in mud, soaked in...\"",
-      "answer": "bleach",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Nirvana — Come as You Are",
-      "id": 1814
-    },
-    {
-      "question": "Finish these lyrics: \"Then we would cook cornmeal porridge, say, of which I'll share with...\"",
-      "answer": "you",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Bob Marley — No Woman No Cry",
-      "id": 1816
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Steal My Sunshine,' a breezy 1999 summer pop hit?",
-      "answer": "Len",
-      "hint": "The band is a Canadian duo, and the song samples 'More, More, More' by Andrea True Connection.",
-      "difficulty": 2,
-      "id": 1817
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Bernard Sumner, Peter Hook, and Stephen Morris, rising from the ashes of Joy Division?",
-      "answer": "New Order",
-      "hint": "They had a massive dance-rock crossover hit with 'Blue Monday' in 1983.",
-      "difficulty": 2,
-      "id": 1818
-    },
-    {
-      "category": "Music",
-      "question": "Who originally performed 'Nothing Compares 2 U' before Sinéad O'Connor's iconic 1990 version?",
-      "answer": "The Family",
-      "hint": "The song was written by Prince and first recorded by one of his side projects in 1985.",
-      "difficulty": 3,
-      "id": 1819
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Relationship of Command' in 2000, a landmark of post-hardcore?",
-      "answer": "At the Drive-In",
-      "hint": "The band later splintered into Mars Volta and Sparta, and reunited in 2012.",
-      "difficulty": 3,
-      "id": 1820
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Waterfalls,' a 1995 R&B hit with a music video featuring digital morphing effects?",
-      "answer": "TLC",
-      "hint": "The group was a trio from Atlanta whose members included Left Eye, T-Boz, and Chilli.",
-      "difficulty": 2,
-      "id": 1821
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Ignition (Remix),' a 2003 R&B party anthem that became far bigger than the original track?",
-      "answer": "R. Kelly",
-      "hint": "The song starts with the lyric 'Now usually I don't do this but...' and the original non-remix version appeared on the same album.",
-      "difficulty": 2,
-      "id": 1823
-    },
-    {
       "category": "Food & Drink",
       "question": "Ricotta, Mascarpone, and Burrata are all types of what?",
       "answer": "Italian cheese",
@@ -7449,116 +6513,12 @@
       "id": 1849
     },
     {
-      "question": "Finish these lyrics: \"Your smile is like a breath of...\"",
-      "answer": "spring",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Dolly Parton — Jolene",
-      "id": 1850
-    },
-    {
-      "question": "Finish these lyrics: \"You're the meanest old woman that I've...\"",
-      "answer": "ever seen",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Ray Charles — Hit the Road Jack",
-      "id": 1851
-    },
-    {
-      "question": "Finish these lyrics: \"Despite all my Sunday learning, towards the bad I kept on...\"",
-      "answer": "turning",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Merle Haggard — Mama Tried",
-      "id": 1853
-    },
-    {
-      "question": "Finish these lyrics: \"He buzzes like a fridge, he's like a...\"",
-      "answer": "detuned radio",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Radiohead — Karma Police",
-      "id": 1854
-    },
-    {
-      "question": "Finish these lyrics: \"Sleep in peace when day is...\"",
-      "answer": "done",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Nina Simone — Feeling Good",
-      "id": 1855
-    },
-    {
-      "question": "Finish these lyrics: \"I'll wait in this place where the shadows run from...\"",
-      "answer": "themselves",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Cream — White Room",
-      "id": 1856
-    },
-    {
-      "question": "Finish these lyrics: \"But please don't take it so badly, 'cause Lord knows I'm...\"",
-      "answer": "to blame",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Lynyrd Skynyrd — Free Bird",
-      "id": 1857
-    },
-    {
-      "question": "Finish these lyrics: \"I remember syrup sandwiches and...\"",
-      "answer": "crime allowances",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Kendrick Lamar — HUMBLE.",
-      "id": 1858
-    },
-    {
-      "question": "Finish these lyrics: \"They spit on me in my...\"",
-      "answer": "homeland",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Alice in Chains — Rooster",
-      "id": 1859
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Dave Grohl, Taylor Hawkins, and Nate Mendel?",
-      "answer": "Foo Fighters",
-      "hint": "Their debut album was largely recorded by just one member, who played almost every instrument himself.",
-      "difficulty": 2,
-      "id": 1860
-    },
-    {
-      "category": "Music",
-      "question": "Who originally performed 'Hound Dog' before Elvis Presley's iconic 1956 version?",
-      "answer": "Big Mama Thornton",
-      "hint": "This blues artist recorded the original in 1952, and it was written by Jerry Leiber and Mike Stoller.",
-      "difficulty": 3,
-      "id": 1861
-    },
-    {
       "category": "Music",
       "question": "What artist's real name is Faheem Rasheed Najm, a Grammy-winning R&B singer known for smooth vocals?",
       "answer": "T-Pain",
       "hint": "This artist became synonymous with Auto-Tune in the mid-2000s and had a hit with 'Buy U a Drank'.",
       "difficulty": 3,
       "id": 1862
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Yankee Hotel Foxtrot' in 2002, a landmark of alternative country and indie rock?",
-      "answer": "Wilco",
-      "hint": "The album was famously streamed for free online after their label refused to release it.",
-      "difficulty": 3,
-      "id": 1863
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Torn,' the 1997 pop hit that many assume is the original but is actually a cover?",
-      "answer": "Natalie Imbruglia",
-      "hint": "This Australian singer's version was covered from an Ednaswap recording — but her take became the definitive one.",
-      "difficulty": 2,
-      "id": 1864
     },
     {
       "category": "Animals & the Body",
@@ -7690,92 +6650,12 @@
       "id": 1892
     },
     {
-      "question": "Finish these lyrics: \"Like a song of love that clings to me, how the thought of you...\"",
-      "answer": "does things to me",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Nat King Cole — Unforgettable",
-      "id": 1893
-    },
-    {
-      "question": "Finish these lyrics: \"From the moment I could talk, I was ordered to...\"",
-      "answer": "listen",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Cat Stevens — Father and Son",
-      "id": 1894
-    },
-    {
-      "question": "Finish these lyrics: \"Into the steeple of beautiful people, where there's only...\"",
-      "answer": "one kind",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Curtis Mayfield — Move On Up",
-      "id": 1895
-    },
-    {
-      "question": "Finish these lyrics: \"Wond'ring what in the world...\"",
-      "answer": "did I do",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Patsy Cline — Crazy",
-      "id": 1896
-    },
-    {
-      "question": "Finish these lyrics: \"Another body laying cold in...\"",
-      "answer": "the gutter",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "TLC — Waterfalls",
-      "id": 1899
-    },
-    {
-      "question": "Finish these lyrics: \"When I have nothing to say, my lips are...\"",
-      "answer": "sealed",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Talking Heads — Psycho Killer",
-      "id": 1900
-    },
-    {
-      "question": "Finish these lyrics: \"Thirteen month old baby, broke the lookin'...\"",
-      "answer": "glass",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Stevie Wonder — Superstition",
-      "id": 1902
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Glycerine,' a brooding 1994 acoustic rock ballad released as a single from the album 'Sixteen Stone'?",
-      "answer": "Bush",
-      "hint": "The band is named after a region of London and was fronted by Gavin Rossdale.",
-      "difficulty": 2,
-      "id": 1903
-    },
-    {
       "category": "Music",
       "question": "What artist's real name is Clifford Joseph Harris Jr., known for hits like 'Whatever You Like' and 'Live Your Life'?",
       "answer": "T.I.",
       "hint": "This Atlanta-based rapper is often called the King of the South and founded Grand Hustle Records.",
       "difficulty": 2,
       "id": 1904
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Lust for Life,' a 1977 track co-written with David Bowie that was famously used in the opening of the film 'Trainspotting'?",
-      "answer": "Iggy Pop",
-      "hint": "This punk godfather recorded the song during his Berlin period and is known for wild, shirtless performances.",
-      "difficulty": 2,
-      "id": 1905
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Layne Staley, Jerry Cantrell, Mike Inez, and Sean Kinney?",
-      "answer": "Alice in Chains",
-      "hint": "This Seattle grunge band blended heavy metal with dark, harmonized vocals and released 'Dirt' in 1992.",
-      "difficulty": 2,
-      "id": 1906
     },
     {
       "category": "Music",
@@ -7908,110 +6788,6 @@
       "id": 1934
     },
     {
-      "question": "Finish these lyrics: \"When I hold you in my arms, my love won't do you...\"",
-      "answer": "no harm",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "James Brown — I Got You",
-      "id": 1935
-    },
-    {
-      "question": "Finish these lyrics: \"Dark and dusty, painted on...\"",
-      "answer": "the sky",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "John Denver — Take Me Home Country Roads",
-      "id": 1936
-    },
-    {
-      "question": "Finish these lyrics: \"No reason to get excited, the thief he...\"",
-      "answer": "kindly spoke",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Jimi Hendrix — All Along the Watchtower",
-      "id": 1937
-    },
-    {
-      "question": "Finish these lyrics: \"Daylight licked me into shape, I must have been asleep...\"",
-      "answer": "for days",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "The Cure — Just Like Heaven",
-      "id": 1940
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Megalomaniac,' the lead single from the 2004 album 'A Crow Left of the Murder...'?",
-      "answer": "Incubus",
-      "hint": "This California band also had hits with 'Dig' and 'Drive'",
-      "difficulty": 2,
-      "id": 1944
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Gord Downie, Rob Baker, and Gord Sinclair, becoming one of Canada's most beloved rock acts?",
-      "answer": "The Tragically Hip",
-      "hint": "After their frontman's terminal brain cancer diagnosis, the band played a nationally televised farewell concert in 2016; he died in 2017.",
-      "difficulty": 2,
-      "id": 1945
-    },
-    {
-      "category": "Music",
-      "question": "Who originally performed 'Girls Just Want to Have Fun' before Cyndi Lauper's iconic 1983 version?",
-      "answer": "Robert Hazard",
-      "hint": "A Philadelphia-based rock musician wrote and recorded it in 1979 as a male-perspective song",
-      "difficulty": 3,
-      "id": 1946
-    },
-    {
-      "category": "Music",
-      "question": "What artist's real name is William Jonathan Drayton Jr., known for a high-top fade and a clock necklace?",
-      "answer": "Flavor Flav",
-      "hint": "This rapper is the hype man and co-frontman of a groundbreaking political hip-hop group",
-      "difficulty": 2,
-      "id": 1947
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'August and Everything After' in 1993, featuring the melancholic hit 'Mr. Jones'?",
-      "answer": "Counting Crows",
-      "hint": "Their lead singer is known for his distinctive dreadlocks and the song is about wanting to be famous",
-      "difficulty": 2,
-      "id": 1948
-    },
-    {
-      "category": "Music",
-      "question": "What electronic duo featured members Guy-Manuel de Homem-Christo and Thomas Bangalter, always appearing in public wearing robot helmets?",
-      "answer": "Daft Punk",
-      "hint": "This French duo released 'Random Access Memories' in 2013 and announced their split in 2021",
-      "difficulty": 2,
-      "id": 1949
-    },
-    {
-      "category": "Music",
-      "question": "What artist released the album 'Maxinquaye' in 1995, a genre-defining trip-hop record featuring the single 'Glory Box'?",
-      "answer": "Tricky",
-      "hint": "This Bristol-born solo artist was formerly associated with Massive Attack before launching his own career",
-      "difficulty": 3,
-      "id": 1950
-    },
-    {
-      "category": "Music",
-      "question": "What country artist's real name is Eilleen Regina Edwards, a Canadian singer who became one of the best-selling country artists of all time?",
-      "answer": "Shania Twain",
-      "hint": "She had massive crossover hits with 'Man! I Feel Like a Woman!' and 'That Don't Impress Me Much'",
-      "difficulty": 2,
-      "id": 1951
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members D. Boon, Mike Watt, and George Hurley, and were pioneers of the early 1980s hardcore punk and post-punk scene in Los Angeles?",
-      "answer": "Minutemen",
-      "hint": "Their 1984 double album 'Double Nickels on the Dime' is regarded as one of the greatest punk records ever made",
-      "difficulty": 3,
-      "id": 1952
-    },
-    {
       "category": "Pop Culture",
       "question": "Which celebrity entrepreneur founded a company called 'Goop' that sells wellness products and lifestyle advice?",
       "answer": "Gwyneth Paltrow",
@@ -8125,60 +6901,12 @@
       "id": 1972
     },
     {
-      "question": "Finish these lyrics: \"If you love him oh be proud of him, 'cause after all he's just...\"",
-      "answer": "a man",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Tammy Wynette — Stand by Your Man",
-      "id": 1974
-    },
-    {
-      "question": "Finish these lyrics: \"Outside in the cold distance, a wild cat did...\"",
-      "answer": "growl",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Jimi Hendrix — All Along the Watchtower",
-      "id": 1975
-    },
-    {
-      "question": "Finish these lyrics: \"Vows are spoken to be broken, feelings are intense, words are...\"",
-      "answer": "trivial",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Depeche Mode — Enjoy the Silence",
-      "id": 1977
-    },
-    {
-      "question": "Finish these lyrics: \"I never wanted to be your weekend...\"",
-      "answer": "lover",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Prince — Purple Rain",
-      "id": 1980
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Peaches,' a deliberately crude 1996 alt-rock track built around a single repeated riff?",
-      "answer": "The Presidents of the United States of America",
-      "hint": "Their other big hit was 'Lump'",
-      "difficulty": 2,
-      "id": 1981
-    },
-    {
       "category": "Music",
       "question": "What artist's real name is Armando Christian Pérez, a Miami-born rapper known for energetic club anthems?",
       "answer": "Pitbull",
       "hint": "His nickname is 'Mr. 305' and later 'Mr. Worldwide'",
       "difficulty": 2,
       "id": 1982
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'In the Aeroplane Over the Sea' in 1998, a beloved cult classic of indie folk?",
-      "answer": "Neutral Milk Hotel",
-      "hint": "The album is largely inspired by the diary of Anne Frank",
-      "difficulty": 2,
-      "id": 1984
     },
     {
       "category": "Food & Drink",
@@ -8334,30 +7062,6 @@
       "id": 2012
     },
     {
-      "category": "Music",
-      "question": "Who performed the song 'Cannonball,' a 1993 alt-rock single built around a distinctive bassline and hushed-to-explosive dynamics?",
-      "answer": "The Breeders",
-      "hint": "The band was co-founded by Kim Deal, also known for her role in the Pixies.",
-      "difficulty": 2,
-      "id": 2013
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Regulate,' a 1994 G-funk duet built around a sample from Michael McDonald's 'I Keep Forgettin''?",
-      "answer": "Warren G and Nate Dogg",
-      "hint": "One of the two performers is Dr. Dre's stepbrother.",
-      "difficulty": 2,
-      "id": 2015
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Souvlaki' in 1993, a defining shoegaze record with contributions from Brian Eno?",
-      "answer": "Slowdive",
-      "hint": "This Reading, England band was critically dismissed on release but later revered as one of shoegaze's finest acts.",
-      "difficulty": 3,
-      "id": 2016
-    },
-    {
       "category": "History & Geography",
       "question": "If the Eiffel Tower represents Paris, which city does the CN Tower represent?",
       "answer": "Toronto",
@@ -8461,78 +7165,6 @@
       "difficulty": 3,
       "numeric_type": "exact",
       "id": 2042
-    },
-    {
-      "question": "Finish these lyrics: \"Half my life's in books, written...\"",
-      "answer": "pages",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Aerosmith — Dream On",
-      "id": 2044
-    },
-    {
-      "question": "Finish these lyrics: \"Silence like a cancer...\"",
-      "answer": "grows",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Simon and Garfunkel — The Sound of Silence",
-      "id": 2049
-    },
-    {
-      "question": "Finish these lyrics: \"The bright blessed days, the dark...\"",
-      "answer": "sacred nights",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Louis Armstrong — What a Wonderful World",
-      "id": 2050
-    },
-    {
-      "question": "Finish these lyrics: \"Separate's always better when there's feelings...\"",
-      "answer": "involved",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "OutKast — Hey Ya",
-      "id": 2052
-    },
-    {
-      "question": "Finish these lyrics: \"Have no fear for atomic energy, cause none of them can stop...\"",
-      "answer": "the time",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Marley — Redemption Song",
-      "id": 2053
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Flagpole Sitta,' a 1997 alt-rock anthem with the opening line 'I had visions, I was in them'?",
-      "answer": "Harvey Danger",
-      "hint": "One-hit wonder from Seattle whose name sounds like it could be a person's name",
-      "difficulty": 2,
-      "id": 2054
-    },
-    {
-      "category": "Music",
-      "question": "What artist released the album 'Pink Moon' in 1972, a sparse acoustic record later famously used in a Volkswagen commercial?",
-      "answer": "Nick Drake",
-      "hint": "This British folk artist released only three albums before his death at age 26",
-      "difficulty": 2,
-      "id": 2056
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Cedric Bixler-Zavala and Omar Rodríguez-López, who formed after the breakup of a Texas post-hardcore group?",
-      "answer": "The Mars Volta",
-      "hint": "Their debut album 'De-Loused in the Comatorium' was a concept record produced by Rick Rubin",
-      "difficulty": 3,
-      "id": 2057
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Novocaine for the Soul,' the 1996 alt-rock hit from the album 'Beautiful Freak'?",
-      "answer": "Eels",
-      "hint": "This act is essentially one man, frontman Mark Oliver Everett, known as E",
-      "difficulty": 3,
-      "id": 2058
     },
     {
       "id": 2095,
@@ -8824,78 +7456,6 @@
       "id": 2078
     },
     {
-      "question": "Finish these lyrics: \"For you will still be here tomorrow, but your dreams...\"",
-      "answer": "may not",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Cat Stevens — Father and Son",
-      "id": 2081
-    },
-    {
-      "question": "Finish these lyrics: \"Karma police, arrest this man, he talks in...\"",
-      "answer": "maths",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Radiohead — Karma Police",
-      "id": 2082
-    },
-    {
-      "question": "Finish these lyrics: \"You are all I long for, all I worship and...\"",
-      "answer": "adore",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Frank Sinatra — Fly Me to the Moon",
-      "id": 2084
-    },
-    {
-      "question": "Finish these lyrics: \"All five horizons revolved around her soul, as the Earth to...\"",
-      "answer": "the Sun",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Pearl Jam — Black",
-      "id": 2087
-    },
-    {
-      "question": "Finish these lyrics: \"I'm like Scarface sniffin cocaine, holdin a M-16, see with the pen I'm...\"",
-      "answer": "extreme",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Nas — N.Y. State of Mind",
-      "id": 2089
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Shimmer,' a brooding 1997 post-grunge track that received heavy rock radio airplay?",
-      "answer": "Fuel",
-      "hint": "The band's name is a single common noun — something you put in a gas tank.",
-      "difficulty": 2,
-      "id": 2090
-    },
-    {
-      "category": "Music",
-      "question": "Who originally performed 'Piece of My Heart' before Janis Joplin's iconic 1968 version with Big Brother and the Holding Company?",
-      "answer": "Erma Franklin",
-      "hint": "The original singer shares a famous last name — she was the sister of a legendary soul queen.",
-      "difficulty": 3,
-      "id": 2091
-    },
-    {
-      "category": "Music",
-      "question": "What artist's real name is Mathangi Arulpragasam, a British-Sri Lankan musician known for blending global sounds with politically charged lyrics?",
-      "answer": "M.I.A.",
-      "hint": "Her stage name is a three-letter military abbreviation",
-      "difficulty": 2,
-      "id": 2092
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Bernard Butler, Brett Anderson, and Mat Osman, rising to prominence in the early 1990s UK Britpop scene?",
-      "answer": "Suede",
-      "hint": "The band is named after a soft type of leather — they had to go by 'The London Suede' in the US due to a naming dispute.",
-      "difficulty": 3,
-      "id": 2093
-    },
-    {
       "category": "Music",
       "question": "Who performed 'Crazy in Love,' the 2003 R&B smash that launched a solo superstar's career with a sample from the Chi-Lites' 'Are You My Woman'?",
       "answer": "Beyoncé",
@@ -9114,62 +7674,6 @@
       "id": 2154
     },
     {
-      "question": "Finish these lyrics: \"Picket lines and picket signs, don't punish me with...\"",
-      "answer": "brutality",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Marvin Gaye — What's Going On",
-      "id": 2155
-    },
-    {
-      "question": "Finish these lyrics: \"He say I know you, you know me, one thing I can tell you is...\"",
-      "answer": "you got to be free",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "The Beatles — Come Together",
-      "id": 2157
-    },
-    {
-      "question": "Finish these lyrics: \"When you ask 'em how much should we give, they only answer...\"",
-      "answer": "more, more, more",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Black Sabbath — Iron Man",
-      "id": 2161
-    },
-    {
-      "question": "Finish these lyrics: \"Consider this, the slip that brought me to my...\"",
-      "answer": "knees failed",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Deep Purple — Smoke on the Water",
-      "id": 2163
-    },
-    {
-      "category": "Music",
-      "question": "What artist's real name is O'Shea Jackson, a West Coast rapper turned actor who co-founded one of hip-hop's most influential groups?",
-      "answer": "Ice Cube",
-      "hint": "He was a core member of N.W.A before going solo.",
-      "difficulty": 2,
-      "id": 2165
-    },
-    {
-      "category": "Music",
-      "question": "Which Dublin-formed band released 'Six Degrees of Separation' as a single from their 2012 album '#3'?",
-      "answer": "The Script",
-      "hint": "This Irish band also had hits with 'Breakeven' and 'Hall of Fame.'",
-      "difficulty": 2,
-      "id": 2166
-    },
-    {
-      "category": "Music",
-      "question": "What artist's real name is Brian Joseph Burton, a producer known for work with The Black Keys and Adele and as half of Gnarls Barkley?",
-      "answer": "Danger Mouse",
-      "hint": "He first gained wide attention for the 'Grey Album,' which mashed up The Beatles and Jay-Z.",
-      "difficulty": 3,
-      "id": 2167
-    },
-    {
       "category": "Science",
       "question": "What element, symbol Sb, has a name that bears no resemblance to its chemical symbol, which comes from the Latin word 'stibium'?",
       "answer": "Antimony",
@@ -9371,86 +7875,6 @@
       "id": 2199
     },
     {
-      "question": "Finish these lyrics: \"My feet is my only carriage, so I've got to...\"",
-      "answer": "push on thru",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Marley — No Woman No Cry",
-      "id": 2200
-    },
-    {
-      "question": "Finish these lyrics: \"Gets a taste in my mouth as desperation...\"",
-      "answer": "takes hold",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Joy Division — Love Will Tear Us Apart",
-      "id": 2202
-    },
-    {
-      "question": "Finish these lyrics: \"Y'all know my steelo with or without...\"",
-      "answer": "the airplay",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Nas — N.Y. State of Mind",
-      "id": 2204
-    },
-    {
-      "question": "Finish these lyrics: \"I look around but it's you I can't...\"",
-      "answer": "replace",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Police — Every Breath You Take",
-      "id": 2205
-    },
-    {
-      "question": "Finish these lyrics: \"So let us not talk falsely now, the hour's...\"",
-      "answer": "getting late",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Jimi Hendrix — All Along the Watchtower",
-      "id": 2206
-    },
-    {
-      "question": "Finish these lyrics: \"Maybe then I'll fade away and not have to face...\"",
-      "answer": "the facts",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Rolling Stones — Paint It Black",
-      "id": 2207
-    },
-    {
-      "question": "Finish these lyrics: \"You could have your choice of men, but I could never...\"",
-      "answer": "love again",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Dolly Parton — Jolene",
-      "id": 2209
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Flavor of the Weak,' a 2001 pop-punk track about a girl with a questionable boyfriend?",
-      "answer": "American Hi-Fi",
-      "hint": "The band's name sounds like it could be a radio station format",
-      "difficulty": 2,
-      "id": 2210
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Emergency & I' in 1999, a cult favorite of indie and emo fans often cited as a career-defining record?",
-      "answer": "The Dismemberment Plan",
-      "hint": "This Washington D.C. band reunited in 2011 to widespread fan celebration",
-      "difficulty": 3,
-      "id": 2211
-    },
-    {
-      "category": "Music",
-      "question": "What Boston alternative band was formed by Kristin Hersh with her half-sister Tanya Donelly and later featured drummer David Narcizo?",
-      "answer": "Throwing Muses",
-      "hint": "This band was closely associated with 4AD Records and helped pave the way for the alternative rock boom of the early 1990s",
-      "difficulty": 3,
-      "id": 2212
-    },
-    {
       "category": "Pop Culture",
       "question": "What reality TV franchise, set in a villa, has contestants couple up to avoid elimination and famously launched a global cultural obsession starting with its UK version?",
       "answer": "Love Island",
@@ -9571,68 +7995,12 @@
       "id": 2236
     },
     {
-      "question": "Finish these lyrics: \"Hey farmer, farmer, put away the...\"",
-      "answer": "DDT now",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Joni Mitchell — Big Yellow Taxi",
-      "id": 2241
-    },
-    {
-      "question": "Finish these lyrics: \"It's only me who wants to wrap around your dreams, and have you any dreams...\"",
-      "answer": "you'd like to sell",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Fleetwood Mac — Dreams",
-      "id": 2242
-    },
-    {
-      "question": "Finish these lyrics: \"Thank god for mom and dad for sticking through together cause we don't know...\"",
-      "answer": "how",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "OutKast — Hey Ya",
-      "id": 2243
-    },
-    {
-      "question": "Finish these lyrics: \"Now that was the sin that did...\"",
-      "answer": "Jezebel in",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Lauryn Hill — Doo Wop That Thing",
-      "id": 2245
-    },
-    {
-      "question": "Finish these lyrics: \"Laughin at baseheads, tryin to sell some...\"",
-      "answer": "broken amps",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Nas — N.Y. State of Mind",
-      "id": 2246
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'The Freshmen,' a brooding 1997 alt-rock hit about guilt and loss?",
-      "answer": "The Verve Pipe",
-      "hint": "This Michigan band is often confused with the British band The Verve",
-      "difficulty": 2,
-      "id": 2247
-    },
-    {
       "category": "Music",
       "question": "What artist's real name is Tauheed Epps, a rapper known for his energetic delivery and trap anthems?",
       "answer": "2 Chainz",
       "hint": "He previously recorded under a different name as part of the duo Playaz Circle",
       "difficulty": 2,
       "id": 2248
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Come and Get Your Love,' a 1974 funk-rock track later introduced to a new generation through a 2014 blockbuster film's opening scene?",
-      "answer": "Redbone",
-      "hint": "This Native American rock band had their biggest hit with this groovy, feel-good single",
-      "difficulty": 3,
-      "id": 2250
     },
     {
       "category": "Science",
@@ -9814,100 +8182,12 @@
       "id": 2277
     },
     {
-      "question": "Finish these lyrics: \"Your head will collapse but there's nothing...\"",
-      "answer": "in it",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Pixies — Where Is My Mind",
-      "id": 2278
-    },
-    {
-      "question": "Finish these lyrics: \"If your knowledge were your wealth then it will be...\"",
-      "answer": "well earn",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Erykah Badu — On & On",
-      "id": 2279
-    },
-    {
-      "question": "Finish these lyrics: \"I am the son and the heir of a shyness that is...\"",
-      "answer": "criminally vulgar",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Smiths — How Soon Is Now",
-      "id": 2280
-    },
-    {
-      "question": "Finish these lyrics: \"You see, war is not the answer for only love can conquer...\"",
-      "answer": "hate",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Marvin Gaye — What's Going On",
-      "id": 2282
-    },
-    {
-      "question": "Finish these lyrics: \"I'm crazy for trying and crazy for crying and I'm crazy for...\"",
-      "answer": "loving you",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Patsy Cline — Crazy",
-      "id": 2284
-    },
-    {
-      "question": "Finish these lyrics: \"I feel so cold and I long for your...\"",
-      "answer": "embrace",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Police — Every Breath You Take",
-      "id": 2285
-    },
-    {
-      "question": "Finish these lyrics: \"For no one can fill those of your needs that you won't let...\"",
-      "answer": "show",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bill Withers — Lean on Me",
-      "id": 2286
-    },
-    {
-      "question": "Finish these lyrics: \"I grew up on the crime side, the New York...\"",
-      "answer": "Times side",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Wu-Tang Clan — C.R.E.A.M.",
-      "id": 2287
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Cantaloop (Flip Fantasia),' a 1993 jazz-rap track that sampled Herbie Hancock?",
-      "answer": "US3",
-      "hint": "The band's name is a play on the phrase 'us three'",
-      "difficulty": 3,
-      "id": 2288
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Turn on the Bright Lights' in 2002, a post-punk revival debut out of New York City?",
-      "answer": "Interpol",
-      "hint": "The band shares its name with an international law enforcement organization",
-      "difficulty": 2,
-      "id": 2289
-    },
-    {
       "category": "Music",
       "question": "What rapper and producer, known for elaborate music videos, has a stage name based on a nickname for her real first name, Melissa?",
       "answer": "Missy Elliott",
       "hint": "Her hits include 'Get Ur Freak On' and 'Work It'.",
       "difficulty": 2,
       "id": 2291
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Detachable Penis,' a deadpan 1992 alternative track that became an unlikely college radio hit?",
-      "answer": "King Missile",
-      "hint": "The band's name sounds like a royal weapon",
-      "difficulty": 3,
-      "id": 2292
     },
     {
       "category": "Science",
@@ -10069,54 +8349,6 @@
       "hint": "Uniform Resource ___ — it's the address that tells your browser where to find a page on the web.",
       "difficulty": 2,
       "id": 2319
-    },
-    {
-      "question": "Finish these lyrics: \"Junkie's in the alley with a...\"",
-      "answer": "baseball bat",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Grandmaster Flash — The Message",
-      "id": 2320
-    },
-    {
-      "question": "Finish these lyrics: \"Loving make you wet in between your...\"",
-      "answer": "thighs",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "D'Angelo — Untitled",
-      "id": 2321
-    },
-    {
-      "question": "Finish these lyrics: \"Please swallow your pride if I have things you need to...\"",
-      "answer": "borrow",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bill Withers — Lean on Me",
-      "id": 2323
-    },
-    {
-      "question": "Finish these lyrics: \"With a subway token and a dollar tucked inside my...\"",
-      "answer": "shoe",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Glen Campbell — Rhinestone Cowboy",
-      "id": 2327
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Shadowboxer,' a slow-burning R&B-influenced track from a 1996 debut album that announced a major piano-driven talent?",
-      "answer": "Fiona Apple",
-      "hint": "The album it appeared on was 'Tidal,' and its title is a boxing metaphor",
-      "difficulty": 2,
-      "id": 2330
-    },
-    {
-      "category": "Music",
-      "question": "What artist's real name is Dana Elaine Owens, a rapper and actress whose stage name carries a royal title?",
-      "answer": "Queen Latifah",
-      "hint": "She scored a Grammy-winning hit with 'U.N.I.T.Y.' in 1993",
-      "difficulty": 3,
-      "id": 2331
     },
     {
       "category": "Science",
@@ -10360,92 +8592,12 @@
       "id": 2367
     },
     {
-      "question": "Finish these lyrics: \"Like a newborn baby it just happens...\"",
-      "answer": "every day",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Rolling Stones — Paint It Black",
-      "id": 2368
-    },
-    {
-      "question": "Finish these lyrics: \"The exodus is here, the happy ones...\"",
-      "answer": "are near",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Who — Baba O'Riley",
-      "id": 2371
-    },
-    {
-      "question": "Finish these lyrics: \"Way back, when I had the red and black...\"",
-      "answer": "lumberjack",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Notorious B.I.G. — Juicy",
-      "id": 2372
-    },
-    {
-      "question": "Finish these lyrics: \"Every whisper of every waking hour I'm choosing...\"",
-      "answer": "my confessions",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "R.E.M. — Losing My Religion",
-      "id": 2373
-    },
-    {
-      "question": "Finish these lyrics: \"You'll have bad times and he'll have good times doin' things that you...\"",
-      "answer": "don't understand",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Tammy Wynette — Stand by Your Man",
-      "id": 2374
-    },
-    {
-      "question": "Finish these lyrics: \"All my mem'ries gather 'round her, miner's lady stranger to...\"",
-      "answer": "blue water",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "John Denver — Take Me Home Country Roads",
-      "id": 2377
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Connection,' a 1994 Britpop single with a driving guitar riff and a chorus that became a staple of mid-90s alternative radio?",
-      "answer": "Elastica",
-      "hint": "The band was fronted by Justine Frischmann and faced plagiarism allegations over similarities to Wire songs.",
-      "difficulty": 3,
-      "id": 2378
-    },
-    {
-      "category": "Music",
-      "question": "What artist's real name is Reginald Kenneth Dwight, a British rock and pop icon known for elaborate stage costumes and a decades-long career?",
-      "answer": "Elton John",
-      "hint": "He co-wrote 'Crocodile Rock' and composed music for the Disney animated film 'The Lion King.'",
-      "difficulty": 2,
-      "id": 2379
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Fever to Tell' in 2003, a garage-rock record that produced the hit 'Maps'?",
-      "answer": "Yeah Yeah Yeahs",
-      "hint": "The band was fronted by Karen O, who became an iconic figure in the early 2000s New York rock scene.",
-      "difficulty": 2,
-      "id": 2380
-    },
-    {
       "category": "Music",
       "question": "What artist's real name is Christopher Brian Bridges, a rapper and actor who appeared in the 'Fast and Furious' franchise?",
       "answer": "Ludacris",
       "hint": "He released the albums 'Word of Mouf' and 'Chicken-n-Beer' in the early 2000s.",
       "difficulty": 2,
       "id": 2381
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Santeria,' a 1996 ska-punk track that became one of the defining songs of the genre's mainstream breakthrough moment?",
-      "answer": "Sublime",
-      "hint": "The band was fronted by Bradley Nowell, who died of a heroin overdose just two months before the album's release.",
-      "difficulty": 2,
-      "id": 2382
     },
     {
       "category": "History & Geography",
@@ -10576,52 +8728,12 @@
       "id": 2408
     },
     {
-      "question": "Finish these lyrics: \"The silence of a falling star, lights up a...\"",
-      "answer": "purple sky",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Hank Williams — I'm So Lonesome I Could Cry",
-      "id": 2409
-    },
-    {
-      "question": "Finish these lyrics: \"Yeah, some folks inherit...\"",
-      "answer": "star-spangled eyes",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Creedence Clearwater Revival — Fortunate Son",
-      "id": 2411
-    },
-    {
-      "question": "Finish these lyrics: \"Got my pills 'gainst mosquito death, my buddy's breathin' his...\"",
-      "answer": "dyin' breath",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Alice in Chains — Rooster",
-      "id": 2417
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Pepper,' a 1996 alt-rock track with deadpan spoken verses released on the album 'Electriclarryland'?",
-      "answer": "Butthole Surfers",
-      "hint": "This Texas band was known for chaotic live shows and provocative name choices throughout the 1980s and 90s.",
-      "difficulty": 3,
-      "id": 2419
-    },
-    {
       "category": "Music",
       "question": "What artist's real name is Malcolm James McCormick? Clue: he was a rapper who released the album 'Watching Movies with the Sound Off'.",
       "answer": "Mac Miller",
       "hint": "This Pittsburgh rapper's debut mixtape 'But My Mackin' Ain't Easy' dropped when he was just fifteen years old.",
       "difficulty": 3,
       "id": 2420
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Going Underground,' a 1980 UK number-one single released as a double A-side with 'Dreams of Children'?",
-      "answer": "The Jam",
-      "hint": "This Woking mod-revival band was led by Paul Weller, who later fronted The Style Council.",
-      "difficulty": 3,
-      "id": 2421
     },
     {
       "category": "Science",
@@ -10768,62 +8880,6 @@
       "hint": "The name was partly inspired by a stealth aircraft and an AI reference.",
       "difficulty": 3,
       "id": 2448
-    },
-    {
-      "question": "Finish these lyrics: \"Afrocentric living is a big...\"",
-      "answer": "shrug",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "A Tribe Called Quest — Can I Kick It",
-      "id": 2450
-    },
-    {
-      "question": "Finish these lyrics: \"Why some people break up, then turn around and...\"",
-      "answer": "make up",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Al Green — Let's Stay Together",
-      "id": 2451
-    },
-    {
-      "question": "Finish these lyrics: \"My body's aching and my time is...\"",
-      "answer": "at hand",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "James Taylor — Fire and Rain",
-      "id": 2453
-    },
-    {
-      "question": "Finish these lyrics: \"So I go to my brother and I say brother...\"",
-      "answer": "help me please",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Sam Cooke — A Change Is Gonna Come",
-      "id": 2458
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Shirley Manson, Duke Erikson, Steve Marker, and Butch Vig?",
-      "answer": "Garbage",
-      "hint": "Their Scottish lead singer became their most recognizable asset; Butch Vig had previously produced Nevermind",
-      "difficulty": 2,
-      "id": 2460
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Since I Left You' in 2000, a sample-heavy electronic record created almost entirely from other artists' recordings?",
-      "answer": "The Avalanches",
-      "hint": "Australian collective who famously used over 3,500 samples to construct the record",
-      "difficulty": 3,
-      "id": 2461
-    },
-    {
-      "category": "Music",
-      "question": "What artist's real name is Declan Patrick MacManus, a British singer-songwriter whose stage surname came from his father's performing name?",
-      "answer": "Elvis Costello",
-      "hint": "New wave pioneer known for 'Alison' and 'Pump It Up,' he has collaborated with everyone from Burt Bacharach to the Brodsky Quartet",
-      "difficulty": 3,
-      "id": 2462
     },
     {
       "category": "Science",
@@ -10986,54 +9042,6 @@
       "id": 2492
     },
     {
-      "question": "Finish these lyrics: \"Consider this, the hint of the...\"",
-      "answer": "century",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "R.E.M. — Losing My Religion",
-      "id": 2494
-    },
-    {
-      "question": "Finish these lyrics: \"How many times can a man turn his head pretending he just doesn't...\"",
-      "answer": "see",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Dylan — Blowin in the Wind",
-      "id": 2499
-    },
-    {
-      "question": "Finish these lyrics: \"Misty taste of moonshine, tear-drops in my...\"",
-      "answer": "eyes",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "John Denver — Take Me Home Country Roads",
-      "id": 2501
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Banditos,' a swaggering 1996 rock track from their major-label debut album 'Fizzy Fuzzy Big & Buzzy'?",
-      "answer": "The Refreshments",
-      "hint": "An Arizona band who also performed the theme song for 'King of the Hill'",
-      "difficulty": 3,
-      "id": 2504
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Mark Arm, Steve Turner, and Matt Lukin, and is widely credited as a founding act of the Seattle grunge scene?",
-      "answer": "Mudhoney",
-      "hint": "Their 1988 single 'Touch Me I'm Sick' is considered a grunge landmark, predating Nirvana's mainstream breakthrough",
-      "difficulty": 3,
-      "id": 2505
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'The Sophtware Slump' in 2000, a sprawling record about technology and alienation that became an indie rock touchstone of the early 2000s?",
-      "answer": "Grandaddy",
-      "hint": "A Modesto, California band led by Jason Lytle whose lo-fi ambition earned critical acclaim but limited commercial success",
-      "difficulty": 3,
-      "id": 2506
-    },
-    {
       "category": "Science",
       "question": "What is the name of the cloud of comets that surrounds the solar system at its outermost edge, thought to be the origin of long-period comets?",
       "answer": "Oort Cloud",
@@ -11185,46 +9193,6 @@
       "hint": "It was written by John Steinbeck and won the Pulitzer Prize in 1940.",
       "difficulty": 2,
       "id": 2530
-    },
-    {
-      "question": "Finish these lyrics: \"Those who came before me lived through their...\"",
-      "answer": "vocations",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "New Order — Blue Monday",
-      "id": 2532
-    },
-    {
-      "question": "Finish these lyrics: \"Love is not a victory march, it's a cold and it's a...\"",
-      "answer": "broken Hallelujah",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Leonard Cohen — Hallelujah",
-      "id": 2534
-    },
-    {
-      "question": "Finish these lyrics: \"At the party she was kindness in the...\"",
-      "answer": "hard crowd",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Cream — White Room",
-      "id": 2538
-    },
-    {
-      "question": "Finish these lyrics: \"But all the praying just ain't helping at all, 'cause he can't seem to keep himself out of...\"",
-      "answer": "trouble",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "TLC — Waterfalls",
-      "id": 2540
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Nowhere' in 1990, a swirling shoegaze record from Oxford that sits alongside Loveless as a genre landmark?",
-      "answer": "Ride",
-      "hint": "Members Andy Bell and Mark Gardener later reunited the band in 2014",
-      "difficulty": 3,
-      "id": 2542
     },
     {
       "category": "Science",
@@ -11413,78 +9381,6 @@
       "id": 2572
     },
     {
-      "question": "Finish these lyrics: \"Junkies in the alley with the...\"",
-      "answer": "baseball bat",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Grandmaster Flash — The Message",
-      "id": 2573
-    },
-    {
-      "question": "Finish these lyrics: \"I've seen lonely times when I could not find...\"",
-      "answer": "a friend",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "James Taylor — Fire and Rain",
-      "id": 2574
-    },
-    {
-      "question": "Finish these lyrics: \"I won't stop till you want, silly little games...\"",
-      "answer": "you will be playing",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "D'Angelo — Untitled",
-      "id": 2575
-    },
-    {
-      "question": "Finish these lyrics: \"Put out the fire and don't look past...\"",
-      "answer": "my shoulder",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "The Who — Baba O'Riley",
-      "id": 2581
-    },
-    {
-      "category": "Music",
-      "question": "What artist released the album 'Illinois' in 2005, a sprawling indie folk concept record about the American Midwest?",
-      "answer": "Sufjan Stevens",
-      "hint": "The artist had an ambitious plan to make one album for every U.S. state — he mostly abandoned it.",
-      "difficulty": 2,
-      "id": 2583
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Wayne Coyne, Michael Ivins, and Steven Drozd, known for elaborate live spectacles involving giant bubbles?",
-      "answer": "The Flaming Lips",
-      "hint": "Oklahoma psychedelic rock band behind 'Yoshimi Battles the Pink Robots.'",
-      "difficulty": 2,
-      "id": 2584
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Steal Away,' a 1980 soft rock Top 10 hit often cited as a yacht rock classic?",
-      "answer": "Robbie Dupree",
-      "hint": "It was this singer's debut single, and his biggest hit.",
-      "difficulty": 3,
-      "id": 2585
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Spiderland' in 1991, a slow-core and post-rock landmark from Louisville, Kentucky?",
-      "answer": "Slint",
-      "hint": "Deeply influential on math rock and post-rock — Steve Albini engineered their earlier record.",
-      "difficulty": 3,
-      "id": 2586
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Motorcycle Drive By,' a quietly devastating 1997 track from a San Francisco alternative rock band's breakout record?",
-      "answer": "Third Eye Blind",
-      "hint": "Same band behind 'Semi-Charmed Life' and 'Jumper' — this was a deeper album cut.",
-      "difficulty": 2,
-      "id": 2587
-    },
-    {
       "category": "Science",
       "question": "What region within Earth's stratosphere absorbs the vast majority of the Sun's ultraviolet radiation?",
       "answer": "Ozone layer",
@@ -11611,54 +9507,6 @@
       "hint": "Old Masters like Rembrandt and Vermeer used this technique extensively to achieve rich, glowing skin tones.",
       "difficulty": 3,
       "id": 2608
-    },
-    {
-      "question": "Finish these lyrics: \"Even though he's hard to...\"",
-      "answer": "understand",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Tammy Wynette — Stand by Your Man",
-      "id": 2609
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Deserter's Songs' in 1998, a lush orchestral indie record that became a cult touchstone for chamber pop?",
-      "answer": "Mercury Rev",
-      "hint": "This Buffalo, New York band was once tangled up with the Flaming Lips before finding their own dreamy, cinematic sound.",
-      "difficulty": 3,
-      "id": 2620
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Gordon Gano, Brian Ritchie, and Victor DeLorenzo, best known for a song about a blister in the sun?",
-      "answer": "Violent Femmes",
-      "hint": "This Milwaukee acoustic punk trio formed in 1980 and their self-titled debut became one of the best-selling independent albums ever.",
-      "difficulty": 2,
-      "id": 2621
-    },
-    {
-      "category": "Music",
-      "question": "What artist's real name is Paul David Hewson, the frontman of one of the world's best-selling rock bands of all time?",
-      "answer": "Bono",
-      "hint": "He's Irish, famously wears tinted glasses, and his band's 1987 album 'The Joshua Tree' is considered a classic.",
-      "difficulty": 2,
-      "id": 2622
-    },
-    {
-      "category": "Music",
-      "question": "What artist's real name is Trevor George Smith Jr., a rapper from Brooklyn known for his rapid-fire delivery and flamboyant style?",
-      "answer": "Busta Rhymes",
-      "hint": "He first rose to fame as a member of Leaders of the New School before going solo in 1996.",
-      "difficulty": 2,
-      "id": 2623
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Laetitia Sadier, Tim Gane, and Mary Hansen, a Franco-British group known for blending Krautrock, pop, and French vocals?",
-      "answer": "Stereolab",
-      "hint": "Their 1994 album 'Mars Audiac Quintet' is considered essential listening for fans of post-rock and lounge-influenced indie music.",
-      "difficulty": 3,
-      "id": 2624
     },
     {
       "id": 2625,
@@ -12126,38 +9974,6 @@
       "id": 2668
     },
     {
-      "question": "Finish these lyrics: \"I promise that I'll run away with...\"",
-      "answer": "you",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Cure — Just Like Heaven",
-      "id": 2669
-    },
-    {
-      "question": "Finish these lyrics: \"How many times must the cannonballs fly before they're forever...\"",
-      "answer": "banned",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Dylan — Blowin in the Wind",
-      "id": 2671
-    },
-    {
-      "question": "Finish these lyrics: \"Did they get you to trade your heroes for...\"",
-      "answer": "ghosts",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Pink Floyd — Wish You Were Here",
-      "id": 2672
-    },
-    {
-      "question": "Finish these lyrics: \"Sally, take my hand, travel south cross...\"",
-      "answer": "land",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Who — Baba O'Riley",
-      "id": 2673
-    },
-    {
       "category": "Science",
       "question": "What is the name for the sleep stage in which your eyes move rapidly and most vivid dreaming occurs?",
       "answer": "REM",
@@ -12270,54 +10086,6 @@
       "hint": "It was a reaction against the drama of Romanticism — painters like Courbet and Millet led the charge.",
       "difficulty": 3,
       "id": 2696
-    },
-    {
-      "question": "Finish these lyrics: \"They took all the trees, put 'em in a...\"",
-      "answer": "tree museum",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Joni Mitchell — Big Yellow Taxi",
-      "id": 2697
-    },
-    {
-      "question": "Finish these lyrics: \"Take nothing less, not even...\"",
-      "answer": "second best",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Curtis Mayfield — Move On Up",
-      "id": 2698
-    },
-    {
-      "question": "Finish these lyrics: \"One and only rebel child, from a family...\"",
-      "answer": "meek and mild",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Merle Haggard — Mama Tried",
-      "id": 2699
-    },
-    {
-      "question": "Finish these lyrics: \"I feel nice, like...\"",
-      "answer": "sugar and spice",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "James Brown — I Got You",
-      "id": 2701
-    },
-    {
-      "category": "Music",
-      "question": "Whose 1962 hit version of 'Twist and Shout' did The Beatles cover on their debut album?",
-      "answer": "The Isley Brothers",
-      "hint": "This R&B family group from Cincinnati had the hit a year before The Beatles.",
-      "difficulty": 2,
-      "id": 2708
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Isn't Anything' in 1988, a record credited with pioneering the shoegaze genre through heavily processed guitars and hushed vocals?",
-      "answer": "My Bloody Valentine",
-      "hint": "This Dublin-formed, London-based band followed this album with the landmark 'Loveless' in 1991.",
-      "difficulty": 3,
-      "id": 2711
     },
     {
       "category": "Science",
@@ -12513,44 +10281,12 @@
       "id": 2740
     },
     {
-      "question": "Finish these lyrics: \"Give him two arms to cling to, and something warm...\"",
-      "answer": "to come to",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Tammy Wynette — Stand by Your Man",
-      "id": 2746
-    },
-    {
-      "question": "Finish these lyrics: \"I was born under water with 3 dollars and...\"",
-      "answer": "6 dimes",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Erykah Badu — On & On",
-      "id": 2747
-    },
-    {
-      "question": "Finish these lyrics: \"I keep some E&J, sittin' bent up in...\"",
-      "answer": "the stairway",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Nas — N.Y. State of Mind",
-      "id": 2749
-    },
-    {
       "category": "Music",
       "question": "What artist's real name is Alecia Beth Moore, a pop-rock singer known for acrobatic live performances?",
       "answer": "Pink (P!nk)",
       "hint": "Her 2001 album was called 'Missundaztood'.",
       "difficulty": 2,
       "id": 2751
-    },
-    {
-      "category": "Music",
-      "question": "Who originally recorded 'It's All Over Now' before The Rolling Stones took it to number one in the UK in 1964?",
-      "answer": "The Valentinos (Bobby Womack)",
-      "hint": "The group was led by a singer-songwriter who later had a solo career, and recorded it just months before the Stones covered it.",
-      "difficulty": 3,
-      "id": 2752
     },
     {
       "category": "Science",
@@ -12697,30 +10433,6 @@
       "hint": "It ran for three seasons starting in 2015 and was largely filmed in Colombia with a mix of Spanish and English dialogue.",
       "difficulty": 2,
       "id": 2774
-    },
-    {
-      "question": "Finish these lyrics: \"So you go and you stand on your own and you leave...\"",
-      "answer": "on your own",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Smiths — How Soon Is Now",
-      "id": 2776
-    },
-    {
-      "question": "Finish these lyrics: \"Out here in the fields, I fight for...\"",
-      "answer": "my meals",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Who — Baba O'Riley",
-      "id": 2781
-    },
-    {
-      "category": "Music",
-      "question": "What artist released the album 'Endtroducing.....' in 1996, widely credited as the first album constructed entirely from sampled sounds?",
-      "answer": "DJ Shadow",
-      "hint": "He hails from California and built the record digging through crates at a Sacramento record shop.",
-      "difficulty": 3,
-      "id": 2785
     },
     {
       "category": "Science",
@@ -12876,22 +10588,6 @@
       "id": 2812
     },
     {
-      "question": "Finish these lyrics: \"Bye bye baby it's been a sweet...\"",
-      "answer": "love",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Lynyrd Skynyrd — Free Bird",
-      "id": 2815
-    },
-    {
-      "question": "Finish these lyrics: \"Simply because our hair is...\"",
-      "answer": "long",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Marvin Gaye — What's Going On",
-      "id": 2818
-    },
-    {
       "category": "Science",
       "question": "What element, with atomic number 79, is so unreactive that it has been found in ancient shipwrecks still perfectly preserved?",
       "answer": "Gold",
@@ -13019,14 +10715,6 @@
       "hint": "Its opening line — about a firing squad and ice — is one of literature's most celebrated.",
       "difficulty": 3,
       "id": 2846
-    },
-    {
-      "question": "Finish these lyrics: \"But some stupid with a flare gun burned the place to the...\"",
-      "answer": "ground",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Deep Purple — Smoke on the Water",
-      "id": 2850
     },
     {
       "category": "Science",
@@ -13198,62 +10886,6 @@
       "id": 2874
     },
     {
-      "question": "Finish these lyrics: \"Rats in the front room, roaches in the...\"",
-      "answer": "back",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Grandmaster Flash — The Message",
-      "id": 2875
-    },
-    {
-      "question": "Finish these lyrics: \"Yellow tigers crouched in jungles in her...\"",
-      "answer": "dark eyes",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Cream — White Room",
-      "id": 2877
-    },
-    {
-      "question": "Finish these lyrics: \"Why is the bedroom so cold, turned away on your...\"",
-      "answer": "side",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Joy Division — Love Will Tear Us Apart",
-      "id": 2878
-    },
-    {
-      "question": "Finish these lyrics: \"I've got so much honey the bees...\"",
-      "answer": "envy me",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Temptations — My Girl",
-      "id": 2882
-    },
-    {
-      "question": "Finish these lyrics: \"All along the watchtower, princes kept their...\"",
-      "answer": "view",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Jimi Hendrix — All Along the Watchtower",
-      "id": 2883
-    },
-    {
-      "category": "Music",
-      "question": "Who performed the song 'Standing Outside a Broken Phone Booth with Money in My Hand,' a sprawling 1996 alt-rock single built around a looped blues sample?",
-      "answer": "Primitive Radio Gods",
-      "hint": "One-hit wonder from the mid-90s whose track appeared on the Feeling Minnesota soundtrack",
-      "difficulty": 3,
-      "id": 2885
-    },
-    {
-      "category": "Music",
-      "question": "What Houston-born country singer, one of the best-selling artists of the late 1970s and 1980s, had a 1978 hit with 'The Gambler'?",
-      "answer": "Kenny Rogers",
-      "hint": "He also sang the duet 'Islands in the Stream' with Dolly Parton",
-      "difficulty": 2,
-      "id": 2886
-    },
-    {
       "category": "Pop Culture",
       "question": "What New Zealand comedian, one half of the folk duo in HBO's 'Flight of the Conchords,' voiced the giant crab Tamatoa in Disney's 'Moana'?",
       "answer": "Jemaine Clement",
@@ -13404,46 +11036,6 @@
       "hint": "His nickname comes from the bully character in the 1995 film 'Friday.'",
       "difficulty": 2,
       "id": 2911
-    },
-    {
-      "question": "Finish these lyrics: \"I knew you'd love me as long as you wanted, and then someday you'd leave me for somebody...\"",
-      "answer": "new",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Patsy Cline — Crazy",
-      "id": 2921
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'The Argument' in 2001, widely considered a post-hardcore masterpiece and their final studio record?",
-      "answer": "Fugazi",
-      "hint": "Washington D.C. band led by Ian MacKaye, famous for their DIY ethics and $5 shows",
-      "difficulty": 3,
-      "id": 2923
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Weak,' the 1993 quiet-storm R&B ballad that hit number one and became a defining slow jam of the era?",
-      "answer": "SWV",
-      "hint": "The group's name stands for Sisters With Voices",
-      "difficulty": 2,
-      "id": 2924
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Curt Smith and Roland Orzabal, a British duo whose debut hit was 'Mad World' in 1982?",
-      "answer": "Tears for Fears",
-      "hint": "They later scored a bigger US hit with 'Everybody Wants to Rule the World'",
-      "difficulty": 2,
-      "id": 2925
-    },
-    {
-      "category": "Music",
-      "question": "What Dallas-formed country group featured members Martie Maguire, Emily Strayer, and Natalie Maines, and sparked a massive radio boycott in 2003 after criticizing President George W. Bush?",
-      "answer": "Dixie Chicks (now The Chicks)",
-      "hint": "They have since rebranded under a shortened version of their name",
-      "difficulty": 2,
-      "id": 2926
     },
     {
       "category": "Science",
@@ -13632,22 +11224,6 @@
       "id": 2962
     },
     {
-      "question": "Finish these lyrics: \"None will level on the mind, nobody offered...\"",
-      "answer": "his word",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Jimi Hendrix — All Along the Watchtower",
-      "id": 2963
-    },
-    {
-      "question": "Finish these lyrics: \"I don't need no money, fortune or...\"",
-      "answer": "fame",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Temptations — My Girl",
-      "id": 2972
-    },
-    {
       "category": "Science",
       "question": "Inside the chrysalis, a caterpillar's tissues break down into a soup-like liquid before the butterfly forms. What is the term for this breakdown of tissues?",
       "answer": "Histolysis",
@@ -13753,22 +11329,6 @@
       "id": 2995
     },
     {
-      "question": "Finish these lyrics: \"Since you've gone I've been lost without...\"",
-      "answer": "a trace",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Police — Every Breath You Take",
-      "id": 3002
-    },
-    {
-      "category": "Music",
-      "question": "What rapper released the album 'Liquid Swords' in 1995, a brooding solo hip-hop record widely regarded as one of the finest Wu-Tang affiliated projects ever recorded?",
-      "answer": "GZA",
-      "hint": "He is also known as 'The Genius,' and the album samples the samurai film 'Shogun Assassin'",
-      "difficulty": 3,
-      "id": 3006
-    },
-    {
       "category": "Science",
       "question": "If you dropped a feather and a bowling ball simultaneously in a vacuum with no air resistance, which would hit the ground first?",
       "answer": "Same time",
@@ -13831,38 +11391,6 @@
       "hint": "Oscar Robertson, Magic Johnson, Russell Westbrook and Nikola Jokić are famous for racking these up.",
       "difficulty": 2,
       "id": 3019
-    },
-    {
-      "question": "Finish these lyrics: \"She give him loving that his body...\"",
-      "answer": "can't handle",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "TLC — Waterfalls",
-      "id": 3020
-    },
-    {
-      "question": "Finish these lyrics: \"Started smokin woolies at...\"",
-      "answer": "sixteen",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Wu-Tang Clan — C.R.E.A.M.",
-      "id": 3022
-    },
-    {
-      "category": "Music",
-      "question": "Who originally performed 'Take Me to the River' before Talking Heads made it famous with their 1978 version?",
-      "answer": "Al Green",
-      "hint": "A Memphis soul legend who later became an ordained minister",
-      "difficulty": 2,
-      "id": 3030
-    },
-    {
-      "category": "Music",
-      "question": "What electronic duo, made up of Ed Simons and Tom Rowlands, released the 1997 album 'Dig Your Own Hole' featuring the track 'Block Rockin' Beats'?",
-      "answer": "The Chemical Brothers",
-      "hint": "British big beat pioneers who originally went by the name The Dust Brothers before a naming dispute",
-      "difficulty": 3,
-      "id": 3031
     },
     {
       "category": "Science",
@@ -13967,22 +11495,6 @@
       "hint": "Each whole number increase represents roughly 10 times the ground motion of the previous level.",
       "difficulty": 2,
       "id": 3047
-    },
-    {
-      "question": "Finish these lyrics: \"I let my tape rock till my tape...\"",
-      "answer": "popped",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Notorious B.I.G. — Juicy",
-      "id": 3053
-    },
-    {
-      "question": "Finish these lyrics: \"Mama tried to raise me better but her pleading...\"",
-      "answer": "I denied",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Merle Haggard — Mama Tried",
-      "id": 3054
     },
     {
       "category": "Science",
@@ -14106,38 +11618,6 @@
       "id": 3073
     },
     {
-      "question": "Finish these lyrics: \"Don't be a hard rock when you're really a...\"",
-      "answer": "gem",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Lauryn Hill — Doo Wop That Thing",
-      "id": 3081
-    },
-    {
-      "question": "Finish these lyrics: \"Emancipate yourself from mental...\"",
-      "answer": "slavery",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Marley — Redemption Song",
-      "id": 3083
-    },
-    {
-      "category": "Music",
-      "question": "Who originally performed 'Got to Give It Up', the song that Robin Thicke's 2013 hit 'Blurred Lines' was found in court to have copied?",
-      "answer": "Marvin Gaye",
-      "hint": "This Motown legend also sang 'What's Going On' and 'Sexual Healing'.",
-      "difficulty": 2,
-      "id": 3085
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Kiss from a Rose,' a 1994 ballad that became a massive hit after appearing in a Batman film?",
-      "answer": "Seal",
-      "hint": "This British singer goes by a single name and was once married to Heidi Klum.",
-      "difficulty": 2,
-      "id": 3086
-    },
-    {
       "category": "History & Geography",
       "question": "What 1896 battle is celebrated as the first decisive defeat of a European colonial power by an African nation?",
       "answer": "Battle of Adwa (Adowa)",
@@ -14208,30 +11688,6 @@
       "hint": "A children's book without one would feel strangely bare — the word also means a clarifying example in a speech.",
       "difficulty": 2,
       "id": 3102
-    },
-    {
-      "question": "Finish these lyrics: \"But when the tax man comes to the door, the house looks like a...\"",
-      "answer": "rummage sale",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Creedence Clearwater Revival — Fortunate Son",
-      "id": 3108
-    },
-    {
-      "category": "Music",
-      "question": "Who originally performed 'Superstar' before the Carpenters made it a hit in 1971?",
-      "answer": "Delaney & Bonnie (and Friends)",
-      "hint": "The song was co-written by Leon Russell and Bonnie Bramlett and first released in 1969 as 'Groupie (Superstar)'.",
-      "difficulty": 3,
-      "id": 3113
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members David Yow and David Wm. Sims, a Chicago noise rock act known for confrontational live shows in the late 1980s and 1990s?",
-      "answer": "The Jesus Lizard",
-      "hint": "They frequently worked with Steve Albini and released the acclaimed album 'Goat' in 1991.",
-      "difficulty": 3,
-      "id": 3114
     },
     {
       "category": "Science",
@@ -14355,22 +11811,6 @@
       "id": 3135
     },
     {
-      "question": "Finish these lyrics: \"How many years can some people exist before they're allowed to be...\"",
-      "answer": "free",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Bob Dylan — Blowin in the Wind",
-      "id": 3145
-    },
-    {
-      "category": "Music",
-      "question": "Who wrote 'Nothing Compares 2 U', which Sinéad O'Connor made a worldwide hit in 1990?",
-      "answer": "Prince",
-      "hint": "He gave it to a side project called The Family, who released it in 1985.",
-      "difficulty": 2,
-      "id": 3147
-    },
-    {
       "category": "Science",
       "question": "If you dropped a feather and a bowling ball from the same height in a perfect vacuum, which would hit the ground first?",
       "answer": "Neither — they hit simultaneously",
@@ -14492,38 +11932,6 @@
       "id": 3165
     },
     {
-      "question": "Finish these lyrics: \"Just yesterday mornin' they let me know...\"",
-      "answer": "you were gone",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "James Taylor — Fire and Rain",
-      "id": 3172
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Rocks,' a swaggering 1994 rock single that reached the UK top 10?",
-      "answer": "Primal Scream",
-      "hint": "The band fronted by Bobby Gillespie also released the influential album 'Screamadelica.'",
-      "difficulty": 2,
-      "id": 3176
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Ladies and Gentlemen We Are Floating in Space' in 1997, a hazy, orchestral-soul record often cited as a landmark of the late 90s UK scene?",
-      "answer": "Spiritualized",
-      "hint": "The band was led by Jason Pierce, who had previously fronted Spacemen 3.",
-      "difficulty": 3,
-      "id": 3177
-    },
-    {
-      "category": "Music",
-      "question": "What is the stage name of singer-songwriter Chan Marshall, known for deeply intimate and sparse lo-fi recordings?",
-      "answer": "Cat Power",
-      "hint": "The project released the acclaimed album 'Moon Pix' in 1998.",
-      "difficulty": 2,
-      "id": 3178
-    },
-    {
       "category": "Pop Culture",
       "question": "What internet meme format features a Canadian rapper turning away from one option and nodding approvingly at another?",
       "answer": "Drake Hotline Bling meme (Drakeposting)",
@@ -14562,38 +11970,6 @@
       "hint": "Its animated counterpart is called anime, and both have inspired a massive global fanbase.",
       "difficulty": 2,
       "id": 3186
-    },
-    {
-      "question": "Finish these lyrics: \"I kissed her face and kissed her head and dreamed of all the different ways I had to make her...\"",
-      "answer": "glow",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "The Cure — Just Like Heaven",
-      "id": 3187
-    },
-    {
-      "question": "Finish these lyrics: \"People talking without speaking, people hearing without...\"",
-      "answer": "listening",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Simon and Garfunkel — The Sound of Silence",
-      "id": 3190
-    },
-    {
-      "question": "Finish these lyrics: \"Late last night I heard the screen door slam and a big yellow taxi took away...\"",
-      "answer": "my old man",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Joni Mitchell — Big Yellow Taxi",
-      "id": 3196
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Mirror Traffic' in 2011, a loose, country-tinged indie rock record produced by Beck?",
-      "answer": "Stephen Malkmus and the Jicks",
-      "hint": "The band is led by the former frontman of 1990s indie rock group Pavement.",
-      "difficulty": 3,
-      "id": 3197
     },
     {
       "category": "Math",
@@ -14659,14 +12035,6 @@
       "hint": "He was known for his sparse, minimalist prose style and lived in Cuba for many years",
       "difficulty": 2,
       "id": 3209
-    },
-    {
-      "question": "Finish these lyrics: \"There are many here among us who feel that life is...\"",
-      "answer": "but a joke",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Jimi Hendrix — All Along the Watchtower",
-      "id": 3215
     },
     {
       "category": "Science",
@@ -14747,30 +12115,6 @@
       "hint": "His works look like blown-up panels from a romance or action comic — think 'Whaam!' and 'Drowning Girl'.",
       "difficulty": 2,
       "id": 3231
-    },
-    {
-      "question": "Finish these lyrics: \"Gloria sent me pictures of...\"",
-      "answer": "my boy",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Alice in Chains — Rooster",
-      "id": 3240
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Character' in 2005, a melodic death metal record from a Swedish group known for technically intricate guitar work?",
-      "answer": "Dark Tranquillity",
-      "hint": "This Gothenburg band is one of the originators of the melodic death metal sound alongside In Flames and At the Gates.",
-      "difficulty": 3,
-      "id": 3242
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Two Months Off,' a 2002 electronic single from the album 'A Hundred Days Off'?",
-      "answer": "Underworld",
-      "hint": "This British act also created the iconic track 'Born Slippy .NUXX' featured in the film Trainspotting.",
-      "difficulty": 3,
-      "id": 3243
     },
     {
       "category": "Science",
@@ -14894,46 +12238,6 @@
       "id": 3261
     },
     {
-      "question": "Finish these lyrics: \"I see a ship in the harbor, I can and...\"",
-      "answer": "shall obey",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "New Order — Blue Monday",
-      "id": 3263
-    },
-    {
-      "question": "Finish these lyrics: \"I've been walking my mind to an...\"",
-      "answer": "easy time",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "James Taylor — Fire and Rain",
-      "id": 3267
-    },
-    {
-      "question": "Finish these lyrics: \"Talking out your neck sayin' you're a...\"",
-      "answer": "Christian",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Lauryn Hill — Doo Wop That Thing",
-      "id": 3269
-    },
-    {
-      "question": "Finish these lyrics: \"From a family meek and...\"",
-      "answer": "mild",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Merle Haggard — Mama Tried",
-      "id": 3271
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Right Here, Right Now,' the 1999 big beat hit whose music video shows a creature evolving from single-celled life into a modern man?",
-      "answer": "Fatboy Slim",
-      "hint": "This Brighton-based DJ and producer is also known for 'Praise You' and 'The Rockafeller Skank.'",
-      "difficulty": 2,
-      "id": 3272
-    },
-    {
       "category": "Pop Culture",
       "question": "What author wrote the 'A Song of Ice and Fire' book series that became the basis for the TV show Game of Thrones?",
       "answer": "George R.R. Martin",
@@ -15012,46 +12316,6 @@
       "hint": "The substance in question grants foresight and is essential for space travel.",
       "difficulty": 2,
       "id": 3284
-    },
-    {
-      "question": "Finish these lyrics: \"In a tree by the brook, there's a songbird who...\"",
-      "answer": "sings",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Led Zeppelin — Stairway to Heaven",
-      "id": 3286
-    },
-    {
-      "question": "Finish these lyrics: \"Silly little games you and me play, and I am feeling...\"",
-      "answer": "right on",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "D'Angelo — Untitled",
-      "id": 3289
-    },
-    {
-      "question": "Finish these lyrics: \"Baby I could never steal you from...\"",
-      "answer": "another",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Prince — Purple Rain",
-      "id": 3292
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'C.R.E.A.M.,' the 1993 hip-hop classic built around a looped piano sample from a Charmels soul record?",
-      "answer": "Wu-Tang Clan",
-      "hint": "The acronym in the title stands for 'Cash Rules Everything Around Me.'",
-      "difficulty": 2,
-      "id": 3296
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members David Gedge and Pete Solowka, a Leeds group whose jangly, lovelorn guitar work defined early UK indie in the late 1980s?",
-      "answer": "The Wedding Present",
-      "hint": "In 1992 they released a new single every month, equalling Elvis Presley's record for UK Top 40 hits in a single year.",
-      "difficulty": 3,
-      "id": 3297
     },
     {
       "category": "Science",
@@ -15199,22 +12463,6 @@
       "id": 3320
     },
     {
-      "question": "Finish these lyrics: \"Bite your lip and take a trip though there may be...\"",
-      "answer": "wet road ahead",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Curtis Mayfield — Move On Up",
-      "id": 3324
-    },
-    {
-      "category": "Music",
-      "question": "What band, led by singer-songwriter Mark Linkous, released sparse, haunting indie rock from the mid-1990s onward?",
-      "answer": "Sparklehorse",
-      "hint": "Their 1995 debut was called 'Vivadixiesubmarinetransmissionplot'.",
-      "difficulty": 3,
-      "id": 3331
-    },
-    {
       "category": "TV & Movies",
       "question": "What actor plays the sharp-tongued lawyer Saul Goodman in the Breaking Bad spinoff series?",
       "answer": "Bob Odenkirk",
@@ -15303,46 +12551,6 @@
       "id": 3345
     },
     {
-      "question": "Finish these lyrics: \"One of these mornings you're going to rise up...\"",
-      "answer": "singing",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Ella Fitzgerald — Summertime",
-      "id": 3348
-    },
-    {
-      "question": "Finish these lyrics: \"I bet I'd move it on a little farther...\"",
-      "answer": "down the line",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Johnny Cash — Folsom Prison Blues",
-      "id": 3350
-    },
-    {
-      "question": "Finish these lyrics: \"When the taxman come to the door, the house look like a...\"",
-      "answer": "rummage sale",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Creedence Clearwater Revival — Fortunate Son",
-      "id": 3354
-    },
-    {
-      "question": "Finish these lyrics: \"I fight for my meals, I get my back into...\"",
-      "answer": "my living",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "The Who — Baba O'Riley",
-      "id": 3355
-    },
-    {
-      "category": "Music",
-      "question": "Who performed 'Inside Out,' a 1998 alt-rock hit driven by a kinetic guitar riff and released on the band's self-titled debut album?",
-      "answer": "Eve 6",
-      "hint": "The band's name comes from a character in the TV show The X-Files",
-      "difficulty": 2,
-      "id": 3356
-    },
-    {
       "category": "Science",
       "question": "Starting with B, what is the name for the temperature at which a liquid turns into a gas under normal atmospheric pressure?",
       "answer": "Boiling point",
@@ -15422,38 +12630,6 @@
       "hint": "It's also the word for the grated outer peel of a lemon or orange used in cooking.",
       "difficulty": 2,
       "id": 3373
-    },
-    {
-      "question": "Finish these lyrics: \"For here am I sitting in a tin can, far...\"",
-      "answer": "above the world",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "David Bowie — Space Oddity",
-      "id": 3377
-    },
-    {
-      "category": "Music",
-      "question": "What folk-rock duo originally recorded 'Hazy Shade of Winter' in 1966, a song the Bangles made famous again with a 1987 cover?",
-      "answer": "Simon and Garfunkel",
-      "hint": "Their other hits include 'Mrs. Robinson' and 'The Sound of Silence'.",
-      "difficulty": 2,
-      "id": 3384
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'The Great Eastern' in 2000, a sprawling indie pop record from a Glasgow collective known for orchestral arrangements?",
-      "answer": "Delgados",
-      "hint": "They also founded the Scottish independent label Chemikal Underground",
-      "difficulty": 3,
-      "id": 3385
-    },
-    {
-      "category": "Music",
-      "question": "What band featured members Chan Kinchla, John Popper, and Brendan Hill, a jam rock group formed in Princeton, New Jersey?",
-      "answer": "Blues Traveler",
-      "hint": "Their harmonica-driven hit 'Run-Around' dominated 1995 radio",
-      "difficulty": 2,
-      "id": 3386
     },
     {
       "category": "Science",
@@ -15536,22 +12712,6 @@
       "id": 3404
     },
     {
-      "question": "Finish these lyrics: \"People writing songs that voices...\"",
-      "answer": "never share",
-      "difficulty": 3,
-      "category": "Music",
-      "hint": "Simon and Garfunkel — The Sound of Silence",
-      "id": 3414
-    },
-    {
-      "category": "Music",
-      "question": "What artist's real name is Robert Van Winkle, a rapper who scored a massive 1990 pop-rap crossover hit?",
-      "answer": "Vanilla Ice",
-      "hint": "His biggest hit sampled the bassline from Queen and David Bowie's 'Under Pressure.'",
-      "difficulty": 2,
-      "id": 3415
-    },
-    {
       "category": "Science",
       "question": "What phenomenon causes the sky to appear red and orange at sunrise and sunset?",
       "answer": "Rayleigh scattering",
@@ -15630,38 +12790,6 @@
       "hint": "Thailand occupies its northern portion, and it separates the Strait of Malacca from the South China Sea.",
       "difficulty": 2,
       "id": 3426
-    },
-    {
-      "question": "Finish these lyrics: \"There's a club if you'd like to go, you could meet somebody who really...\"",
-      "answer": "loves you",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "The Smiths — How Soon Is Now",
-      "id": 3428
-    },
-    {
-      "question": "Finish these lyrics: \"But you and I, we've been through that, and this is not...\"",
-      "answer": "our fate",
-      "difficulty": 2,
-      "category": "Music",
-      "hint": "Jimi Hendrix — All Along the Watchtower",
-      "id": 3435
-    },
-    {
-      "category": "Music",
-      "question": "Who originally performed 'Love Hurts' before Nazareth turned it into a 1975 hard rock ballad hit?",
-      "answer": "The Everly Brothers",
-      "hint": "The original was a gentler, country-flavored version from 1960",
-      "difficulty": 3,
-      "id": 3438
-    },
-    {
-      "category": "Music",
-      "question": "What country artist's real name is Harold Lloyd Jenkins, a rockabilly-turned-pop-country star who charted hits like 'It's Only Make Believe'?",
-      "answer": "Conway Twitty",
-      "hint": "He combined two town names — Conway, Arkansas and Twitty, Texas — for his stage name",
-      "difficulty": 3,
-      "id": 3439
     },
     {
       "category": "History & Geography",
@@ -15753,30 +12881,6 @@
       "id": 3456
     },
     {
-      "category": "Music",
-      "question": "Who performed 'Black Betty,' the 1977 hard rock hit that drew controversy for its lyrical content and reached the Top 20?",
-      "answer": "Ram Jam",
-      "hint": "One-hit wonder band whose name sounds like a casual phrase",
-      "difficulty": 2,
-      "id": 3468
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Emergency on Planet Earth' in 1993, a funk-influenced debut that hit number one in the UK?",
-      "answer": "Jamiroquai",
-      "hint": "The band's frontman is known for his eccentric hats and fluid dance moves",
-      "difficulty": 2,
-      "id": 3469
-    },
-    {
-      "category": "Music",
-      "question": "What band released the album 'Paul's Boutique' in 1989, a densely layered hip-hop record now regarded as a sampling masterpiece?",
-      "answer": "Beastie Boys",
-      "hint": "The album flopped commercially on release but is now considered ahead of its time",
-      "difficulty": 2,
-      "id": 3470
-    },
-    {
       "category": "History & Geography",
       "question": "What 1914 assassination, carried out in a city now capital of Bosnia and Herzegovina, triggered the chain of events leading to World War I?",
       "answer": "Assassination of Archduke Franz Ferdinand",
@@ -15839,7 +12943,208 @@
       "hint": "Its founder's first name was Gabrielle, though the world knew her by a shorter nickname.",
       "difficulty": 2,
       "id": 3484
+    },
+    {
+      "category": "Science",
+      "question": "If you doubled the radius of a sphere, by what factor does its volume increase?",
+      "answer": "8",
+      "hint": "Volume scales with the cube of the radius — think about what happens when you cube 2.",
+      "difficulty": 2,
+      "numeric_type": "exact",
+      "id": 3486
+    },
+    {
+      "category": "History & Geography",
+      "question": "Which U.S. city is home to the NFL's Ravens and MLB's Orioles, but lost its NBA team, the Bullets, to the Washington area?",
+      "answer": "Baltimore",
+      "hint": "It's a port city in Maryland — Edgar Allan Poe is buried there.",
+      "difficulty": 2,
+      "id": 3487
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects a medieval warrior, a chess piece, and the title given to someone honored by a monarch for outstanding service?",
+      "answer": "Knight",
+      "hint": "One guards the king on a checkered board, one charged into battle on horseback, and one kneels to receive a sword on the shoulder.",
+      "difficulty": 2,
+      "id": 3492
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "What does the 'S' in the web protocol HTTPS stand for?",
+      "answer": "Secure",
+      "hint": "Hypertext Transfer Protocol ___ — it's the difference between a padlock and an open connection in your browser.",
+      "difficulty": 2,
+      "id": 3493
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "What does the 'R' in the design acronym RGB stand for?",
+      "answer": "Red",
+      "hint": "___ Green Blue — the three colors combined in light to produce every color on your screen.",
+      "difficulty": 2,
+      "id": 3494
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the name of the long, flexible appendage an elephant uses for breathing, smelling, drinking, and grabbing objects?",
+      "answer": "Trunk",
+      "hint": "It contains no bones — only muscle — and can hold around two gallons of water at once.",
+      "difficulty": 2,
+      "id": 3495
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the small, dangling piece of soft tissue at the back of the throat, above the tongue, that you can see when you open your mouth wide?",
+      "answer": "Uvula",
+      "hint": "It vibrates during speech and helps prevent food from entering the nasal cavity when you swallow.",
+      "difficulty": 2,
+      "id": 3496
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the name of the organ in birds that grinds up food using small stones the bird has swallowed, substituting for teeth?",
+      "answer": "Gizzard",
+      "hint": "Chickens have one — it's also sometimes eaten as a delicacy in various cuisines around the world.",
+      "difficulty": 2,
+      "id": 3497
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What Netflix series, set in a fictional Regency-era London, is narrated by an unseen gossip columnist known only as 'Lady Whistledown'?",
+      "answer": "Bridgerton",
+      "hint": "It's based on Julia Quinn's romance novels and features a diverse cast in a reimagined historical England.",
+      "difficulty": 2,
+      "id": 3498
+    },
+    {
+      "question": "Finish these lyrics: \"It's not always rainbows and butterflies, it's...\"",
+      "answer": "compromise that moves us along",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Maroon 5 — She Will Be Loved",
+      "id": 3501
+    },
+    {
+      "question": "Finish these lyrics: \"Cause I've been acting like sour milk...\"",
+      "answer": "fell on the floor",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Gwen Stefani — The Sweet Escape",
+      "id": 3502
+    },
+    {
+      "question": "Finish these lyrics: \"My mama don't like you and she...\"",
+      "answer": "likes everyone",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Justin Bieber — Love Yourself",
+      "id": 3504
+    },
+    {
+      "question": "Finish these lyrics: \"An anticipation for precipitation, stack chips for...\"",
+      "answer": "the rainy day",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Rihanna — Umbrella",
+      "id": 3505
+    },
+    {
+      "question": "Finish these lyrics: \"Control your poison babe, roses have thorns...\"",
+      "answer": "they say",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Lady Gaga — Just Dance",
+      "id": 3506
+    },
+    {
+      "question": "Finish these lyrics: \"Why you at the bar if you ain't...\"",
+      "answer": "poppin the bottles",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Nelly — Hot in Herre",
+      "id": 3507
+    },
+    {
+      "question": "Finish these lyrics: \"You make me wanna act like a girl, paint my nails and...\"",
+      "answer": "wear high heels",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Demi Lovato — Heart Attack",
+      "id": 3509
+    },
+    {
+      "question": "Finish these lyrics: \"Conversation got heavy, she had me feeling like she's ready to...\"",
+      "answer": "blow",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Usher — Yeah!",
+      "id": 3510
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Toxic,' the 2004 pop hit built around a sample of a Bollywood string arrangement?",
+      "answer": "Britney Spears",
+      "hint": "This pop princess was in the middle of her commercial peak when this song dropped.",
+      "difficulty": 2,
+      "id": 3511
+    },
+    {
+      "category": "Music",
+      "question": "What band released the album 'From Under the Cork Tree,' which included the hits 'Sugar, We're Goin Down' and 'Dance, Dance'?",
+      "answer": "Fall Out Boy",
+      "hint": "This Chicago pop-punk group was one of the defining acts of the mid-2000s scene.",
+      "difficulty": 2,
+      "id": 3512
+    },
+    {
+      "category": "Music",
+      "question": "What band featured Freddie Mercury as lead vocalist alongside Brian May, Roger Taylor, and John Deacon?",
+      "answer": "Queen",
+      "hint": "This British rock band is famous for 'Bohemian Rhapsody' and their legendary Live Aid performance.",
+      "difficulty": 2,
+      "id": 3513
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'bad guy,' the brooding 2019 pop hit that knocked 'Old Town Road' off the top of the Billboard Hot 100?",
+      "answer": "Billie Eilish",
+      "hint": "This teenage artist recorded the song with her brother in a bedroom studio.",
+      "difficulty": 2,
+      "id": 3516
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the 2001 album 'Songs in A Minor,' the debut record featuring the hit 'Fallin''?",
+      "answer": "Alicia Keys",
+      "hint": "This classically trained pianist and R&B singer won five Grammys for this debut.",
+      "difficulty": 3,
+      "id": 3517
+    },
+    {
+      "category": "Music",
+      "question": "What band featured members Tom DeLonge, Mark Hoppus, and Travis Barker?",
+      "answer": "Blink-182",
+      "hint": "This California pop-punk trio had massive hits with 'What's My Age Again?' and 'All the Small Things.'",
+      "difficulty": 2,
+      "id": 3518
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Espresso,' the 2024 summer pop hit that became one of the fastest-rising songs in Spotify history?",
+      "answer": "Sabrina Carpenter",
+      "hint": "This former Disney Channel actress released this song as a lead single from her album 'Short n' Sweet.'",
+      "difficulty": 2,
+      "id": 3519
+    },
+    {
+      "category": "Music",
+      "question": "What artist's real name is Katheryn Elizabeth Hudson, a pop star known for switching her stage identity from a gospel singer to a mainstream pop icon?",
+      "answer": "Katy Perry",
+      "hint": "She originally released a Christian album under her birth name before breaking through with 'I Kissed a Girl.'",
+      "difficulty": 3,
+      "id": 3520
     }
   ],
-  "updated": "2026-12-02T00:39:12Z"
+  "updated": "2026-12-03T05:50:25Z"
 }
