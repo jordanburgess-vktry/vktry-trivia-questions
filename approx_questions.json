@@ -1793,5 +1793,40 @@
     "question": "How many miles is it from London to Sydney, Australia, as the crow flies?",
     "answer": "10,553",
     "hint": "It's one of the longest possible flights on Earth — about halfway around the globe."
+  },
+  {
+    "question": "What year did the original Donkey Kong arcade game debut?",
+    "answer": "1981",
+    "hint": "It was released shortly after Pac-Man and starred a character who later became Mario."
+  },
+  {
+    "question": "How many career regular-season touchdown passes did Dan Marino throw in his NFL career?",
+    "answer": "420",
+    "hint": "He held the all-time record for many years before being surpassed in the 2000s."
+  },
+  {
+    "question": "How many feet tall is the Atomium structure in Brussels, Belgium?",
+    "answer": "335",
+    "hint": "It was built for the 1958 World's Fair and is shaped like a magnified iron crystal."
+  },
+  {
+    "question": "How many career NBA regular-season rebounds did Bill Russell accumulate with the Boston Celtics?",
+    "answer": "21,620",
+    "hint": "He won 11 championships and is considered one of the greatest defensive players ever."
+  },
+  {
+    "question": "How many total episodes of 'Curb Your Enthusiasm' aired across all twelve seasons?",
+    "answer": "120",
+    "hint": "The HBO comedy created by and starring Larry David ran for over two decades."
+  },
+  {
+    "question": "How many career grand slam singles titles did Novak Djokovic win in his professional tennis career through the end of 2024?",
+    "answer": "24",
+    "hint": "He surpassed Rafael Nadal and Roger Federer to become the all-time leader in men's grand slams."
+  },
+  {
+    "question": "How many career regular-season goals did Phil Esposito score in the NHL?",
+    "answer": "717",
+    "hint": "He was the first player to score 76 goals in a single NHL season and starred for the Bruins."
   }
 ]

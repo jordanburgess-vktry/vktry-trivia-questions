@@ -13144,7 +13144,223 @@
       "hint": "She originally released a Christian album under her birth name before breaking through with 'I Kissed a Girl.'",
       "difficulty": 3,
       "id": 3520
+    },
+    {
+      "category": "Science",
+      "question": "What is the name of the effect, caused by Earth's rotation, that deflects moving air and water sideways and makes hurricanes spin?",
+      "answer": "Coriolis effect",
+      "hint": "It's why storms in the Northern Hemisphere rotate counterclockwise.",
+      "difficulty": 2,
+      "id": 3521
+    },
+    {
+      "category": "History & Geography",
+      "question": "What city sits at the confluence of the Blue Nile and White Nile rivers?",
+      "answer": "Khartoum",
+      "hint": "It's the capital of Sudan — the two tributaries visibly run side by side before fully merging.",
+      "difficulty": 2,
+      "id": 3522
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What meme format features a close-up of a confused-looking woman gesturing at floating math equations, often used to represent overthinking a simple problem?",
+      "answer": "Math Lady",
+      "hint": "The woman is a character from a Brazilian telenovela — the original clip involved her trying to solve something suspicious.",
+      "difficulty": 3,
+      "id": 3523
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What character in 'Game of Thrones' famously said 'The night is dark and full of terrors' as a religious mantra?",
+      "answer": "Melisandre",
+      "hint": "She is the Red Woman — a priestess devoted to the Lord of Light who follows Stannis Baratheon.",
+      "difficulty": 2,
+      "id": 3524
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What actress played the lead role of Offred in Hulu's 'The Handmaid's Tale', winning an Emmy for the role in 2017?",
+      "answer": "Elisabeth Moss",
+      "hint": "She previously starred in 'Mad Men' as Peggy Olson — a very different kind of oppressive workplace.",
+      "difficulty": 2,
+      "id": 3525
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects a part of your face used for smelling, prying into others' business (as in '___ around'), and the front of an aircraft?",
+      "answer": "Nose",
+      "hint": "One is literal anatomy, one is a verb meaning to snoop, and one is the pointy end of a plane.",
+      "difficulty": 2,
+      "id": 3528
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with K, what word means a small decorative object of little practical value, often displayed on a shelf?",
+      "answer": "Knick-knack",
+      "hint": "Your grandmother's shelf might be full of these: porcelain animals, little figurines, holiday trinkets.",
+      "difficulty": 2,
+      "id": 3531
+    },
+    {
+      "category": "Brands & Business",
+      "question": "What was the real name of the Italian immigrant chef behind the Chef Boyardee canned pasta brand?",
+      "answer": "Hector Boiardi",
+      "hint": "He reportedly catered Woodrow Wilson's wedding reception before building his canned pasta empire.",
+      "difficulty": 3,
+      "id": 3532
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What Japanese style of barbecue has diners grill bite-sized slices of meat, often wagyu, themselves at a tabletop grill?",
+      "answer": "Yakiniku",
+      "hint": "The word literally means 'grilled meat'.",
+      "difficulty": 3,
+      "id": 3533
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What Mexican amphibian can regenerate its heart, eyes, and limbs, and is used extensively in scientific research because of this ability?",
+      "answer": "Axolotl",
+      "hint": "It's a type of salamander that never fully undergoes metamorphosis and spends its whole life in water.",
+      "difficulty": 2,
+      "id": 3534
+    },
+    {
+      "category": "Sports",
+      "question": "What NFL team did Lamar Jackson lead to an AFC Championship Game appearance in the 2023-24 season, the same season he won his second MVP award?",
+      "answer": "Baltimore Ravens",
+      "hint": "The team is named after an Edgar Allan Poe poem, and Poe is buried in the city.",
+      "difficulty": 2,
+      "id": 3535
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What rapper's 2022 album 'Mr. Morale and The Big Steppers' won the Grammy for Best Rap Album and was his first studio release in five years?",
+      "answer": "Kendrick Lamar",
+      "hint": "He also delivered the Super Bowl LIX halftime show in 2025 and had a highly publicized feud with a Toronto rapper.",
+      "difficulty": 2,
+      "id": 3536
+    },
+    {
+      "question": "Finish these lyrics: \"When the curtain's call, it's the last of all, when the lights fade out...\"",
+      "answer": "all the sinners crawl",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Imagine Dragons — Demons",
+      "id": 3538
+    },
+    {
+      "question": "Finish these lyrics: \"Feminist women love Eminem, chicka chicka chicka Slim Shady...\"",
+      "answer": "I'm sick of him",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Eminem — The Real Slim Shady",
+      "id": 3539
+    },
+    {
+      "question": "Finish these lyrics: \"I've created a monster, cause nobody wants to see...\"",
+      "answer": "Marshall no more",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Eminem — Without Me",
+      "id": 3540
+    },
+    {
+      "question": "Finish these lyrics: \"I want your love and I want your...\"",
+      "answer": "revenge",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Lady Gaga — Bad Romance",
+      "id": 3541
+    },
+    {
+      "question": "Finish these lyrics: \"Before I leave, brush my teeth with...\"",
+      "answer": "a bottle of Jack",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Kesha — TiK ToK",
+      "id": 3542
+    },
+    {
+      "question": "Finish these lyrics: \"Been around the world, don't speak the language, but your booty don't need...\"",
+      "answer": "explaining",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Jason Derulo — Talk Dirty",
+      "id": 3543
+    },
+    {
+      "question": "Finish these lyrics: \"Now it's in your dresser with the socks...\"",
+      "answer": "you don't like",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Post Malone — Better Now",
+      "id": 3544
+    },
+    {
+      "question": "Finish these lyrics: \"Boy, I'm tryna meet your mama on a Sunday, then make a lotta love on a...\"",
+      "answer": "Monday",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Ariana Grande — Positions",
+      "id": 3545
+    },
+    {
+      "question": "Finish these lyrics: \"Catch me in the kitchen like a Simmons...\"",
+      "answer": "whipping pastry",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Jay-Z — Empire State of Mind",
+      "id": 3546
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the album 'Thank U, Next,' home to the chart-topping title track and '7 Rings'?",
+      "answer": "Ariana Grande",
+      "hint": "This artist is known for her four-octave vocal range and her signature high ponytail.",
+      "difficulty": 2,
+      "id": 3547
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Old Town Road' before Billy Ray Cyrus joined for the remix that broke Billboard records?",
+      "answer": "Lil Nas X",
+      "hint": "This artist released the song independently on SoundCloud before it went viral on TikTok.",
+      "difficulty": 2,
+      "id": 3548
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the 2004 album 'Confessions,' which included the hits 'Yeah!' and 'Burn'?",
+      "answer": "Usher",
+      "hint": "This Atlanta R&B star was mentored early in his career by L.A. Reid.",
+      "difficulty": 2,
+      "id": 3550
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the 2019 compilation album 'I Used to Know Her,' featuring the single 'Hard Place'?",
+      "answer": "H.E.R.",
+      "hint": "This artist initially kept her identity hidden, performing behind darkened glasses and using only initials.",
+      "difficulty": 3,
+      "id": 3551
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Since U Been Gone,' the 2004 pop-rock anthem from the album 'Breakaway'?",
+      "answer": "Kelly Clarkson",
+      "hint": "This artist was the first winner of American Idol in 2002.",
+      "difficulty": 2,
+      "id": 3552
+    },
+    {
+      "category": "Music",
+      "question": "What artist's real name is Colson Baker, a rapper-turned-pop-punk star known for the 2020 album 'Tickets to My Downfall'?",
+      "answer": "Machine Gun Kelly",
+      "hint": "This artist famously feuded with Eminem and starred in the film 'Bird Box.'",
+      "difficulty": 3,
+      "id": 3553
     }
   ],
-  "updated": "2026-12-03T05:50:25Z"
+  "updated": "2026-12-04T06:33:01Z"
 }
