@@ -13360,7 +13360,184 @@
       "hint": "This artist famously feuded with Eminem and starred in the film 'Bird Box.'",
       "difficulty": 3,
       "id": 3553
+    },
+    {
+      "category": "Science",
+      "question": "What is the name of the phenomenon where supercooled water freezes almost instantly when disturbed?",
+      "answer": "Flash freezing",
+      "hint": "It can happen when you take a bottle of pure water out of a freezer — a tap on the counter triggers it.",
+      "difficulty": 2,
+      "id": 3554
+    },
+    {
+      "category": "Science",
+      "question": "What iron oxide is the most strongly magnetic naturally occurring mineral on Earth?",
+      "answer": "Magnetite",
+      "hint": "Its name basically gives away its property. Lodestone is a naturally magnetized form of it.",
+      "difficulty": 2,
+      "id": 3555
+    },
+    {
+      "category": "History & Geography",
+      "question": "What was the name of the failed 1961 US-backed invasion of Cuba that became a major Cold War embarrassment for President Kennedy?",
+      "answer": "Bay of Pigs",
+      "hint": "The invasion site was an inlet on Cuba's southern coast.",
+      "difficulty": 2,
+      "id": 3557
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What actress won an Emmy for playing Dahmer's neighbor Glenda Cleveland in the 2022 Netflix series 'Dahmer – Monster: The Jeffrey Dahmer Story'?",
+      "answer": "Niecy Nash",
+      "hint": "She is also known for 'Reno 911!' and 'The Rookie: Feds.'",
+      "difficulty": 3,
+      "id": 3560
+    },
+    {
+      "category": "Sports",
+      "question": "What Detroit Tigers pitcher lost a perfect game against the Cleveland Indians on June 2, 2010, when an umpire wrongly called the 27th batter safe?",
+      "answer": "Armando Galarraga",
+      "hint": "Umpire Jim Joyce tearfully apologized to him after seeing the replay.",
+      "difficulty": 3,
+      "id": 3561
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects a type of punch in boxing, a curved tool for catching fish, and something you hang a coat on?",
+      "answer": "Hook",
+      "hint": "One lands on a chin, one catches fish, and one holds your coat.",
+      "difficulty": 2,
+      "id": 3563
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with R, what word means to draw back or retreat from something threatening?",
+      "answer": "Recoil",
+      "hint": "A gun does this after firing; a person does it when startled by a spider.",
+      "difficulty": 2,
+      "id": 3568
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What American author wrote the 1925 novel widely considered the definitive portrait of the Jazz Age, featuring a mysterious millionaire on Long Island?",
+      "answer": "F. Scott Fitzgerald",
+      "hint": "The book's title character throws lavish parties hoping to win back a married woman named Daisy.",
+      "difficulty": 2,
+      "id": 3571
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What term in fashion refers to the practice of wearing high-end luxury pieces mixed with inexpensive, everyday clothing?",
+      "answer": "High-low dressing",
+      "hint": "A blogger might pair a designer handbag with a T-shirt from a fast fashion chain.",
+      "difficulty": 2,
+      "id": 3572
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What character does Tom Hanks voice in the 'Toy Story' franchise?",
+      "answer": "Woody",
+      "hint": "He's a pull-string cowboy doll who struggles with being replaced as a child's favorite toy.",
+      "difficulty": 2,
+      "id": 3573
+    },
+    {
+      "category": "Math",
+      "question": "Roughly how many times does a human heart beat in a year?",
+      "answer": "About 37 million (accept 35–40 million)",
+      "hint": "Start with about 70 beats per minute and multiply up.",
+      "difficulty": 2,
+      "numeric_type": "approximation",
+      "id": 3574
+    },
+    {
+      "question": "Finish these lyrics: \"Strawberry champagne on...\"",
+      "answer": "ice",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Bruno Mars — That's What I Like",
+      "id": 3576
+    },
+    {
+      "question": "Finish these lyrics: \"You see these shackles baby I'm your...\"",
+      "answer": "slave",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Justin Timberlake — SexyBack",
+      "id": 3577
+    },
+    {
+      "question": "Finish these lyrics: \"Holding grudges over love is ancient...\"",
+      "answer": "artifacts",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Gym Class Heroes — Stereo Hearts",
+      "id": 3579
+    },
+    {
+      "question": "Finish these lyrics: \"We're just young dumb and broke but we still got...\"",
+      "answer": "love to give",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Khalid — Young Dumb & Broke",
+      "id": 3580
+    },
+    {
+      "question": "Finish these lyrics: \"Don't wanna be a fool for you, just another player in your...\"",
+      "answer": "game for two",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "NSYNC — Bye Bye Bye",
+      "id": 3581
+    },
+    {
+      "question": "Finish these lyrics: \"Wanna feel the warm breeze, sleep under a...\"",
+      "answer": "palm tree",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Kelly Clarkson — Breakaway",
+      "id": 3582
+    },
+    {
+      "question": "Finish these lyrics: \"I stood for nothing, so I fell for...\"",
+      "answer": "everything",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Katy Perry — Roar",
+      "id": 3583
+    },
+    {
+      "question": "Finish these lyrics: \"Your lipstick stains on the front lobe of my...\"",
+      "answer": "left-side brains",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Train — Hey, Soul Sister",
+      "id": 3584
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the album 'Hollywood's Bleeding,' which included the hit 'Circles'?",
+      "answer": "Post Malone",
+      "hint": "This 2019 album also featured 'Sunflower', his hit duet with Swae Lee.",
+      "difficulty": 2,
+      "id": 3587
+    },
+    {
+      "category": "Music",
+      "question": "What band released the 2001 album 'Morning View,' featuring the hit 'Wish You Were Here'?",
+      "answer": "Incubus",
+      "hint": "The alt-rock band recorded this album in a Malibu beachside house, and 'Wish You Were Here' became one of their signature love songs.",
+      "difficulty": 3,
+      "id": 3589
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Since I Left You,' a 2001 dance-pop crossover hit built almost entirely from samples?",
+      "answer": "The Avalanches",
+      "hint": "This Australian group stitched together hundreds of vinyl samples to create their debut album of the same name.",
+      "difficulty": 3,
+      "id": 3590
     }
   ],
-  "updated": "2026-12-04T06:33:01Z"
+  "updated": "2026-12-06T14:52:07Z"
 }
