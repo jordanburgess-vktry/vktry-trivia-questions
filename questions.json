@@ -13537,7 +13537,175 @@
       "hint": "This Australian group stitched together hundreds of vinyl samples to create their debut album of the same name.",
       "difficulty": 3,
       "id": 3590
+    },
+    {
+      "category": "History & Geography",
+      "question": "What 16th-century Ottoman sultan oversaw the construction of the Suleymaniye Mosque and was known in Europe as 'the Magnificent'?",
+      "answer": "Suleiman",
+      "hint": "He ruled the Ottoman Empire at its peak and was also called 'the Lawgiver' by his own people.",
+      "difficulty": 2,
+      "id": 3591
+    },
+    {
+      "category": "Sports",
+      "question": "What NBA team was Luka Dončić traded to from the Dallas Mavericks in a blockbuster deal in early 2025?",
+      "answer": "Los Angeles Lakers",
+      "hint": "He joined a storied California franchise famous for its purple and gold.",
+      "difficulty": 2,
+      "id": 3596
+    },
+    {
+      "category": "Sports",
+      "question": "What NFL cornerback, known by the nickname 'Sauce,' was drafted fourth overall by the New York Jets in 2022?",
+      "answer": "Ahmad Gardner",
+      "hint": "His surname is also a word for someone who tends plants.",
+      "difficulty": 3,
+      "id": 3597
+    },
+    {
+      "category": "Sports",
+      "question": "What team won the 2024 NBA Championship, ending a 16-year drought for one of the league's most storied franchises?",
+      "answer": "Boston Celtics",
+      "hint": "They beat the Dallas Mavericks in five games to claim their record 18th championship banner.",
+      "difficulty": 2,
+      "id": 3598
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects these things: a punctuation mark at the end of a sentence, a stretch of geological time like the Jurassic, and the billing cycle of a subscription?",
+      "answer": "Period",
+      "hint": "Grammar, history, and billing all share this word.",
+      "difficulty": 2,
+      "id": 3603
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with T, what word means a small decorative knot or bunch of threads used to ornament cushions, curtains, or graduation caps?",
+      "answer": "Tassel",
+      "hint": "You flip one of these to the other side of your cap when you graduate.",
+      "difficulty": 2,
+      "id": 3605
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the term for a group of otters floating together on the water's surface, often holding hands to avoid drifting apart?",
+      "answer": "Raft",
+      "hint": "The group name makes sense when you picture them all floating on the water together.",
+      "difficulty": 2,
+      "id": 3607
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What literary term describes a story that begins in the middle of events, rather than at the chronological beginning?",
+      "answer": "In medias res",
+      "hint": "It's a Latin phrase, used in epic poetry from Homer onward, that translates roughly to 'into the middle of things.'",
+      "difficulty": 3,
+      "id": 3608
+    },
+    {
+      "category": "Arts & Style",
+      "question": "Starting with S, what word describes a Japanese hand-dyeing technique using folding, twisting, and binding to create patterns?",
+      "answer": "Shibori",
+      "hint": "Think of a Japanese textile art — the technique involves resist-dyeing fabric, often with indigo, to produce patterns.",
+      "difficulty": 3,
+      "id": 3609
+    },
+    {
+      "question": "Finish these lyrics: \"Now you've been talking in your sleep, things you...\"",
+      "answer": "never say to me",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Pink — Just Give Me a Reason",
+      "id": 3611
+    },
+    {
+      "question": "Finish these lyrics: \"Like a shortstop pick up e'rything mami hittin, and in no time...\"",
+      "answer": "I better make this friend mine",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Nelly — Dilemma",
+      "id": 3612
+    },
+    {
+      "question": "Finish these lyrics: \"That's my house, I'll disconnect the cable and...\"",
+      "answer": "turn the lights out",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "OutKast — Ms. Jackson",
+      "id": 3613
+    },
+    {
+      "question": "Finish these lyrics: \"I raise my flag and dye my clothes, it's a revolution...\"",
+      "answer": "I suppose",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Imagine Dragons — Radioactive",
+      "id": 3614
+    },
+    {
+      "question": "Finish these lyrics: \"I'll be burnin' rubber, you'll be...\"",
+      "answer": "kissin' my ass",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Pink — Get the Party Started",
+      "id": 3615
+    },
+    {
+      "question": "Finish these lyrics: \"Kids were laughing in my classes while I was...\"",
+      "answer": "scheming for the masses",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Imagine Dragons — Thunder",
+      "id": 3616
+    },
+    {
+      "question": "Finish these lyrics: \"I'm really gonna miss you picking fights and me falling for it...\"",
+      "answer": "screaming that I'm right",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Taylor Swift — We Are Never Ever Getting Back Together",
+      "id": 3618
+    },
+    {
+      "question": "Finish these lyrics: \"We used to be just like twins, so in sync, the same energy, now's a...\"",
+      "answer": "dead battery",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Katy Perry — Hot n Cold",
+      "id": 3619
+    },
+    {
+      "category": "Music",
+      "question": "Who released 'Blurred Lines,' one of the best-selling singles of 2013?",
+      "answer": "Robin Thicke",
+      "hint": "This artist featured Pharrell Williams and T.I. on the track.",
+      "difficulty": 2,
+      "id": 3620
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the album 'Scorpion' in 2018, which featured the hit 'God's Plan'?",
+      "answer": "Drake",
+      "hint": "This Canadian rapper also dropped 'In My Feelings' from the same album.",
+      "difficulty": 2,
+      "id": 3621
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Señorita,' the 2019 duet that topped charts worldwide and was sung by two former collaborators who were dating at the time?",
+      "answer": "Shawn Mendes and Camila Cabello",
+      "hint": "One artist had previously been in Fifth Harmony; the other is a Canadian singer-songwriter.",
+      "difficulty": 2,
+      "id": 3623
+    },
+    {
+      "category": "Music",
+      "question": "Who originally performed 'Jolene' in 1973 before Beyoncé released a country-influenced version on her 2024 album?",
+      "answer": "Dolly Parton",
+      "hint": "This legendary country artist wrote and recorded the song about a red-haired woman she feared was stealing her husband.",
+      "difficulty": 2,
+      "id": 3625
     }
   ],
-  "updated": "2026-12-06T14:52:07Z"
+  "updated": "2026-12-07T17:47:40Z"
 }
