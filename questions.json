@@ -13705,7 +13705,168 @@
       "hint": "This legendary country artist wrote and recorded the song about a red-haired woman she feared was stealing her husband.",
       "difficulty": 2,
       "id": 3625
+    },
+    {
+      "category": "History & Geography",
+      "question": "What European city is built on 118 small islands connected by over 400 bridges, with no roads for cars?",
+      "answer": "Venice",
+      "hint": "It's slowly sinking into the sea at a rate of a few millimeters per year.",
+      "difficulty": 2,
+      "id": 3626
+    },
+    {
+      "category": "Math",
+      "question": "If you multiply all the whole numbers from 1 to 10 together, what do you get?",
+      "answer": "3628800",
+      "hint": "Start from the top: 10 times 9 is 90, times 8 is 720 — keep going.",
+      "difficulty": 3,
+      "numeric_type": "exact",
+      "id": 3629
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects a document that grants an invention's rights, a type of shoe with a glossy finish, and something that is glaringly obvious?",
+      "answer": "Patent",
+      "hint": "One relates to intellectual property, one to leather, and one to plain visibility.",
+      "difficulty": 2,
+      "id": 3633
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with R, what word means the automatic, involuntary response of the body to a stimulus, without conscious thought?",
+      "answer": "Reflex",
+      "hint": "A doctor might test this by tapping below your knee with a small hammer.",
+      "difficulty": 2,
+      "id": 3635
+    },
+    {
+      "category": "Brands & Business",
+      "question": "If Geico's mascot is a gecko, what insurance company's mascot is a white duck that quacks its own brand name?",
+      "answer": "Aflac",
+      "hint": "The duck literally says the brand name in its advertising — which is why the ads write themselves.",
+      "difficulty": 2,
+      "id": 3637
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What large African mammal has a prehensile upper lip it uses like a finger to grab leaves, and is critically endangered?",
+      "answer": "Black rhinoceros",
+      "hint": "Unlike its white cousin, this animal has a pointed, hooked lip rather than a wide square one.",
+      "difficulty": 2,
+      "id": 3638
+    },
+    {
+      "question": "Finish these lyrics: \"Threw a TV out the window of the...\"",
+      "answer": "Montage",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Post Malone — Rockstar",
+      "id": 3640
+    },
+    {
+      "question": "Finish these lyrics: \"You got that James Dean daydream look...\"",
+      "answer": "in your eye",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Taylor Swift — Style",
+      "id": 3641
+    },
+    {
+      "question": "Finish these lyrics: \"Ain't about how fast I get there, ain't about what's waitin' on the...\"",
+      "answer": "other side",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Miley Cyrus — The Climb",
+      "id": 3642
+    },
+    {
+      "question": "Finish these lyrics: \"She acts like summer and walks like...\"",
+      "answer": "rain",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Train — Drops of Jupiter",
+      "id": 3643
+    },
+    {
+      "question": "Finish these lyrics: \"Ain't it easy to ignore trouble when you're living in a...\"",
+      "answer": "bubble",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Paramore — Ain't It Fun",
+      "id": 3644
+    },
+    {
+      "question": "Finish these lyrics: \"Every time I see you everything starts making...\"",
+      "answer": "sense",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Christina Aguilera — Ain't No Other Man",
+      "id": 3645
+    },
+    {
+      "question": "Finish these lyrics: \"I'm so 3008, you so 2000 and...\"",
+      "answer": "late",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "The Black Eyed Peas — Boom Boom Pow",
+      "id": 3646
+    },
+    {
+      "question": "Finish these lyrics: \"I sense it now, the water's getting deep, I try to wash the pain away from...\"",
+      "answer": "me",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Michelle Branch — Everywhere",
+      "id": 3647
+    },
+    {
+      "question": "Finish these lyrics: \"Remember those walls I built, well baby they're tumbling...\"",
+      "answer": "down",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Beyonce — Halo",
+      "id": 3649
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the album 'Speak Now' in 2010, following up her hit album 'Fearless'?",
+      "answer": "Taylor Swift",
+      "hint": "This artist is known for writing her own songs and has since released 'Red,' '1989,' and beyond.",
+      "difficulty": 2,
+      "id": 3650
+    },
+    {
+      "category": "Music",
+      "question": "What band released the 2003 album 'Meteora,' which included the hits 'Numb' and 'Somewhere I Belong'?",
+      "answer": "Linkin Park",
+      "hint": "This nu-metal and rap-rock group was one of the best-selling acts of the early 2000s.",
+      "difficulty": 2,
+      "id": 3652
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Super Bass,' the 2011 hip-hop pop crossover that became her breakout pop hit?",
+      "answer": "Nicki Minaj",
+      "hint": "This Trinidad-born rapper is known for her colorful wigs and alter egos.",
+      "difficulty": 2,
+      "id": 3653
+    },
+    {
+      "category": "Music",
+      "question": "What band featured Hayley Williams as lead vocalist, releasing the 2007 album 'Riot!' with hits like 'Misery Business'?",
+      "answer": "Paramore",
+      "hint": "This pop-rock band from Franklin, Tennessee was a staple of the mid-2000s alternative scene.",
+      "difficulty": 3,
+      "id": 3654
+    },
+    {
+      "category": "Music",
+      "question": "What artist's real name is Rakim Athelaston Mayers, a Harlem-born rapper known for his fashion-forward image and collaborations with Rihanna?",
+      "answer": "ASAP Rocky",
+      "hint": "He's the most famous member of a Harlem hip-hop collective and is Rihanna's partner.",
+      "difficulty": 3,
+      "id": 3655
     }
   ],
-  "updated": "2026-12-07T17:47:40Z"
+  "updated": "2026-12-08T17:24:24Z"
 }
