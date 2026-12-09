@@ -13866,7 +13866,160 @@
       "hint": "He's the most famous member of a Harlem hip-hop collective and is Rihanna's partner.",
       "difficulty": 3,
       "id": 3655
+    },
+    {
+      "category": "Science",
+      "question": "What metal, widely used in semiconductors and LEDs, has a melting point just below body temperature, so it can melt in your hand?",
+      "answer": "Gallium",
+      "hint": "It sits just below aluminium on the periodic table and is named after France's Latin name.",
+      "difficulty": 3,
+      "id": 3656
+    },
+    {
+      "category": "History & Geography",
+      "question": "What narrow body of water separates the Danish island of Zealand from the Swedish region of Scania, and is crossed by a famous bridge-tunnel?",
+      "answer": "Øresund",
+      "hint": "The bridge across it inspired the Scandinavian crime drama 'The Bridge'.",
+      "difficulty": 3,
+      "id": 3657
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What British royal stepped back from senior royal duties in January 2020 and moved to North America with his wife?",
+      "answer": "Prince Harry",
+      "hint": "His 2023 memoir was titled 'Spare'.",
+      "difficulty": 2,
+      "id": 3658
+    },
+    {
+      "category": "Sports",
+      "question": "In Olympic swimming, what stroke must be used for the final leg of an individual medley race?",
+      "answer": "Freestyle",
+      "hint": "The order is butterfly, backstroke, breaststroke, and then this — which almost everyone swims as front crawl.",
+      "difficulty": 2,
+      "id": 3659
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with L, what word means to move with a slow, relaxed, bouncy stride — the way a tall person might walk unhurriedly?",
+      "answer": "Lope",
+      "hint": "Animals like wolves and horses do this when they're moving fast but haven't broken into a full sprint.",
+      "difficulty": 2,
+      "id": 3665
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "What does the 'H' in the acronym HIPAA stand for?",
+      "answer": "Health",
+      "hint": "___ Insurance Portability and Accountability Act — it governs the privacy of medical records in the US.",
+      "difficulty": 2,
+      "id": 3667
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "Approximately how many taste buds does a cow have, compared with roughly 10,000 in a human?",
+      "answer": "About 25,000",
+      "hint": "Herbivores need to detect bitter plants that might be toxic, so cows have far more taste buds than we do.",
+      "difficulty": 3,
+      "numeric_type": "approximation",
+      "id": 3669
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What word describes a poem that spells out a word or message using the first letter of each line?",
+      "answer": "Acrostic",
+      "hint": "Some poets hide a name or dedication in a poem this way — read downward along the left edge.",
+      "difficulty": 2,
+      "id": 3670
+    },
+    {
+      "question": "Finish these lyrics: \"See it started at the park, used to chill at the...\"",
+      "answer": "dark",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Sean Kingston — Beautiful Girls",
+      "id": 3671
+    },
+    {
+      "question": "Finish these lyrics: \"A foxtrot above my head, a sockhop beneath my...\"",
+      "answer": "bed",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Owl City — Fireflies",
+      "id": 3672
+    },
+    {
+      "question": "Finish these lyrics: \"I ain't givin' you one in...\"",
+      "answer": "public",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Doja Cat — Kiss Me More",
+      "id": 3673
+    },
+    {
+      "question": "Finish these lyrics: \"I got passion in my pants and I ain't afraid to...\"",
+      "answer": "show it",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "LMFAO — Sexy and I Know It",
+      "id": 3674
+    },
+    {
+      "question": "Finish these lyrics: \"People keep talking, they can say what they...\"",
+      "answer": "like",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Alicia Keys — No One",
+      "id": 3675
+    },
+    {
+      "question": "Finish these lyrics: \"Sexy, independent, down to spend it type that's...\"",
+      "answer": "gettin' his dough",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Ciara — Goodies",
+      "id": 3677
+    },
+    {
+      "question": "Finish these lyrics: \"I have 'em like Miley Cyrus, clothes off, twerking in their bras and...\"",
+      "answer": "thongs",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Pitbull — Timber",
+      "id": 3679
+    },
+    {
+      "question": "Finish these lyrics: \"If I look hard enough into the setting sun, my love will laugh with me before the...\"",
+      "answer": "morning comes",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "The Rolling Stones — Paint It Black",
+      "id": 3680
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Uptown Funk,' the 2014 funk-pop crossover that spent 14 weeks at number one on the Billboard Hot 100?",
+      "answer": "Mark Ronson featuring Bruno Mars",
+      "hint": "The British producer got top billing, but the Honolulu-born singer stole the show",
+      "difficulty": 2,
+      "id": 3681
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the debut album 'SOUR' in 2021, featuring the hit singles 'drivers license' and 'good 4 u'?",
+      "answer": "Olivia Rodrigo",
+      "hint": "This former Disney Channel star wrote the album largely about a very public breakup",
+      "difficulty": 2,
+      "id": 3682
+    },
+    {
+      "category": "Music",
+      "question": "Which group took 'Lady Marmalade' to number one in the US in 1975, before Christina Aguilera, Lil' Kim, Mýa, and Pink covered it for the Moulin Rouge soundtrack in 2001?",
+      "answer": "LaBelle",
+      "hint": "This group was led by Patti LaBelle, and the song features the French refrain 'Voulez-vous coucher avec moi'.",
+      "difficulty": 3,
+      "id": 3684
     }
   ],
-  "updated": "2026-12-08T17:24:24Z"
+  "updated": "2026-12-09T19:36:43Z"
 }
