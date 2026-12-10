@@ -14019,7 +14019,151 @@
       "hint": "This group was led by Patti LaBelle, and the song features the French refrain 'Voulez-vous coucher avec moi'.",
       "difficulty": 3,
       "id": 3684
+    },
+    {
+      "category": "History & Geography",
+      "question": "What island nation, located in the Indian Ocean, was home to the dodo bird before European sailors wiped it out?",
+      "answer": "Mauritius",
+      "hint": "It lies east of Madagascar.",
+      "difficulty": 2,
+      "id": 3685
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What term describes the internet practice of publicly exposing a person's private information, such as their home address, to cause harassment?",
+      "answer": "Doxxing",
+      "hint": "The name comes from an abbreviation of 'documents.'",
+      "difficulty": 2,
+      "id": 3686
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What 2017 film starring Daniel Kaluuya follows a Black man who discovers a disturbing secret when he visits his white girlfriend's family estate?",
+      "answer": "Get Out",
+      "hint": "Jordan Peele wrote and directed it, winning an Oscar for his screenplay.",
+      "difficulty": 2,
+      "id": 3688
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with G, what word means the sticky substance produced by some plants, used as an adhesive?",
+      "answer": "Gum",
+      "hint": "___ can be found on the inside of an envelope flap or oozing from the bark of a tree.",
+      "difficulty": 2,
+      "id": 3693
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "Starting with T, what is the medical term for the small flap of cartilage on the outside of your ear that partially covers the ear canal?",
+      "answer": "Tragus",
+      "hint": "It's the pointed flap closest to your cheek — a popular spot for ear piercings.",
+      "difficulty": 3,
+      "id": 3698
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the name for the bone in your upper arm that runs from the shoulder to the elbow?",
+      "answer": "Humerus",
+      "hint": "Breaking it is decidedly unfunny — despite what its name might suggest.",
+      "difficulty": 2,
+      "id": 3699
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What photography term describes a portrait taken from the shoulders up, often used by actors and job seekers?",
+      "answer": "Headshot",
+      "hint": "Actors and models include this in their professional portfolios.",
+      "difficulty": 2,
+      "id": 3700
+    },
+    {
+      "question": "Finish these lyrics: \"Any other day I would call, you would say...\"",
+      "answer": "baby how's your day",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Destiny's Child — Say My Name",
+      "id": 3701
+    },
+    {
+      "question": "Finish these lyrics: \"How can I put it, you put me on, I even fell for that...\"",
+      "answer": "stupid love song",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Kelly Clarkson — Since U Been Gone",
+      "id": 3702
+    },
+    {
+      "question": "Finish these lyrics: \"Love game intuition, play the cards with spades to start, and after he's been hooked...\"",
+      "answer": "I'll play the one",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Lady Gaga — Poker Face",
+      "id": 3703
+    },
+    {
+      "question": "Finish these lyrics: \"It's getting late to give you up, I took a sip from...\"",
+      "answer": "a devil's cup",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Britney Spears — Toxic",
+      "id": 3705
+    },
+    {
+      "question": "Finish these lyrics: \"I wouldn't bug him, but he won't stop...\"",
+      "answer": "cheesin'",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Doja Cat — Say So",
+      "id": 3706
+    },
+    {
+      "question": "Finish these lyrics: \"I know that we'll have a ball, if we get down and go out and just...\"",
+      "answer": "loose it all",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "The Black Eyed Peas — I Gotta Feeling",
+      "id": 3707
+    },
+    {
+      "question": "Finish these lyrics: \"Thank you, you made my mind up for me, when you started to...\"",
+      "answer": "ignore me",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Hilary Duff — So Yesterday",
+      "id": 3709
+    },
+    {
+      "question": "Finish these lyrics: \"Tell your boyfriend if he says he's got beef, that I'm a vegetarian and I ain't...\"",
+      "answer": "scared of him",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "3OH!3 — Don't Trust Me",
+      "id": 3710
+    },
+    {
+      "category": "Music",
+      "question": "What band released the album 'A Fever You Can't Sweat Out' in 2005, launching them into pop-punk stardom?",
+      "answer": "Panic! at the Disco",
+      "hint": "The album includes their breakout hit 'I Write Sins Not Tragedies.'",
+      "difficulty": 3,
+      "id": 3711
+    },
+    {
+      "category": "Music",
+      "question": "What Detroit rock duo released the 2003 album 'Elephant'?",
+      "answer": "The White Stripes",
+      "hint": "The album opens with 'Seven Nation Army,' and the duo used a strict red, white and black color scheme.",
+      "difficulty": 3,
+      "id": 3712
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the album 'Future Nostalgia' in 2020, winning the Grammy for Best Pop Vocal Album?",
+      "answer": "Dua Lipa",
+      "hint": "The lead single from that album was called 'Don't Start Now.'",
+      "difficulty": 2,
+      "id": 3713
     }
   ],
-  "updated": "2026-12-09T19:36:43Z"
+  "updated": "2026-12-10T21:35:45Z"
 }
