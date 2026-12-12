@@ -14163,7 +14163,175 @@
       "hint": "The lead single from that album was called 'Don't Start Now.'",
       "difficulty": 2,
       "id": 3713
+    },
+    {
+      "category": "Science",
+      "question": "What phenomenon causes a spinning ball to curve through the air — the same effect that makes a curveball drop in baseball?",
+      "answer": "Magnus effect",
+      "hint": "Named after a 19th-century German physicist who studied rotating cylinders in airflow",
+      "difficulty": 3,
+      "id": 3714
+    },
+    {
+      "category": "History & Geography",
+      "question": "What ancient battle in 490 BC, fought on a coastal plain near Athens, inspired the modern long-distance running event?",
+      "answer": "Battle of Marathon",
+      "hint": "A messenger allegedly ran about 25 miles to deliver news of the Greek victory",
+      "difficulty": 2,
+      "id": 3715
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What 2021 Netflix survival drama, set in a fictional South Korean game show, became the most-watched series in Netflix history at the time of its release?",
+      "answer": "Squid Game",
+      "hint": "Contestants play children's games with deadly stakes to win a massive cash prize",
+      "difficulty": 2,
+      "id": 3716
+    },
+    {
+      "category": "TV & Movies",
+      "question": "In the 'Dark Knight' trilogy, what is the name of the fictional city where Bruce Wayne operates as Batman?",
+      "answer": "Gotham City",
+      "hint": "It is a stand-in for a gritty, crime-ridden American metropolis — often visually modeled on Chicago or New York",
+      "difficulty": 2,
+      "id": 3719
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What long-running animated comedy series features a crude fourth-grader named Eric and his friends in a Colorado mountain town?",
+      "answer": "South Park",
+      "hint": "It premiered in 1997 and is still airing on Comedy Central",
+      "difficulty": 2,
+      "id": 3720
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects a tall wading bird, a machine used in construction to lift heavy loads, and stretching your neck to get a better view?",
+      "answer": "Crane",
+      "hint": "It's also the most famous origami bird",
+      "difficulty": 2,
+      "id": 3723
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the world's largest living fish, a filter-feeding shark that eats mainly plankton?",
+      "answer": "Whale shark",
+      "hint": "Despite its huge size, it poses almost no threat to humans",
+      "difficulty": 2,
+      "id": 3727
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What YouTube personality, known for his high-energy challenge videos and philanthropy, co-led the 2019 Team Trees campaign that raised money to plant 20 million trees?",
+      "answer": "MrBeast",
+      "hint": "His real name is Jimmy Donaldson and he is one of the most-subscribed creators on the platform",
+      "difficulty": 2,
+      "id": 3728
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What actress played the fierce warrior Furiosa in the 2024 prequel film set in the Mad Max universe?",
+      "answer": "Anya Taylor-Joy",
+      "hint": "She previously starred in 'The Queen's Gambit' as a chess prodigy",
+      "difficulty": 2,
+      "id": 3729
+    },
+    {
+      "question": "Finish these lyrics: \"Rather be tied up with calls and not...\"",
+      "answer": "strings",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Ariana Grande — 7 Rings",
+      "id": 3730
+    },
+    {
+      "question": "Finish these lyrics: \"Such a funny thing for me to try to...\"",
+      "answer": "explain",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Beyonce — Crazy in Love",
+      "id": 3731
+    },
+    {
+      "question": "Finish these lyrics: \"Her laugh, her laugh, she hates but I think it's so...\"",
+      "answer": "sexy",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Bruno Mars — Just the Way You Are",
+      "id": 3732
+    },
+    {
+      "question": "Finish these lyrics: \"Can't stop because I love it, hate the way I...\"",
+      "answer": "love you",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Selena Gomez — Come & Get It",
+      "id": 3733
+    },
+    {
+      "question": "Finish these lyrics: \"I still go to Taco Bell, drive through, raw as...\"",
+      "answer": "Hell",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Fergie — Glamorous",
+      "id": 3734
+    },
+    {
+      "question": "Finish these lyrics: \"Gonna get a touchdown, gonna take...\"",
+      "answer": "you out",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Gwen Stefani — Hollaback Girl",
+      "id": 3735
+    },
+    {
+      "question": "Finish these lyrics: \"It can creep up inside you and...\"",
+      "answer": "consume you",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Rihanna — Disturbia",
+      "id": 3736
+    },
+    {
+      "question": "Finish these lyrics: \"Everything that kills me makes me feel...\"",
+      "answer": "alive",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "OneRepublic — Counting Stars",
+      "id": 3738
+    },
+    {
+      "question": "Finish these lyrics: \"So retarded, top charted, ever since the day I...\"",
+      "answer": "started",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Ciara — 1, 2 Step",
+      "id": 3739
+    },
+    {
+      "category": "Music",
+      "question": "Who originally performed 'No Scrubs' in 1999 before many artists covered it in the years that followed?",
+      "answer": "TLC",
+      "hint": "This Atlanta R&B girl group also had the hit 'Waterfalls'",
+      "difficulty": 2,
+      "id": 3740
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Shallow,' the Oscar-winning song from the 2018 film 'A Star Is Born'?",
+      "answer": "Lady Gaga and Bradley Cooper",
+      "hint": "One performer is a pop superstar; the other is best known as an actor and director",
+      "difficulty": 2,
+      "id": 3741
+    },
+    {
+      "category": "Music",
+      "question": "Who originally performed 'Edge of Glory' before it became associated with a 2011 summer pop era?",
+      "answer": "Lady Gaga",
+      "hint": "The track appeared on the album 'Born This Way' and features a saxophone solo by the late Clarence Clemons",
+      "difficulty": 3,
+      "id": 3743
     }
   ],
-  "updated": "2026-12-10T21:35:45Z"
+  "updated": "2026-12-12T21:14:10Z"
 }
