@@ -14331,7 +14331,104 @@
       "hint": "The track appeared on the album 'Born This Way' and features a saxophone solo by the late Clarence Clemons",
       "difficulty": 3,
       "id": 3743
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What term describes the viral online trend of recreating famous artworks using household objects during the 2020 lockdowns?",
+      "answer": "Getty Museum Challenge",
+      "hint": "A Los Angeles museum started it with a simple social media request.",
+      "difficulty": 3,
+      "id": 3744
+    },
+    {
+      "category": "Math",
+      "question": "If you could fold a 0.1 mm thick sheet of paper in half 42 times, roughly how thick would the stack be, in kilometers?",
+      "answer": "About 440,000 km (accept roughly 400,000–450,000)",
+      "hint": "Each fold doubles the thickness, so think exponential, not linear. The answer is more than the distance to the Moon.",
+      "difficulty": 3,
+      "numeric_type": "approximation",
+      "id": 3746
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What American author wrote 'The Old Man and the Sea' and 'A Farewell to Arms', known for his minimalist, iceberg-theory prose style?",
+      "answer": "Hemingway",
+      "hint": "He won the Nobel Prize in 1954 and was famously associated with expatriate life in Paris.",
+      "difficulty": 2,
+      "id": 3752
+    },
+    {
+      "question": "Finish these lyrics: \"Set fires to my forest and you let it...\"",
+      "answer": "burn",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Selena Gomez — Lose You to Love Me",
+      "id": 3753
+    },
+    {
+      "question": "Finish these lyrics: \"Ok now he was close, tried to domesticate...\"",
+      "answer": "you",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Robin Thicke — Blurred Lines",
+      "id": 3755
+    },
+    {
+      "question": "Finish these lyrics: \"How do you give me so much pleasure and cause me so much...\"",
+      "answer": "pain",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Alicia Keys — Fallin'",
+      "id": 3757
+    },
+    {
+      "question": "Finish these lyrics: \"My 'give a ****s' are on...\"",
+      "answer": "vacation",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Sabrina Carpenter — Espresso",
+      "id": 3758
+    },
+    {
+      "question": "Finish these lyrics: \"I can make the bad guys good for a...\"",
+      "answer": "weekend",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Taylor Swift — Blank Space",
+      "id": 3759
+    },
+    {
+      "question": "Finish these lyrics: \"My mommy likes to sing along with me but she won't sing...\"",
+      "answer": "this song",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Billie Eilish — Bad Guy",
+      "id": 3760
+    },
+    {
+      "question": "Finish these lyrics: \"He lost his soul to a woman so...\"",
+      "answer": "heartless",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Kanye West — Heartless",
+      "id": 3761
+    },
+    {
+      "category": "Music",
+      "question": "What singer-songwriter released the EP 'No. 5 Collaborations Project' in 2011 before breaking through worldwide?",
+      "answer": "Ed Sheeran",
+      "hint": "This British singer-songwriter is known for hits like 'Shape of You' and 'Thinking Out Loud'.",
+      "difficulty": 3,
+      "id": 3763
+    },
+    {
+      "category": "Music",
+      "question": "What band featured members Adam Levine, Jesse Carmichael, and Mickey Madden?",
+      "answer": "Maroon 5",
+      "hint": "This LA pop-rock band broke out with 'This Love' and 'She Will Be Loved' in 2004",
+      "difficulty": 2,
+      "id": 3764
     }
   ],
-  "updated": "2026-12-12T21:14:10Z"
+  "updated": "2026-12-13T20:34:18Z"
 }
