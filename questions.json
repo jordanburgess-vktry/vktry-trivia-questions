@@ -14428,7 +14428,192 @@
       "hint": "This LA pop-rock band broke out with 'This Love' and 'She Will Be Loved' in 2004",
       "difficulty": 2,
       "id": 3764
+    },
+    {
+      "category": "History & Geography",
+      "question": "What medieval French teenager claimed divine visions, led armies against English forces, and was burned at the stake at the age of 19?",
+      "answer": "Joan of Arc",
+      "hint": "She was canonized as a saint in 1920, nearly 500 years after her execution.",
+      "difficulty": 2,
+      "id": 3766
+    },
+    {
+      "category": "History & Geography",
+      "question": "What was the name of the ship carrying the Pilgrim colonists that landed at Plymouth Rock in 1620?",
+      "answer": "Mayflower",
+      "hint": "It's also the name of a moving company that borrowed the journey metaphor.",
+      "difficulty": 2,
+      "id": 3767
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What FX drama series, based on James Clavell's novel, won the Emmy for Outstanding Drama Series in 2024 and is set in feudal Japan?",
+      "answer": "Shogun",
+      "hint": "It stars Hiroyuki Sanada and was a critical and ratings phenomenon for FX on Hulu.",
+      "difficulty": 2,
+      "id": 3769
+    },
+    {
+      "category": "Math",
+      "question": "What is the smallest number that is divisible by all digits from 1 to 9?",
+      "answer": "2520",
+      "hint": "It's also divisible by 10, 12, 14, 18, 24, and 28 — think about the least common multiple.",
+      "difficulty": 3,
+      "numeric_type": "exact",
+      "id": 3770
+    },
+    {
+      "category": "Sports",
+      "question": "What baseball team ended a 108-year World Series drought in 2016, defeating the Cleveland Indians in Game 7?",
+      "answer": "Chicago Cubs",
+      "hint": "They play their home games at Wrigley Field, famous for its ivy-covered outfield walls.",
+      "difficulty": 2,
+      "id": 3773
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects a type of snake, a British comedy troupe, and a popular programming language?",
+      "answer": "Python",
+      "hint": "One of these is a large constrictor found in Africa and Asia; another is 'Monty' something.",
+      "difficulty": 2,
+      "id": 3774
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with R, what word can mean both the overthrow of a government and one complete turn around a central point?",
+      "answer": "Revolution",
+      "hint": "It applies equally to toppling regimes and to a planet circling the Sun.",
+      "difficulty": 2,
+      "id": 3777
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with W, what word means to move your hand to and fro as a greeting or signal?",
+      "answer": "Wave",
+      "hint": "You do it to say hello, to signal someone across a room, or to flag down a cab.",
+      "difficulty": 2,
+      "id": 3778
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What Italian pasta, whose name translates to 'little worms,' is a long, thin noodle?",
+      "answer": "Vermicelli",
+      "hint": "It's often used in soups and Asian noodle dishes as well as Italian cuisine.",
+      "difficulty": 3,
+      "id": 3779
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What American painter is known for large-scale drip paintings made by pouring and flinging paint onto a canvas laid on the floor, a style dubbed 'action painting'?",
+      "answer": "Jackson Pollock",
+      "hint": "His most famous works include 'No. 5, 1948' and 'Blue Poles,' and he was a pioneer of Abstract Expressionism.",
+      "difficulty": 2,
+      "id": 3780
+    },
+    {
+      "category": "Sports",
+      "question": "What MLB team plays home games in the Bronx, New York, and has won the most World Series titles in baseball history?",
+      "answer": "New York Yankees",
+      "hint": "They've won 27 World Series championships, the most of any franchise.",
+      "difficulty": 2,
+      "id": 3781
+    },
+    {
+      "question": "Finish these lyrics: \"How the thought of you does things...\"",
+      "answer": "to me",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Nat King Cole — Unforgettable",
+      "id": 3782
+    },
+    {
+      "question": "Finish these lyrics: \"Take control of your mind and...\"",
+      "answer": "meditate",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "The Black Eyed Peas — Where Is the Love?",
+      "id": 3783
+    },
+    {
+      "question": "Finish these lyrics: \"Got all the puppets with their...\"",
+      "answer": "strings up",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Britney Spears — Womanizer",
+      "id": 3784
+    },
+    {
+      "question": "Finish these lyrics: \"I remember you told me that it made you believe in...\"",
+      "answer": "no man no cry",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "NSYNC — It's Gonna Be Me",
+      "id": 3785
+    },
+    {
+      "question": "Finish these lyrics: \"There's only one flo, and one...\"",
+      "answer": "rida",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Flo Rida — Whistle",
+      "id": 3786
+    },
+    {
+      "question": "Finish these lyrics: \"Lean a little bit closer, see that roses really smell like...\"",
+      "answer": "boo-boo",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "OutKast — Roses",
+      "id": 3787
+    },
+    {
+      "question": "Finish these lyrics: \"A little bit dangerous, but baby that's how...\"",
+      "answer": "I want it",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Ariana Grande — Into You",
+      "id": 3788
+    },
+    {
+      "question": "Finish these lyrics: \"Nothing's going to stop me but...\"",
+      "answer": "divine intervention",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Jason Mraz — I'm Yours",
+      "id": 3789
+    },
+    {
+      "question": "Finish these lyrics: \"Kept playing love like it was just...\"",
+      "answer": "a game",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Maroon 5 — This Love",
+      "id": 3790
+    },
+    {
+      "question": "Finish these lyrics: \"I can't stay on your morphine, cause it's making me...\"",
+      "answer": "itch",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Pink — Just Like a Pill",
+      "id": 3791
+    },
+    {
+      "category": "Music",
+      "question": "What band released the album 'Welcome to the Black Parade,' the 2006 emo-rock record featuring the massive title track?",
+      "answer": "My Chemical Romance",
+      "hint": "This New Jersey band broke up in 2013 and reunited in 2019.",
+      "difficulty": 2,
+      "id": 3792
+    },
+    {
+      "category": "Music",
+      "question": "What artist released 'Pink Pony Club,' the campy 2020 pop anthem about leaving home to dance at a West Hollywood club, which later became a mainstream smash?",
+      "answer": "Chappell Roan",
+      "hint": "This Missouri-born artist won the Grammy for Best New Artist in 2025.",
+      "difficulty": 3,
+      "id": 3794
     }
   ],
-  "updated": "2026-12-13T20:34:18Z"
+  "updated": "2026-12-14T23:47:20Z"
 }
