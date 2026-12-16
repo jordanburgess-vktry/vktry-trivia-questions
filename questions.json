@@ -14749,7 +14749,185 @@
       "hint": "This band is also known for their self-titled 1994 debut, often called 'The Blue Album'.",
       "difficulty": 3,
       "id": 3819
+    },
+    {
+      "category": "Science",
+      "question": "What property causes a spinning gyroscope to resist changes to its orientation, keeping it aligned with its original axis?",
+      "answer": "Gyroscopic inertia (rigidity in space) / conservation of angular momentum",
+      "hint": "Aircraft attitude indicators rely on it.",
+      "difficulty": 3,
+      "id": 3820
+    },
+    {
+      "category": "Science",
+      "question": "What phenomenon causes water to climb up a narrow glass tube against gravity?",
+      "answer": "Capillary action",
+      "hint": "It involves both adhesion to the glass and cohesion between water molecules.",
+      "difficulty": 2,
+      "id": 3821
+    },
+    {
+      "category": "History & Geography",
+      "question": "How many marks was the ransom demanded for the release of Richard the Lionheart, a sum of roughly two to three times England's annual income at the time?",
+      "answer": "150,000 marks",
+      "hint": "He was captured by the Duke of Austria on his way back from the Third Crusade.",
+      "difficulty": 3,
+      "numeric_type": "exact",
+      "id": 3822
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What literary series set in a world of witches, daemons, and armored polar bears was adapted into a BBC and HBO series beginning in 2019?",
+      "answer": "His Dark Materials",
+      "hint": "The first book in the trilogy is called 'Northern Lights' in the UK.",
+      "difficulty": 2,
+      "id": 3823
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What author wrote the sprawling fantasy series beginning with 'The Eye of the World', which was eventually adapted into an Amazon Prime Video series?",
+      "answer": "Robert Jordan",
+      "hint": "He died before finishing the series, and Brandon Sanderson completed the final three books.",
+      "difficulty": 3,
+      "id": 3824
+    },
+    {
+      "category": "TV & Movies",
+      "question": "In what film does a washed-up actor dress as a woman to get hired as a nanny for his own children after his wife leaves him?",
+      "answer": "Mrs. Doubtfire",
+      "hint": "Robin Williams stars, and the film was set and shot in San Francisco.",
+      "difficulty": 2,
+      "id": 3826
+    },
+    {
+      "category": "TV & Movies",
+      "question": "In the original 'The Lion King', what is the name of Simba's treacherous uncle who murders his brother to seize the throne?",
+      "answer": "Scar",
+      "hint": "He commands an army of hyenas and sings 'Be Prepared'.",
+      "difficulty": 2,
+      "id": 3827
+    },
+    {
+      "category": "Math",
+      "question": "If you place one grain of rice on the first square of a chessboard and double it on each subsequent square, roughly how many grains would be on the final square?",
+      "answer": "9.2 quintillion",
+      "hint": "The chessboard has 64 squares, and you're raising 2 to the 63rd power for the last one.",
+      "difficulty": 3,
+      "numeric_type": "approximation",
+      "id": 3828
+    },
+    {
+      "category": "Sports",
+      "question": "Which city is home to both the Bengals in the NFL and the Reds in MLB, sharing a riverside stadium district along the Ohio River?",
+      "answer": "Cincinnati",
+      "hint": "It's the third-largest city in Ohio, after Columbus and Cleveland.",
+      "difficulty": 2,
+      "id": 3830
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "What does the 'U' in URL stand for?",
+      "answer": "Uniform",
+      "hint": "___ Resource Locator — it's the technical term for a web address.",
+      "difficulty": 3,
+      "id": 3835
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What Central American fruit, often mistaken for a vegetable, has a large central pit and is the base ingredient of guacamole?",
+      "answer": "Avocado",
+      "hint": "Its name comes from an Aztec word, and it's technically a berry by botanical definition.",
+      "difficulty": 2,
+      "id": 3836
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "Starting with Z, what word describes the striped African grazing animal closely related to horses and donkeys?",
+      "answer": "Zebra",
+      "hint": "Scientists still debate whether it is white with black stripes or black with white stripes.",
+      "difficulty": 2,
+      "id": 3837
+    },
+    {
+      "category": "Arts & Style",
+      "question": "Plié, relevé, and arabesque are all terms from which performance art form?",
+      "answer": "Ballet",
+      "hint": "The vocabulary is entirely French, rooted in the tradition of the Paris Opera.",
+      "difficulty": 2,
+      "id": 3838
+    },
+    {
+      "question": "Finish these lyrics: \"You're 'posed to hold me down, but you're...\"",
+      "answer": "holding me back",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Lizzo — Truth Hurts",
+      "id": 3839
+    },
+    {
+      "question": "Finish these lyrics: \"Cried my tears, three good...\"",
+      "answer": "years",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Beyonce — Single Ladies (Put a Ring on It)",
+      "id": 3840
+    },
+    {
+      "question": "Finish these lyrics: \"Now I'm out here looking like...\"",
+      "answer": "revenge",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Demi Lovato — Sorry Not Sorry",
+      "id": 3841
+    },
+    {
+      "question": "Finish these lyrics: \"I don't wanna fall in love off of...\"",
+      "answer": "subtweets",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Khalid — Location",
+      "id": 3843
+    },
+    {
+      "question": "Finish these lyrics: \"Cause you were Romeo I was a...\"",
+      "answer": "scarlet letter",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Taylor Swift — Love Story",
+      "id": 3845
+    },
+    {
+      "question": "Finish these lyrics: \"But even the sun sets in...\"",
+      "answer": "paradise",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Maroon 5 — Payphone",
+      "id": 3846
+    },
+    {
+      "question": "Finish these lyrics: \"You thought I wouldn't sell without you, sold...\"",
+      "answer": "9 million",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Destiny's Child — Survivor",
+      "id": 3847
+    },
+    {
+      "question": "Finish these lyrics: \"I'm the one at the sail, I'm the master of...\"",
+      "answer": "my sea",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Imagine Dragons — Believer",
+      "id": 3848
+    },
+    {
+      "category": "Music",
+      "question": "What band featuring members Tyler Joseph and Josh Dun released the album 'Blurryface' in 2015?",
+      "answer": "Twenty One Pilots",
+      "hint": "They broke through with the hit 'Stressed Out' from that album.",
+      "difficulty": 2,
+      "id": 3849
     }
   ],
-  "updated": "2026-12-16T01:44:06Z"
+  "updated": "2026-12-16T16:28:49Z"
 }
