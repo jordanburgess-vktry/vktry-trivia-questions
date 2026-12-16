@@ -14613,7 +14613,143 @@
       "hint": "This Missouri-born artist won the Grammy for Best New Artist in 2025.",
       "difficulty": 3,
       "id": 3794
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What New Jersey-set HBO drama series, which ended in 2007, famously cut to black in its final episode mid-scene, sparking nearly two decades of debate?",
+      "answer": "The Sopranos",
+      "hint": "Its lead character was a mob boss who saw a therapist.",
+      "difficulty": 2,
+      "id": 3795
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What actress played the fierce, fashionable editor Miranda Priestly in the 2006 film set in the fashion industry?",
+      "answer": "Meryl Streep",
+      "hint": "Her character was loosely based on Vogue's real-life editor-in-chief.",
+      "difficulty": 2,
+      "id": 3796
+    },
+    {
+      "category": "TV & Movies",
+      "question": "In the animated film Up, what is the name of the dog who can speak through a special collar and loves squirrels?",
+      "answer": "Dug",
+      "hint": "His first word to the heroes is 'I have just met you, and I love you.'",
+      "difficulty": 2,
+      "id": 3797
+    },
+    {
+      "category": "Word Play",
+      "question": "What word means both to brown bread with heat and to raise a glass in someone's honor?",
+      "answer": "Toast",
+      "hint": "One happens in a kitchen with a loaf; the other happens at a dinner party with a glass.",
+      "difficulty": 2,
+      "id": 3800
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects the outer edge of a hat and the point a cup is filled to when it's completely full?",
+      "answer": "Brim",
+      "hint": "It rhymes with 'rim'.",
+      "difficulty": 2,
+      "id": 3801
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What blender company's YouTube channel became famous for the series 'Will It Blend?', in which expensive electronics were routinely destroyed in a blender?",
+      "answer": "Blendtec",
+      "hint": "Its founder Tom Dickson did the blending, and blending an iPhone was one of their biggest hits.",
+      "difficulty": 3,
+      "id": 3805
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What Amazon Prime Video series, set in late-1950s New York City, follows a housewife who secretly pursues a career as a stand-up comedian?",
+      "answer": "The Marvelous Mrs. Maisel",
+      "hint": "It was created by Amy Sherman-Palladino, the same creator as Gilmore Girls.",
+      "difficulty": 2,
+      "id": 3806
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects a card game where the goal is not to exceed a certain number, a type of market where trading is prohibited, and a color that absorbs all visible light?",
+      "answer": "Black",
+      "hint": "One is played in a casino; one is an illegal economy; one is the absence of all color.",
+      "difficulty": 2,
+      "id": 3808
+    },
+    {
+      "question": "Finish these lyrics: \"Take you to every party cause all you wanted to do was...\"",
+      "answer": "dance",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Bruno Mars — When I Was Your Man",
+      "id": 3810
+    },
+    {
+      "question": "Finish these lyrics: \"I'm gonna miss you like a child misses their...\"",
+      "answer": "blanket",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Fergie — Big Girls Don't Cry",
+      "id": 3811
+    },
+    {
+      "question": "Finish these lyrics: \"I waited eight long months she finally set him...\"",
+      "answer": "free",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Paramore — Misery Business",
+      "id": 3812
+    },
+    {
+      "question": "Finish these lyrics: \"You live in the dark boy I cannot...\"",
+      "answer": "pretend",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Lil Nas X — Montero (Call Me by Your Name)",
+      "id": 3813
+    },
+    {
+      "question": "Finish these lyrics: \"I put you high up in the sky and now you're not coming...\"",
+      "answer": "down",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Miley Cyrus — Wrecking Ball",
+      "id": 3814
+    },
+    {
+      "question": "Finish these lyrics: \"Never thought I'd let a rumour ruin my...\"",
+      "answer": "moonlight",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "The Killers — Somebody Told Me",
+      "id": 3815
+    },
+    {
+      "question": "Finish these lyrics: \"I'll never miss a beat I'm lightning on my...\"",
+      "answer": "feet",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Taylor Swift — Shake It Off",
+      "id": 3816
+    },
+    {
+      "question": "Finish these lyrics: \"Jealousy turning saints into the...\"",
+      "answer": "sea",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "The Killers — Mr. Brightside",
+      "id": 3817
+    },
+    {
+      "category": "Music",
+      "question": "What band, fronted by Rivers Cuomo, released the 2001 hit 'Hash Pipe'?",
+      "answer": "Weezer",
+      "hint": "This band is also known for their self-titled 1994 debut, often called 'The Blue Album'.",
+      "difficulty": 3,
+      "id": 3819
     }
   ],
-  "updated": "2026-12-14T23:47:20Z"
+  "updated": "2026-12-16T01:44:06Z"
 }
