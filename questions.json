@@ -14927,7 +14927,119 @@
       "hint": "They broke through with the hit 'Stressed Out' from that album.",
       "difficulty": 2,
       "id": 3849
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What term describes online content deliberately designed to provoke anger or outrage in order to generate maximum shares and comments?",
+      "answer": "Rage bait",
+      "hint": "It's the angrier cousin of clickbait.",
+      "difficulty": 2,
+      "id": 3851
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What actress played the same superhero role in both 'Captain Marvel' and 'The Marvels', also known for her role in the 'Room' drama film?",
+      "answer": "Brie Larson",
+      "hint": "She won the Best Actress Oscar for 'Room' in 2016.",
+      "difficulty": 2,
+      "id": 3852
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What animated series, set in the rival cities of Piltover and Zaun and based on a popular online video game, released its second and final season on Netflix in 2024?",
+      "answer": "Arcane",
+      "hint": "It's set in the League of Legends universe and features sisters Vi and Jinx.",
+      "difficulty": 2,
+      "id": 3853
+    },
+    {
+      "category": "Sports",
+      "question": "In baseball, what term describes a play where the batter hits a home run with all three bases occupied, scoring four runs at once?",
+      "answer": "Grand slam",
+      "hint": "The same phrase is used in tennis when a player wins all four major tournaments in a single year.",
+      "difficulty": 2,
+      "id": 3854
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with F, what word means to flap wings quickly and lightly, or to move with a quick, irregular motion?",
+      "answer": "Flutter",
+      "hint": "Eyelashes can do it, and so can a nervous heart.",
+      "difficulty": 2,
+      "id": 3857
+    },
+    {
+      "question": "Finish these lyrics: \"I'm not the girl I was or used to be, uh, bitch, I might be...\"",
+      "answer": "better",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Lizzo — About Damn Time",
+      "id": 3858
+    },
+    {
+      "question": "Finish these lyrics: \"I made the jokes you tell to her...\"",
+      "answer": "when she's with you",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Olivia Rodrigo — Deja Vu",
+      "id": 3859
+    },
+    {
+      "question": "Finish these lyrics: \"We keep a fade away shot cuz we ballin, it's platinum...\"",
+      "answer": "patron",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Flo Rida — Right Round",
+      "id": 3860
+    },
+    {
+      "question": "Finish these lyrics: \"Should've known you were trouble from the first kiss, had your eyes...\"",
+      "answer": "wide open",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Bruno Mars — Grenade",
+      "id": 3861
+    },
+    {
+      "question": "Finish these lyrics: \"Yes, but what a shame, what a shame, the poor groom's bride is a...\"",
+      "answer": "whore",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Panic! at the Disco — I Write Sins Not Tragedies",
+      "id": 3863
+    },
+    {
+      "question": "Finish these lyrics: \"Trying hard to fill the emptiness, the piece is gone, left the puzzle...\"",
+      "answer": "undone",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Christina Aguilera — Beautiful",
+      "id": 3864
+    },
+    {
+      "question": "Finish these lyrics: \"Hook up your seatbelt, it's time for...\"",
+      "answer": "takeoff",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Destiny's Child — Bootylicious",
+      "id": 3865
+    },
+    {
+      "category": "Music",
+      "question": "What band released the 2004 album 'American Idiot,' a rock opera concept album that produced the hit title track and 'Boulevard of Broken Dreams'?",
+      "answer": "Green Day",
+      "hint": "This California punk-rock trio was fronted by Billie Joe Armstrong.",
+      "difficulty": 2,
+      "id": 3869
+    },
+    {
+      "category": "Music",
+      "question": "What band featured members Justin Hawkins and Dan Hawkins as its creative core, scoring a 2003 UK and US rock crossover hit with 'I Believe in a Thing Called Love'?",
+      "answer": "The Darkness",
+      "hint": "This British glam-rock revival band is known for their falsetto vocals and over-the-top guitar theatrics.",
+      "difficulty": 3,
+      "id": 3870
     }
   ],
-  "updated": "2026-12-16T16:28:49Z"
+  "updated": "2026-12-17T12:03:00Z"
 }

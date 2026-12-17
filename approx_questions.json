@@ -2028,5 +2028,15 @@
     "question": "What year was the original Sonic the Hedgehog video game released for the Sega Genesis?",
     "answer": "1991",
     "hint": "It was released to compete with Nintendo's Mario franchise in the early 1990s."
+  },
+  {
+    "question": "How many career passing yards did Drew Brees accumulate in his NFL career?",
+    "answer": "80,358",
+    "hint": "He held the all-time passing yards record until Tom Brady surpassed him. Think in the range of 70,000 to 90,000."
+  },
+  {
+    "question": "How many career NBA regular-season rebounds did Dennis Rodman accumulate across his career?",
+    "answer": "11,954",
+    "hint": "He won seven straight rebounding titles and is considered one of the greatest rebounders in NBA history. Think in the range of 10,000 to 14,000."
   }
 ]
