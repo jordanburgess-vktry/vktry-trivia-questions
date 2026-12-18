@@ -15039,7 +15039,272 @@
       "hint": "This British glam-rock revival band is known for their falsetto vocals and over-the-top guitar theatrics.",
       "difficulty": 3,
       "id": 3870
+    },
+    {
+      "category": "History & Geography",
+      "question": "What African country has three capital cities — administrative, legislative, and judicial — spread across its territory?",
+      "answer": "South Africa",
+      "hint": "Pretoria, Cape Town, and Bloemfontein each serve a different branch of government.",
+      "difficulty": 2,
+      "id": 3871
+    },
+    {
+      "category": "History & Geography",
+      "question": "What 1920s financial catastrophe is nicknamed 'Black Tuesday,' marking the day US stock markets collapsed and triggered a decade-long depression?",
+      "answer": "Wall Street Crash",
+      "hint": "The month was October, and Tuesday was the worst single day of the collapse.",
+      "difficulty": 2,
+      "id": 3872
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What Scottish actor, known for 'The Good Wife' and the stage musical 'Cabaret', hosts the reality competition 'The Traitors US'?",
+      "answer": "Alan Cumming",
+      "hint": "He presents the show in flamboyant tartan outfits from a Scottish castle.",
+      "difficulty": 2,
+      "id": 3873
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What was the name of the chaotic 2017 luxury music event in the Bahamas, promoted heavily by influencers, that collapsed amid fraud charges against its organizer?",
+      "answer": "Fyre Festival",
+      "hint": "Two separate Netflix and Hulu documentaries covered its spectacular failure.",
+      "difficulty": 2,
+      "id": 3874
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What actress played multiple clone characters in the sci-fi thriller TV series about a group of human clones who discover each other's existence?",
+      "answer": "Tatiana Maslany",
+      "hint": "The BBC America series ran from 2013 to 2017 and she won an Emmy for the role.",
+      "difficulty": 2,
+      "id": 3875
+    },
+    {
+      "category": "Sports",
+      "question": "In baseball, what does it mean when a pitcher throws a perfect game?",
+      "answer": "No batter reaches base",
+      "hint": "It's stricter than a no-hitter — not a single runner can get on base by any means.",
+      "difficulty": 2,
+      "id": 3876
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with U, what word means the final outcome or end result of a situation, especially after a long process?",
+      "answer": "Upshot",
+      "hint": "Journalists use it in phrases like 'the ___ of the investigation was...'",
+      "difficulty": 3,
+      "id": 3877
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the name of the bone that runs along the front of your shin?",
+      "answer": "Tibia",
+      "hint": "It's the larger of the two bones in your lower leg, and you've definitely stubbed it on a coffee table.",
+      "difficulty": 2,
+      "id": 3879
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the term for a group of wolves traveling together?",
+      "answer": "Pack",
+      "hint": "The same word is used for a group of cards, a backpack's contents, and lies.",
+      "difficulty": 2,
+      "id": 3880
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What French actress played the Jewish cinema owner who plots revenge against the Nazis in Quentin Tarantino's 2009 film 'Inglourious Basterds'?",
+      "answer": "Mélanie Laurent",
+      "hint": "Her character, Shosanna, runs a cinema in Paris in the film.",
+      "difficulty": 3,
+      "id": 3881
+    },
+    {
+      "category": "Word Play",
+      "question": "What word sounds like both a dull, persistent pain and a deep longing or desire?",
+      "answer": "Ache",
+      "hint": "One is felt in a sore muscle; the other is felt in the heart.",
+      "difficulty": 2,
+      "id": 3883
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What British actor, famous for his comedy roles, adopted the persona of a flamboyant Austrian fashion journalist named Brüno in a 2009 mockumentary?",
+      "answer": "Sacha Baron Cohen",
+      "hint": "He's also behind Ali G and Borat — all disguise-based satirical characters.",
+      "difficulty": 2,
+      "id": 3886
+    },
+    {
+      "category": "Sports",
+      "question": "In baseball, what do the letters ERA stand for in the key stat used to measure a pitcher's effectiveness?",
+      "answer": "Earned Run Average",
+      "hint": "A lower number is always better — elite starters aim for below 3.00.",
+      "difficulty": 2,
+      "id": 3887
+    },
+    {
+      "category": "Science",
+      "question": "What natural phenomenon occurs when a lunar eclipse causes the Moon to appear reddish-orange due to Earth's atmosphere scattering sunlight?",
+      "answer": "Blood Moon",
+      "hint": "The same atmospheric effect that makes sunsets red gives this eclipse its name.",
+      "difficulty": 2,
+      "id": 3888
+    },
+    {
+      "category": "History & Geography",
+      "question": "What 19th-century famine, triggered by a potato blight, caused roughly one million deaths and drove mass emigration from Ireland?",
+      "answer": "Great Famine (also accept Irish Potato Famine)",
+      "hint": "It lasted from 1845 to 1852, and over a million people emigrated, many to the United States.",
+      "difficulty": 2,
+      "id": 3889
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What viral 2014 social media challenge raised over $115 million for the ALS Association?",
+      "answer": "Ice Bucket Challenge",
+      "hint": "Participants filmed themselves getting drenched and then nominated friends to do the same.",
+      "difficulty": 2,
+      "id": 3890
+    },
+    {
+      "category": "Math",
+      "question": "How many seconds are in one hour?",
+      "answer": "3600",
+      "hint": "Multiply the minutes in an hour by the seconds in a minute.",
+      "difficulty": 2,
+      "numeric_type": "exact",
+      "id": 3891
+    },
+    {
+      "category": "Brands & Business",
+      "question": "What company's mascot is a cartoonish man made entirely of stacked white tires, used to advertise its products since 1898?",
+      "answer": "Michelin",
+      "hint": "The mascot's official name is Bibendum, and he's one of the oldest brand mascots still in use.",
+      "difficulty": 2,
+      "id": 3893
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What type of camera lens, with a short focal length and a broad field of view, is used to capture expansive landscapes or tight interiors?",
+      "answer": "Wide-angle lens",
+      "hint": "It makes rooms look bigger than they are — real estate photographers love it.",
+      "difficulty": 2,
+      "id": 3894
+    },
+    {
+      "category": "Science",
+      "question": "Starting with F, what process describes the splitting of a heavy atomic nucleus into two smaller nuclei, releasing large amounts of energy?",
+      "answer": "Fission",
+      "hint": "It powers nuclear reactors — the opposite process, fusion, powers the Sun.",
+      "difficulty": 2,
+      "id": 3895
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What actress won an Oscar for playing a sharp-tongued divorce lawyer in 'Marriage Story'?",
+      "answer": "Laura Dern",
+      "hint": "She also played paleobotanist Ellie Sattler in 'Jurassic Park.'",
+      "difficulty": 3,
+      "id": 3896
+    },
+    {
+      "category": "Science",
+      "question": "What is the name of the force that opposes the relative motion between two surfaces in contact, causing things to slow down or resist sliding?",
+      "answer": "Friction",
+      "hint": "Without it, you couldn't walk, drive, or write with a pencil.",
+      "difficulty": 2,
+      "id": 3898
+    },
+    {
+      "question": "Finish these lyrics: \"On the rise to the top no led in our...\"",
+      "answer": "zeppelin",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "LMFAO — Party Rock Anthem",
+      "id": 3899
+    },
+    {
+      "question": "Finish these lyrics: \"I was told when I get older all my fears would...\"",
+      "answer": "shrink",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Twenty One Pilots — Stressed Out",
+      "id": 3900
+    },
+    {
+      "question": "Finish these lyrics: \"It's in my head, darling I hope that you'll be here, when I need you the...\"",
+      "answer": "most",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "The Chainsmokers — Don't Let Me Down",
+      "id": 3901
+    },
+    {
+      "question": "Finish these lyrics: \"It's been a long time coming but we done been fell...\"",
+      "answer": "apart",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Usher — Burn",
+      "id": 3902
+    },
+    {
+      "question": "Finish these lyrics: \"You thought that it was special, special, but it was just the...\"",
+      "answer": "sex though",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Post Malone — Circles",
+      "id": 3903
+    },
+    {
+      "question": "Finish these lyrics: \"My life with you means everything so I won't give up that...\"",
+      "answer": "easily",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Daughtry — It's Not Over",
+      "id": 3904
+    },
+    {
+      "question": "Finish these lyrics: \"Pull the sheets right off the corner of the mattress that you stole from your roommate back in...\"",
+      "answer": "Boulder",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "The Chainsmokers — Closer",
+      "id": 3905
+    },
+    {
+      "question": "Finish these lyrics: \"When the routine bites hard and ambitions are...\"",
+      "answer": "low",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Joy Division — Love Will Tear Us Apart",
+      "id": 3907
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'WAP,' the 2020 hip-hop collaboration that broke streaming records in its first week?",
+      "answer": "Cardi B featuring Megan Thee Stallion",
+      "hint": "The music video featured Kylie Jenner in a cameo that sparked significant controversy",
+      "difficulty": 2,
+      "id": 3910
+    },
+    {
+      "category": "Music",
+      "question": "What backing band reunited with Bruce Springsteen for his 2002 post-9/11 album 'The Rising,' which won the Grammy for Best Rock Album?",
+      "answer": "E Street Band",
+      "hint": "Saxophonist Clarence Clemons was one of its most famous members.",
+      "difficulty": 3,
+      "id": 3911
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'Gold Digger,' the 2005 number-one hit that sampled Ray Charles's 'I Got a Woman'?",
+      "answer": "Kanye West featuring Jamie Foxx",
+      "hint": "Jamie Foxx had just played Ray Charles in a biographical film the year before",
+      "difficulty": 3,
+      "id": 3912
     }
   ],
-  "updated": "2026-12-17T12:03:00Z"
+  "updated": "2026-12-18T11:47:07Z"
 }
