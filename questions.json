@@ -15304,7 +15304,167 @@
       "hint": "Jamie Foxx had just played Ray Charles in a biographical film the year before",
       "difficulty": 3,
       "id": 3912
+    },
+    {
+      "category": "History & Geography",
+      "question": "What African country contains a massive inland delta — one of the world's largest — that floods seasonally in the middle of the Kalahari Desert?",
+      "answer": "Botswana",
+      "hint": "The delta is named after the river that feeds it, which flows down from the highlands of Angola",
+      "difficulty": 3,
+      "id": 3913
+    },
+    {
+      "category": "TV & Movies",
+      "question": "In Friends, what is the name of Joey Tribbiani's fictional soap opera alter ego, the character he plays on Days of Our Lives?",
+      "answer": "Dr. Drake Ramoray",
+      "hint": "Joey's career on the show ebbs and flows around this character — he gets written off and later brought back",
+      "difficulty": 3,
+      "id": 3916
+    },
+    {
+      "category": "Sports",
+      "question": "What NBA player won back-to-back Finals MVP awards with the Golden State Warriors in 2017 and 2018?",
+      "answer": "Kevin Durant",
+      "hint": "He joined the Warriors as a free agent after pushing them to seven games with Oklahoma City in the 2016 playoffs",
+      "difficulty": 2,
+      "id": 3917
+    },
+    {
+      "category": "Sports",
+      "question": "What MLB slugger hit 762 career home runs, surpassing Hank Aaron's record, amid widespread controversy over performance-enhancing drugs?",
+      "answer": "Barry Bonds",
+      "hint": "He played his entire career for the Pittsburgh Pirates and San Francisco Giants",
+      "difficulty": 2,
+      "id": 3918
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects a pointed weapon thrown by hand, a tapered fold sewn into a garment, and a quick sudden movement?",
+      "answer": "Dart",
+      "hint": "One is a pub game, one is a sewing term, and one describes how a startled fish moves",
+      "difficulty": 2,
+      "id": 3919
+    },
+    {
+      "category": "Word Play",
+      "question": "What word connects a unit of a ship's speed, something you tie in a rope, and a hard spot in a piece of wood?",
+      "answer": "Knot",
+      "hint": "One measure is nautical, and one you make with shoelaces",
+      "difficulty": 2,
+      "id": 3921
+    },
+    {
+      "category": "Word Play",
+      "question": "What word sounds like both a formal approval from authority and a penalty imposed as punishment?",
+      "answer": "Sanction",
+      "hint": "This word famously means two opposite things — it's one of the classic examples of a contranym",
+      "difficulty": 3,
+      "id": 3922
+    },
+    {
+      "category": "Food & Drink",
+      "question": "Sriracha, Tabasco, and Frank's RedHot are all varieties of what type of condiment?",
+      "answer": "Hot sauce",
+      "hint": "They all share a key ingredient — capsaicin-rich peppers — and a sharp, vinegary heat",
+      "difficulty": 2,
+      "id": 3923
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the name for the outer protective layer of a tree, which serves the same function as skin does in animals?",
+      "answer": "Bark",
+      "hint": "It's also a sound a dog makes — and a type of small sailing vessel",
+      "difficulty": 2,
+      "id": 3924
+    },
+    {
+      "question": "Finish these lyrics: \"Red cups and sweaty bodies everywhere, hands in the air like...\"",
+      "answer": "we don't care",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Miley Cyrus — We Can't Stop",
+      "id": 3928
+    },
+    {
+      "question": "Finish these lyrics: \"You know I dream in colour and do...\"",
+      "answer": "the things I want",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Kelly Clarkson — Stronger (What Doesn't Kill You)",
+      "id": 3929
+    },
+    {
+      "question": "Finish these lyrics: \"You can buy me diamond earrings and deny, but I smell her...\"",
+      "answer": "on your collar",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Meghan Trainor — Lips Are Movin",
+      "id": 3930
+    },
+    {
+      "question": "Finish these lyrics: \"You could be my black Kate Moss tonight, play secretary...\"",
+      "answer": "I'm the boss",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Kanye West — Stronger",
+      "id": 3931
+    },
+    {
+      "question": "Finish these lyrics: \"You know you a star, you can...\"",
+      "answer": "touch the sky",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Lizzo — Good as Hell",
+      "id": 3932
+    },
+    {
+      "question": "Finish these lyrics: \"Want you to take me like a thief in the night, hold me like...\"",
+      "answer": "a pillow",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Rihanna — Only Girl (In the World)",
+      "id": 3933
+    },
+    {
+      "question": "Finish these lyrics: \"Wish I could say thank you to Malcolm, 'cause he was...\"",
+      "answer": "an angel",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Ariana Grande — Thank U, Next",
+      "id": 3934
+    },
+    {
+      "question": "Finish these lyrics: \"At first sight I felt the energy of...\"",
+      "answer": "sun rays",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Rihanna — Diamonds",
+      "id": 3935
+    },
+    {
+      "question": "Finish these lyrics: \"So raise your glass if you are wrong in all...\"",
+      "answer": "the right ways",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Pink — Raise Your Glass",
+      "id": 3936
+    },
+    {
+      "question": "Finish these lyrics: \"We drove to Cali and got drunk on the beach, got a motel and...\"",
+      "answer": "built a fort",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Katy Perry — Teenage Dream",
+      "id": 3937
+    },
+    {
+      "category": "Music",
+      "question": "What band featured members Justin Timberlake, JC Chasez, Chris Kirkpatrick, Joey Fatone, and Lance Bass?",
+      "answer": "*NSYNC",
+      "hint": "This late-90s boy band reunited briefly at the 2023 VMAs.",
+      "difficulty": 2,
+      "id": 3938
     }
   ],
-  "updated": "2026-12-18T11:47:07Z"
+  "updated": "2026-12-19T11:13:12Z"
 }
