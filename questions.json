@@ -15464,7 +15464,144 @@
       "hint": "This late-90s boy band reunited briefly at the 2023 VMAs.",
       "difficulty": 2,
       "id": 3938
+    },
+    {
+      "category": "Science",
+      "question": "What term describes the pressure exerted by a vapor in equilibrium with its liquid, which makes the liquid boil when it equals the surrounding pressure?",
+      "answer": "Vapor pressure",
+      "hint": "When it matches atmospheric pressure, bubbles form throughout the liquid, not just at the surface.",
+      "difficulty": 3,
+      "id": 3939
+    },
+    {
+      "category": "History & Geography",
+      "question": "What Mongol state, stretching from Eastern Europe deep into Central Asia, was founded by Batu, a grandson of Genghis Khan, and had its capital at Sarai on the Volga River?",
+      "answer": "Golden Horde",
+      "hint": "Its rulers collected tribute from Russian princes for over two centuries.",
+      "difficulty": 3,
+      "id": 3940
+    },
+    {
+      "category": "History & Geography",
+      "question": "What short conflict in 1969 between El Salvador and Honduras was sparked by a series of World Cup qualifying matches, earning it a colorful sporting nickname?",
+      "answer": "Football War (also accept Soccer War)",
+      "hint": "It lasted just about 100 hours.",
+      "difficulty": 3,
+      "id": 3941
+    },
+    {
+      "category": "Math",
+      "question": "What number do you get when you multiply the number of sides on a hexagon by the number of sides on an octagon?",
+      "answer": "48",
+      "hint": "One shape has six sides, the other eight.",
+      "difficulty": 2,
+      "numeric_type": "exact",
+      "id": 3943
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with R, what word describes officially canceling a law, which is what happened to the 18th Amendment (Prohibition) in 1933?",
+      "answer": "Repeal",
+      "hint": "The 21st Amendment did this to Prohibition.",
+      "difficulty": 2,
+      "id": 3948
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with W, what three-letter word describes what a happy dog does with its tail?",
+      "answer": "Wag",
+      "hint": "It rhymes with 'bag'.",
+      "difficulty": 2,
+      "id": 3949
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "What does SCUBA stand for — specifically, what does the letter 'C' represent?",
+      "answer": "Contained",
+      "hint": "Self-___ Underwater Breathing Apparatus — it refers to the air supply being carried by the diver.",
+      "difficulty": 3,
+      "id": 3951
+    },
+    {
+      "question": "Finish these lyrics: \"This love will make you levitate, like a bird without a...\"",
+      "answer": "cage",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Katy Perry — Dark Horse",
+      "id": 3953
+    },
+    {
+      "question": "Finish these lyrics: \"Your signals are mixed, you act like a...\"",
+      "answer": "bitch",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Sabrina Carpenter — Feather",
+      "id": 3954
+    },
+    {
+      "question": "Finish these lyrics: \"I know that dress is karma, perfume...\"",
+      "answer": "regret",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Ariana Grande — Problem",
+      "id": 3956
+    },
+    {
+      "question": "Finish these lyrics: \"You'd have to stop the world just to stop the...\"",
+      "answer": "feeling",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Chappell Roan — Good Luck, Babe!",
+      "id": 3958
+    },
+    {
+      "question": "Finish these lyrics: \"Every thing's so wrong and I don't belong, living in your precious...\"",
+      "answer": "memory",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Vanessa Carlton — A Thousand Miles",
+      "id": 3960
+    },
+    {
+      "question": "Finish these lyrics: \"Sometimes it's heaven sent, then we head back to...\"",
+      "answer": "hell again",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "John Legend — Ordinary People",
+      "id": 3961
+    },
+    {
+      "question": "Finish these lyrics: \"The rain is falling on my window pane, but we are hiding in a safer...\"",
+      "answer": "place",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Colbie Caillat — Bubbly",
+      "id": 3962
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'As Long As You Love Me,' the 2012 pop hit by a Canadian teen sensation?",
+      "answer": "Justin Bieber",
+      "hint": "He was discovered by Scooter Braun after posting YouTube videos as a kid",
+      "difficulty": 2,
+      "id": 3963
+    },
+    {
+      "category": "Music",
+      "question": "What sibling trio, launched to fame through Disney, scored a 2008 hit with 'Burnin' Up'?",
+      "answer": "Jonas Brothers",
+      "hint": "They broke up in 2013 and reunited in 2019 with the comeback single 'Sucker'.",
+      "difficulty": 2,
+      "id": 3964
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the 2010 album 'Recovery,' which included the hit 'Not Afraid' and marked a comeback after personal struggles?",
+      "answer": "Eminem",
+      "hint": "He is widely considered one of the best-selling music artists of all time and is from Detroit",
+      "difficulty": 2,
+      "id": 3965
     }
   ],
-  "updated": "2026-12-19T11:13:12Z"
+  "updated": "2026-12-20T11:21:30Z"
 }
