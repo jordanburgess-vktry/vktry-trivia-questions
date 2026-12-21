@@ -15601,7 +15601,135 @@
       "hint": "He is widely considered one of the best-selling music artists of all time and is from Detroit",
       "difficulty": 2,
       "id": 3965
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What actress played Daphne Sullivan, the breezy, secretive wife in Season 2 of HBO's The White Lotus, a role that became a breakout performance for her?",
+      "answer": "Meghann Fahy",
+      "hint": "She previously starred in 'The Bold Type', and her on-screen husband was played by Will Sharpe.",
+      "difficulty": 3,
+      "id": 3968
+    },
+    {
+      "category": "TV & Movies",
+      "question": "In the 'Toy Story' franchise, what is the name of the villainous toy collector who pins down and displays rare toys rather than letting them be played with?",
+      "answer": "Al McWhiggin",
+      "hint": "He runs Al's Toy Barn and is the main antagonist of the second film.",
+      "difficulty": 3,
+      "id": 3969
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What 2001 Ridley Scott film follows two US Army Ranger and Delta Force units trapped in Mogadishu during a botched 1993 mission?",
+      "answer": "Black Hawk Down",
+      "hint": "The title refers to the American military helicopters that were shot down over the city.",
+      "difficulty": 2,
+      "id": 3970
+    },
+    {
+      "category": "Sports",
+      "question": "In baseball, what is it called when a batter swings and misses at three straight pitches and is out?",
+      "answer": "Strikeout",
+      "hint": "It's recorded as a 'K' in the scorebook.",
+      "difficulty": 2,
+      "id": 3974
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What Italian cheese, in its prized water buffalo milk version, is a traditional topping on a Neapolitan pizza Margherita?",
+      "answer": "Mozzarella (mozzarella di bufala)",
+      "hint": "It's white, soft and fresh, and is also used in a caprese salad.",
+      "difficulty": 2,
+      "id": 3979
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What American author wrote the 1951 novel narrated by Holden Caulfield, a teenager expelled from prep school who wanders New York City?",
+      "answer": "J.D. Salinger",
+      "hint": "The author was famously reclusive and the book has been banned from many school libraries.",
+      "difficulty": 2,
+      "id": 3980
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What author wrote the fantasy series featuring the Discworld, a flat world carried on the backs of four elephants standing on a giant turtle?",
+      "answer": "Terry Pratchett",
+      "hint": "He was knighted and also co-wrote 'Good Omens' with Neil Gaiman.",
+      "difficulty": 2,
+      "id": 3981
+    },
+    {
+      "question": "Finish these lyrics: \"I cannot text you with a drink...\"",
+      "answer": "in my hand",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Lady Gaga — Telephone",
+      "id": 3983
+    },
+    {
+      "question": "Finish these lyrics: \"By once or twice I mean maybe a couple...\"",
+      "answer": "a hundred times",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Justin Bieber — Sorry",
+      "id": 3984
+    },
+    {
+      "question": "Finish these lyrics: \"Careful creature made friends...\"",
+      "answer": "with time",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Billie Eilish — Ocean Eyes",
+      "id": 3987
+    },
+    {
+      "question": "Finish these lyrics: \"You are the one thing, one thing...\"",
+      "answer": "I'm living for",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Maroon 5 — Sugar",
+      "id": 3988
+    },
+    {
+      "question": "Finish these lyrics: \"Never ever ever has a lady hit me...\"",
+      "answer": "on the first sight",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Usher — OMG",
+      "id": 3989
+    },
+    {
+      "question": "Finish these lyrics: \"My heroes had the heart to lose their lives...\"",
+      "answer": "out on a limb",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Gnarls Barkley — Crazy",
+      "id": 3990
+    },
+    {
+      "question": "Finish these lyrics: \"You say I'm a kid, my ego is big...\"",
+      "answer": "I don't give a shit",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Maroon 5 — Moves like Jagger",
+      "id": 3991
+    },
+    {
+      "question": "Finish these lyrics: \"Cowboy hat from Gucci, Wrangler...\"",
+      "answer": "on my booty",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Lil Nas X — Old Town Road",
+      "id": 3992
+    },
+    {
+      "category": "Music",
+      "question": "What artist released the 2014 album 'G I R L,' which included the funk-pop hit 'Happy' that dominated charts worldwide?",
+      "answer": "Pharrell Williams",
+      "hint": "He also co-produced hits for artists like Daft Punk and Robin Thicke",
+      "difficulty": 3,
+      "id": 3994
     }
   ],
-  "updated": "2026-12-20T11:21:30Z"
+  "updated": "2026-12-21T13:45:16Z"
 }
