@@ -15729,7 +15729,233 @@
       "hint": "He also co-produced hits for artists like Daft Punk and Robin Thicke",
       "difficulty": 3,
       "id": 3994
+    },
+    {
+      "category": "Science",
+      "question": "What chemical process causes iron to turn reddish-brown when exposed to oxygen and moisture over time?",
+      "answer": "Oxidation (accept rusting or corrosion)",
+      "hint": "The same word describes what happens to a cut apple when left out in the air.",
+      "difficulty": 2,
+      "id": 3996
+    },
+    {
+      "category": "Science",
+      "question": "What principle states that a fluid moving faster exerts less pressure, often used to explain how airplane wings generate lift?",
+      "answer": "Bernoulli's principle (Bernoulli effect)",
+      "hint": "A Swiss mathematician's name is attached to this principle about pressure and fluid speed.",
+      "difficulty": 3,
+      "id": 3997
+    },
+    {
+      "category": "History & Geography",
+      "question": "What 19th-century military blunder involved British cavalry charging directly into Russian artillery at Balaclava, immortalized in a Tennyson poem?",
+      "answer": "Charge of the Light Brigade",
+      "hint": "The poem repeats the phrase 'into the valley of death.'",
+      "difficulty": 2,
+      "id": 3999
+    },
+    {
+      "category": "History & Geography",
+      "question": "Which island in New York Harbor processed more than twelve million immigrants entering the United States between 1892 and 1954?",
+      "answer": "Ellis Island",
+      "hint": "It sits in the shadow of a famous green statue in the same harbor.",
+      "difficulty": 2,
+      "id": 4000
+    },
+    {
+      "category": "History & Geography",
+      "question": "What South American country was the site of the infamous 1978 mass suicide led by Jim Jones, where over 900 Americans died in a jungle settlement?",
+      "answer": "Guyana",
+      "hint": "The settlement where it happened was named after the cult leader himself.",
+      "difficulty": 3,
+      "id": 4001
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What social media platform, launched in 2014, became synonymous with short-form videos set to music before being merged into TikTok in 2018?",
+      "answer": "Musical.ly",
+      "hint": "Many of TikTok's earliest stars built their followings here first.",
+      "difficulty": 3,
+      "id": 4002
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What literary series did Peter Jackson adapt into a film trilogy that swept the Academy Awards in the early 2000s?",
+      "answer": "The Lord of the Rings",
+      "hint": "The author was a British professor whose initials are J.R.R.",
+      "difficulty": 2,
+      "id": 4003
+    },
+    {
+      "category": "TV & Movies",
+      "question": "In the animated film 'Ratatouille,' what is the name of the rat who dreams of becoming a great chef in Paris?",
+      "answer": "Remy",
+      "hint": "He hides under a human cook's hat, pulling his hair to control his movements.",
+      "difficulty": 2,
+      "id": 4004
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What long-running animated series is set in the fictional town of Quahog, Rhode Island, and centers on the Griffin family and their talking dog?",
+      "answer": "Family Guy",
+      "hint": "The dog's name is Brian, and he fancies himself a novelist.",
+      "difficulty": 2,
+      "id": 4005
+    },
+    {
+      "category": "Math",
+      "question": "If you multiply all the whole numbers from 1 through 6 together, what do you get?",
+      "answer": "720",
+      "hint": "Think of it as six steps of multiplication: 1 times 2 times 3, and so on up to 6.",
+      "difficulty": 2,
+      "numeric_type": "exact",
+      "id": 4006
+    },
+    {
+      "category": "Math",
+      "question": "If you start with a single penny on day 1 and double it every day, roughly how many dollars do you have on day 30 alone?",
+      "answer": "About 5.4 million dollars ($5,368,709.12)",
+      "hint": "The answer is well over five million dollars — the last doubling alone is staggering.",
+      "difficulty": 3,
+      "numeric_type": "approximation",
+      "id": 4008
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with J, what word means to move or travel from place to place, especially across difficult terrain, for a long period?",
+      "answer": "Journey",
+      "hint": "A road trip, an expedition, a pilgrimage — this word covers all of them.",
+      "difficulty": 2,
+      "id": 4012
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with L, what word means to sit or lie in a relaxed, lazy way, and is also the name of an airport waiting area?",
+      "answer": "Lounge",
+      "hint": "You might do this on a sofa on a Sunday afternoon.",
+      "difficulty": 2,
+      "id": 4013
+    },
+    {
+      "category": "Brands & Business",
+      "question": "'Good Things Come to Those Who Wait' was a long-running television advertising slogan for which Irish stout brand?",
+      "answer": "Guinness",
+      "hint": "The ads often showed the slow, dramatic pour of a very dark beer into a tall pint glass.",
+      "difficulty": 2,
+      "id": 4015
+    },
+    {
+      "category": "Brands & Business",
+      "question": "What fast food chain's mascot is a bearded colonel in a black string tie and white suit, whose face still appears on the company's logo today?",
+      "answer": "KFC",
+      "hint": "The real man behind the mascot was a founder who didn't start franchising until his sixties.",
+      "difficulty": 2,
+      "id": 4016
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "Starting with C, what is the name for the part of the skull that encloses and protects the brain, made up of eight bones?",
+      "answer": "Cranium",
+      "hint": "It's the dome of the skull, excluding the facial bones.",
+      "difficulty": 3,
+      "id": 4017
+    },
+    {
+      "category": "Arts & Style",
+      "question": "What literary term describes a figure of speech in which a word or phrase is applied to something it does not literally denote, suggesting a resemblance?",
+      "answer": "Metaphor",
+      "hint": "Saying 'the world is a stage' uses this device — no 'like' or 'as' is involved.",
+      "difficulty": 2,
+      "id": 4018
+    },
+    {
+      "question": "Finish these lyrics: \"Just when the taxi man turns on...\"",
+      "answer": "the radio",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Miley Cyrus — Party in the U.S.A.",
+      "id": 4020
+    },
+    {
+      "question": "Finish these lyrics: \"Why'd you throw them stones if you had a...\"",
+      "answer": "wild hair",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Post Malone — I Had Some Help",
+      "id": 4021
+    },
+    {
+      "question": "Finish these lyrics: \"Whatever devil's inside you, don't let him out...\"",
+      "answer": "tonight",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Sabrina Carpenter — Please Please Please",
+      "id": 4022
+    },
+    {
+      "question": "Finish these lyrics: \"From In Living Color to movie scripts to...\"",
+      "answer": "On The Six",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Jennifer Lopez — Jenny from the Block",
+      "id": 4023
+    },
+    {
+      "question": "Finish these lyrics: \"And syncopate my skin to your...\"",
+      "answer": "heart beating",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Selena Gomez — Good for You",
+      "id": 4024
+    },
+    {
+      "question": "Finish these lyrics: \"I know the club close at 3, what's the chance of you...\"",
+      "answer": "rollin wit me",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "T-Pain — Buy U a Drank (Shawty Snappin')",
+      "id": 4025
+    },
+    {
+      "question": "Finish these lyrics: \"Someone took a big L, don't know how that...\"",
+      "answer": "felt",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Post Malone — Sunflower",
+      "id": 4026
+    },
+    {
+      "question": "Finish these lyrics: \"Had a million dollar vibe and a bottle...\"",
+      "answer": "to go",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Flo Rida — Low",
+      "id": 4027
+    },
+    {
+      "question": "Finish these lyrics: \"'Cause to lose all my senses, that is just so...\"",
+      "answer": "typically me",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Britney Spears — Oops!... I Did It Again",
+      "id": 4028
+    },
+    {
+      "question": "Finish these lyrics: \"Just because we check the guns at the door, doesn't mean our brains will change from...\"",
+      "answer": "hand grenades",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Twenty One Pilots — Heathens",
+      "id": 4029
+    },
+    {
+      "category": "Music",
+      "question": "What band featured members Beyoncé Knowles, Kelly Rowland, and Michelle Williams before disbanding in 2006?",
+      "answer": "Destiny's Child",
+      "hint": "They had a massive hit with 'Survivor' in 2001",
+      "difficulty": 2,
+      "id": 4030
     }
   ],
-  "updated": "2026-12-21T13:45:16Z"
+  "updated": "2026-12-22T13:08:12Z"
 }
