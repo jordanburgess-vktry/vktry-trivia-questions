@@ -15955,7 +15955,168 @@
       "hint": "They had a massive hit with 'Survivor' in 2001",
       "difficulty": 2,
       "id": 4030
+    },
+    {
+      "category": "History & Geography",
+      "question": "What Renaissance pope issued a bull in 1493 that divided the newly discovered Americas between Spain and Portugal along a line in the Atlantic?",
+      "answer": "Pope Alexander VI",
+      "hint": "A year later, Spain and Portugal shifted his line westward in the Treaty of Tordesillas.",
+      "difficulty": 3,
+      "id": 4031
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What nickname was given to the economic impact of Taylor Swift's Eras Tour, which economists credited with boosting local economies by hundreds of millions of dollars per city?",
+      "answer": "Swiftonomics",
+      "hint": "It blends her surname with a field studied in universities.",
+      "difficulty": 2,
+      "id": 4032
+    },
+    {
+      "category": "TV & Movies",
+      "question": "In the 'Jurassic Park' franchise, scientists extract dinosaur DNA from mosquitoes preserved inside what substance?",
+      "answer": "Amber",
+      "hint": "It is fossilized tree resin.",
+      "difficulty": 2,
+      "id": 4034
+    },
+    {
+      "category": "TV & Movies",
+      "question": "Who voiced Lumière the candlestick in Disney's 1991 animated film 'Beauty and the Beast'?",
+      "answer": "Jerry Orbach",
+      "hint": "He is better known as Detective Lennie Briscoe from Law & Order.",
+      "difficulty": 3,
+      "id": 4035
+    },
+    {
+      "category": "Math",
+      "question": "If you fold a standard piece of paper in half 10 times, roughly how thick would the stack be in centimeters?",
+      "answer": "About 10 centimeters",
+      "hint": "Each fold doubles the thickness — a single sheet is about 0.01 cm thick.",
+      "difficulty": 2,
+      "numeric_type": "approximation",
+      "id": 4036
+    },
+    {
+      "category": "Sports",
+      "question": "What MLB pitcher was the first to win the Cy Young Award in both the American and National Leagues, finishing his career with 314 wins?",
+      "answer": "Gaylord Perry",
+      "hint": "He was also notoriously suspected of throwing an illegal spitball throughout his career.",
+      "difficulty": 3,
+      "id": 4038
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with W, what word means a deep cut or tear in the surface of something?",
+      "answer": "Wound",
+      "hint": "A doctor might clean and bandage one of these after an accident.",
+      "difficulty": 2,
+      "id": 4041
+    },
+    {
+      "category": "Sports",
+      "question": "In cricket, what term describes a bowler delivering six consecutive balls without the batsman scoring any runs or the bowler conceding extras?",
+      "answer": "Maiden over",
+      "hint": "The word 'maiden' here means untouched or fruitless.",
+      "difficulty": 3,
+      "id": 4044
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What 2023 TikTok trend saw people sip a purple McDonald's birthday drink, then stage mock-horror scenes of themselves collapsing?",
+      "answer": "Grimace Shake",
+      "hint": "The drink was named after a fuzzy purple character from McDonaldland.",
+      "difficulty": 2,
+      "id": 4045
+    },
+    {
+      "question": "Finish these lyrics: \"I'll stare directly at the sun but never in...\"",
+      "answer": "the mirror",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Taylor Swift — Anti-Hero",
+      "id": 4046
+    },
+    {
+      "question": "Finish these lyrics: \"But when I become a star we'll be living...\"",
+      "answer": "so large",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Jason Derulo — Whatcha Say",
+      "id": 4047
+    },
+    {
+      "question": "Finish these lyrics: \"I don't want the world, but I'll take...\"",
+      "answer": "this city",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Chappell Roan — Hot to Go!",
+      "id": 4048
+    },
+    {
+      "question": "Finish these lyrics: \"I'm a sexy mama who knows just how to get...\"",
+      "answer": "what I want",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "The Pussycat Dolls — Buttons",
+      "id": 4049
+    },
+    {
+      "question": "Finish these lyrics: \"Please book me first class to my fancy house in...\"",
+      "answer": "London town",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Gwen Stefani — Rich Girl",
+      "id": 4051
+    },
+    {
+      "question": "Finish these lyrics: \"You know I won't be no stick-figure...\"",
+      "answer": "silicone Barbie doll",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Meghan Trainor — All About That Bass",
+      "id": 4052
+    },
+    {
+      "question": "Finish these lyrics: \"Bruises on your thighs like...\"",
+      "answer": "my fingerprints",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Fall Out Boy — Centuries",
+      "id": 4053
+    },
+    {
+      "question": "Finish these lyrics: \"Rub it in so deep, salt in the wound like...\"",
+      "answer": "you're laughing right at me",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Taylor Swift — Bad Blood",
+      "id": 4054
+    },
+    {
+      "question": "Finish these lyrics: \"I'll ease your mind if you give me the chance I will never...\"",
+      "answer": "make you cry",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Jesse McCartney — Beautiful Soul",
+      "id": 4055
+    },
+    {
+      "category": "Music",
+      "question": "Who performed 'As It Was,' the 2022 record-breaking solo hit that spent 15 weeks at number one in the US?",
+      "answer": "Harry Styles",
+      "hint": "He was previously a member of a famous British boy band",
+      "difficulty": 2,
+      "id": 4056
+    },
+    {
+      "category": "Music",
+      "question": "Who originally performed 'Manic Monday' in 1986 before it became commonly associated with 1980s pop culture, written under the pseudonym Christopher?",
+      "answer": "The Bangles",
+      "hint": "The song was actually written and given to them by Prince",
+      "difficulty": 3,
+      "id": 4057
     }
   ],
-  "updated": "2026-12-22T13:08:12Z"
+  "updated": "2026-12-23T12:51:17Z"
 }
