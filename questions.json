@@ -16116,7 +16116,95 @@
       "hint": "The song was actually written and given to them by Prince",
       "difficulty": 3,
       "id": 4057
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What actor plays the ape leader Caesar through motion capture in the rebooted Planet of the Apes trilogy?",
+      "answer": "Andy Serkis",
+      "hint": "He's also famous for motion-capture roles as Gollum and King Kong — his face rarely appears directly on screen.",
+      "difficulty": 2,
+      "id": 4059
+    },
+    {
+      "category": "TV & Movies",
+      "question": "What actress plays the sharp-tongued, ambitious journalism student Rory Gilmore in the original run of Gilmore Girls?",
+      "answer": "Alexis Bledel",
+      "hint": "She reprised the role in the 2016 Netflix revival, which ended with the long-awaited 'final four words'.",
+      "difficulty": 2,
+      "id": 4061
+    },
+    {
+      "category": "Brands & Business",
+      "question": "What clothing brand, known for its red-tab jeans, has used the slogan 'Go Forth' and is one of the oldest denim brands in the world?",
+      "answer": "Levi's",
+      "hint": "They invented the blue jean in 1873 — originally designed as durable workwear for miners.",
+      "difficulty": 2,
+      "id": 4066
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "Named after a striped African animal, what is the UK term for a pedestrian crossing marked with black-and-white stripes?",
+      "answer": "Zebra crossing",
+      "hint": "One famously features on the cover of the Beatles' Abbey Road album.",
+      "difficulty": 2,
+      "id": 4067
+    },
+    {
+      "question": "Finish these lyrics: \"Trying to find a pigment of truth...\"",
+      "answer": "beneath my skin",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Hilary Duff — Come Clean",
+      "id": 4068
+    },
+    {
+      "question": "Finish these lyrics: \"Say there's another and look right...\"",
+      "answer": "in my eyes",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Justin Bieber — Baby",
+      "id": 4071
+    },
+    {
+      "question": "Finish these lyrics: \"Known to give the color red...\"",
+      "answer": "the blues",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Bruno Mars — 24K Magic",
+      "id": 4072
+    },
+    {
+      "question": "Finish these lyrics: \"All the misery was necessary when we're...\"",
+      "answer": "deep in love",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "The Weeknd — Can't Feel My Face",
+      "id": 4073
+    },
+    {
+      "question": "Finish these lyrics: \"It's my name that's on that...\"",
+      "answer": "jag",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Beyonce — Irreplaceable",
+      "id": 4074
+    },
+    {
+      "question": "Finish these lyrics: \"The way you sold me for parts as you sunk your teeth...\"",
+      "answer": "into me",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Olivia Rodrigo — Vampire",
+      "id": 4076
+    },
+    {
+      "question": "Finish these lyrics: \"I'm such a lady but I'm dancing...\"",
+      "answer": "like a ho",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Fergie — London Bridge",
+      "id": 4077
     }
   ],
-  "updated": "2026-12-23T12:51:17Z"
+  "updated": "2026-12-29T16:14:36Z"
 }
