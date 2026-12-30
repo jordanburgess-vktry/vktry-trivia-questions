@@ -16204,7 +16204,246 @@
       "category": "Music",
       "hint": "Fergie — London Bridge",
       "id": 4077
+    },
+    {
+      "category": "Science",
+      "question": "What element, number 86 on the periodic table, is a radioactive noble gas that can seep into basements and is a leading cause of lung cancer in non-smokers?",
+      "answer": "Radon",
+      "hint": "It forms naturally from the decay of uranium in soil and rock",
+      "difficulty": 2,
+      "id": 4078
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What term, popularized on social media, describes the practice of slowly withdrawing from someone's life by reducing contact gradually rather than ending the relationship directly?",
+      "answer": "Slow fade",
+      "hint": "Unlike ghosting, the person doesn't vanish overnight — they just become less and less present",
+      "difficulty": 2,
+      "id": 4079
+    },
+    {
+      "category": "Pop Culture",
+      "question": "What three-letter internet abbreviation is used to mean happening in the physical world, as opposed to online?",
+      "answer": "IRL (In real life)",
+      "hint": "It contrasts the physical world with the digital or virtual one",
+      "difficulty": 2,
+      "id": 4080
+    },
+    {
+      "category": "Sports",
+      "question": "The Buffalo Bills, Miami Dolphins, New York Jets, and New England Patriots all play in the same NFL division. What is it called?",
+      "answer": "AFC East",
+      "hint": "It's in the American Football Conference and named for a compass direction",
+      "difficulty": 3,
+      "id": 4082
+    },
+    {
+      "category": "Word Play",
+      "question": "Name a word that contains these 3 letters, in this order: J · G · L",
+      "answer": "(open ended)",
+      "hint": "",
+      "difficulty": 2,
+      "open_ended": true,
+      "letters": "JGL",
+      "examples": [
+        "juggle",
+        "jiggle",
+        "joggle"
+      ],
+      "id": 4085
+    },
+    {
+      "category": "Brands & Business",
+      "question": "What Czech cybersecurity company, best known for its antivirus software, shares its name with a nautical command meaning 'stop' or 'desist'?",
+      "answer": "Avast",
+      "hint": "It merged with NortonLifeLock in 2022 to form Gen Digital",
+      "difficulty": 3,
+      "id": 4086
+    },
+    {
+      "category": "Brands & Business",
+      "question": "What global delivery company's logo contains a hidden arrow pointing forward, embedded between two of its letters?",
+      "answer": "FedEx",
+      "hint": "Look at the negative space between the last two letters of the brand name",
+      "difficulty": 2,
+      "id": 4088
+    },
+    {
+      "category": "Brands & Business",
+      "question": "Which insurance brand is famous for its spokesperson 'Flo', a perky woman in a white apron who has appeared in hundreds of TV commercials?",
+      "answer": "Progressive",
+      "hint": "The character Flo has been played by the same actress since 2008, making her one of the longest-running ad characters in US history",
+      "difficulty": 2,
+      "id": 4089
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What ancient fermented condiment, made from fish and salt, was used throughout the Roman Empire much like soy sauce is used in Asia today?",
+      "answer": "Garum",
+      "hint": "Archaeologists have found amphorae of it at Pompeii — it's experiencing a modern revival in high-end restaurants",
+      "difficulty": 3,
+      "id": 4090
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What is the name of the pungent North African chili paste used as a condiment and cooking ingredient, made from roasted peppers and spices?",
+      "answer": "Harissa",
+      "hint": "It's a staple of Tunisian and Moroccan cuisine and has become trendy in Western cooking as an all-purpose heat element",
+      "difficulty": 2,
+      "id": 4091
+    },
+    {
+      "category": "Food & Drink",
+      "question": "Starting with U, what is the Japanese term for the savory, meaty fifth taste that is distinct from sweet, sour, salty, and bitter?",
+      "answer": "Umami",
+      "hint": "It was first identified by Japanese chemist Kikunae Ikeda in 1908 and is associated with glutamates found in foods like parmesan and mushrooms",
+      "difficulty": 2,
+      "id": 4092
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What type of pastry shell, filled with cream or custard and topped with chocolate, shares its name with a French word meaning 'lightning'?",
+      "answer": "Éclair",
+      "hint": "The choux pastry finger is named for the speed at which it's supposedly eaten — flash fast",
+      "difficulty": 2,
+      "id": 4093
+    },
+    {
+      "category": "Food & Drink",
+      "question": "Which Caribbean nation is widely credited as the birthplace of rum, with its sugarcane plantations producing the first distilled molasses-based spirit in the 17th century?",
+      "answer": "Barbados",
+      "hint": "This island nation sits at the easternmost edge of the Caribbean and is also the birthplace of Rihanna",
+      "difficulty": 3,
+      "id": 4094
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "Which animal has the largest eyes of any living creature on Earth, measuring up to 11 inches in diameter?",
+      "answer": "Colossal squid",
+      "hint": "It lives in the deep Southern Ocean around Antarctica and is the heaviest known invertebrate",
+      "difficulty": 3,
+      "id": 4095
+    },
+    {
+      "question": "Finish these lyrics: \"This clock never seemed so...\"",
+      "answer": "alive",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Lifehouse — You and Me",
+      "id": 4097
+    },
+    {
+      "question": "Finish these lyrics: \"And be the one who catches all your...\"",
+      "answer": "tears",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Hoobastank — The Reason",
+      "id": 4098
+    },
+    {
+      "question": "Finish these lyrics: \"Took my life from negative to...\"",
+      "answer": "positive",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Pitbull — Give Me Everything",
+      "id": 4099
+    },
+    {
+      "question": "Finish these lyrics: \"Laughing on a park bench, thinking to...\"",
+      "answer": "myself",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Taylor Swift — You Belong with Me",
+      "id": 4100
+    },
+    {
+      "question": "Finish these lyrics: \"Everybody thinks we're wrong, oh but who are they to...\"",
+      "answer": "judge us",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Marvin Gaye — What's Going On",
+      "id": 4101
+    },
+    {
+      "question": "Finish these lyrics: \"Met her at a...\"",
+      "answer": "beauty salon",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Kanye West — Gold Digger",
+      "id": 4102
+    },
+    {
+      "question": "Finish these lyrics: \"You wouldn't believe if I...\"",
+      "answer": "told ya",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Billie Eilish — Birds of a Feather",
+      "id": 4103
+    },
+    {
+      "question": "Finish these lyrics: \"She rolled my hair and put my lipstick on in the glass of her...\"",
+      "answer": "boudoir",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Lady Gaga — Born This Way",
+      "id": 4104
+    },
+    {
+      "question": "Finish these lyrics: \"I worry that I wasted the best of me on...\"",
+      "answer": "you baby",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "SZA — Good Days",
+      "id": 4105
+    },
+    {
+      "question": "Finish these lyrics: \"Swimming in your world is something...\"",
+      "answer": "spiritual",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Bruno Mars — Locked Out of Heaven",
+      "id": 4106
+    },
+    {
+      "category": "Music",
+      "question": "What 2016 album by Beyoncé included the songs 'Hold Up,' 'Formation,' and 'Sorry,' and was accompanied by a 65-minute HBO film?",
+      "answer": "Lemonade",
+      "hint": "It was released with little warning and explored themes of infidelity and Black womanhood",
+      "difficulty": 2,
+      "id": 4108
+    },
+    {
+      "category": "Music",
+      "question": "What 2019 song by Post Malone featured Ozzy Osbourne and Travis Scott?",
+      "answer": "Take What You Want",
+      "hint": "The song appeared on his album Hollywood's Bleeding",
+      "difficulty": 3,
+      "id": 4110
+    },
+    {
+      "category": "Music",
+      "question": "What 2008 album by Lil Wayne is widely considered one of the greatest rap albums ever made, featuring the songs 'A Milli' and 'Lollipop'?",
+      "answer": "Tha Carter III",
+      "hint": "It sold over one million copies in its first week",
+      "difficulty": 2,
+      "id": 4111
+    },
+    {
+      "category": "Music",
+      "question": "What 2021 debut single by Olivia Rodrigo, about heartbreak, broke Spotify's records for daily streams and spent eight weeks at number one on the Billboard Hot 100?",
+      "answer": "drivers license",
+      "hint": "Its title refers to a document she had just gotten when the song begins",
+      "difficulty": 2,
+      "id": 4112
+    },
+    {
+      "category": "Music",
+      "question": "What 2017 album by Taylor Swift featured the singles 'Look What You Made Me Do,' 'Gorgeous,' and 'End Game,' and marked a darker, edgier, more electronic turn in her sound?",
+      "answer": "Reputation",
+      "hint": "Its lead single's music video featured a snake motif",
+      "difficulty": 2,
+      "id": 4113
     }
   ],
-  "updated": "2026-12-29T16:14:36Z"
+  "updated": "2026-12-30T13:21:36Z"
 }

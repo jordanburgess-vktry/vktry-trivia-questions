@@ -2098,5 +2098,50 @@
     "question": "How many feet long is the main cable of the Golden Gate Bridge?",
     "answer": "7,650",
     "hint": "Each main cable contains thousands of individual wires and stretches from anchorage to anchorage."
+  },
+  {
+    "question": "How many dollars did the original Sony PlayStation cost at its US launch in 1995?",
+    "answer": "299",
+    "hint": "It was competitively priced against the Sega Saturn, which launched at a higher price."
+  },
+  {
+    "question": "How many career NBA regular-season assists did Steve Nash accumulate?",
+    "answer": "10,335",
+    "hint": "He won back-to-back MVP awards running Mike D'Antoni's Phoenix Suns offense in the mid-2000s."
+  },
+  {
+    "question": "What year was the board game Chess believed to have originated in its early form in India?",
+    "answer": "600",
+    "hint": "It developed during the Gupta Empire in India and later spread to Persia and then Europe."
+  },
+  {
+    "question": "How many dollars did the original Nintendo Entertainment System (NES) cost at its US launch in 1985?",
+    "answer": "179",
+    "hint": "It came bundled with a game and a robotic toy called R.O.B. in its deluxe set."
+  },
+  {
+    "question": "What year did the original Game Boy Color launch in North America?",
+    "answer": "1998",
+    "hint": "It was released the same year as The Legend of Zelda: Ocarina of Time on the Nintendo 64."
+  },
+  {
+    "question": "How many worldwide box office dollars did The Matrix (1999) gross in its theatrical release?",
+    "answer": "467,000,000",
+    "hint": "It was a massive sci-fi hit starring Keanu Reeves that spawned two sequels and revolutionized visual effects."
+  },
+  {
+    "question": "How many career passing yards did Joe Namath accumulate in his NFL career, most of it with the New York Jets?",
+    "answer": "27,663",
+    "hint": "Broadway Joe famously guaranteed a Super Bowl III victory before his Jets beat the heavily favored Baltimore Colts."
+  },
+  {
+    "question": "How many feet long was the Space Shuttle's external fuel tank?",
+    "answer": "154",
+    "hint": "The orange external tank was the largest single component of the Space Shuttle stack and fed liquid hydrogen and oxygen to the main engines."
+  },
+  {
+    "question": "How many career regular-season goals did Brendan Shanahan score in the NHL?",
+    "answer": "656",
+    "hint": "He is the only NHL player to score 600 or more goals and accumulate over 2,000 penalty minutes."
   }
 ]
