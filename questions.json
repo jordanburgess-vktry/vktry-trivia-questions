@@ -16443,7 +16443,239 @@
       "hint": "Its lead single's music video featured a snake motif",
       "difficulty": 2,
       "id": 4113
+    },
+    {
+      "category": "History & Geography",
+      "question": "What was the name of the covert U.S. program that brought Nazi scientists to America after World War II to work on rocket and weapons research?",
+      "answer": "Operation Paperclip",
+      "hint": "Wernher von Braun, who later helped design the Saturn V, was among those brought over",
+      "difficulty": 3,
+      "id": 4114
+    },
+    {
+      "category": "Math",
+      "question": "What is the maximum number of Sundays that can fall in a single calendar year?",
+      "answer": "53",
+      "hint": "A year has 52 full weeks plus one or two extra days — it depends on where the year starts",
+      "difficulty": 2,
+      "numeric_type": "exact",
+      "id": 4116
+    },
+    {
+      "category": "Math",
+      "question": "If you buy something for $70, sell it for $80, buy it back for $90, and sell it again for $100, what is your total profit?",
+      "answer": "$20",
+      "hint": "Track each transaction separately — two buys and two sells",
+      "difficulty": 2,
+      "id": 4117
+    },
+    {
+      "category": "Word Play",
+      "question": "What word means both the slow ringing of a bell to mark a death and a fee paid to use a road?",
+      "answer": "Toll",
+      "hint": "One is rung slowly on a bell at a memorial; the other you pay at a booth on the highway",
+      "difficulty": 2,
+      "id": 4119
+    },
+    {
+      "category": "Word Play",
+      "question": "Name a word that contains these 3 letters, in this order: Z · N · G",
+      "answer": "(open ended)",
+      "hint": "",
+      "difficulty": 2,
+      "open_ended": true,
+      "letters": "ZNG",
+      "examples": [
+        "blazing",
+        "buzzing",
+        "gazing"
+      ],
+      "id": 4120
+    },
+    {
+      "category": "Brands & Business",
+      "question": "The 'Swoosh' logo was designed by a graphic design student in 1971 for just $35. What company is it?",
+      "answer": "Nike",
+      "hint": "The student, Carolyn Davidson, later received stock in the company as additional compensation",
+      "difficulty": 2,
+      "id": 4121
+    },
+    {
+      "category": "Brands & Business",
+      "question": "What technology company's name is also a unit of data storage equal to 10 to the 9th power bytes?",
+      "answer": "Gigabyte",
+      "hint": "It's a Taiwanese PC and motherboard manufacturer — look for the brand on gaming hardware",
+      "difficulty": 3,
+      "id": 4122
+    },
+    {
+      "category": "Brands & Business",
+      "question": "What company introduced the world to the QR code, originally designing it in 1994 to track car parts in manufacturing?",
+      "answer": "Denso Wave (accept Denso)",
+      "hint": "It's a subsidiary of Toyota's parts supplier — the code was meant for the automotive industry",
+      "difficulty": 3,
+      "id": 4123
+    },
+    {
+      "category": "Brands & Business",
+      "question": "What hotel chain's loyalty program is called 'Bonvoy'?",
+      "answer": "Marriott",
+      "hint": "It's one of the world's largest hotel companies, headquartered in Bethesda, Maryland",
+      "difficulty": 2,
+      "id": 4124
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What cocktail consists of vodka, coffee liqueur, and Irish cream liqueur, often blended like a milkshake — a close cousin of the White Russian?",
+      "answer": "Mudslide",
+      "hint": "It shares its name with a type of landslide",
+      "difficulty": 3,
+      "id": 4125
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What is the name of the fermented soybean paste that is a cornerstone of Korean cuisine, used in soups, stews, and marinades?",
+      "answer": "Doenjang",
+      "hint": "It's the Korean counterpart to Japanese miso — both are fermented soybean pastes with deep umami flavor",
+      "difficulty": 3,
+      "id": 4126
+    },
+    {
+      "category": "Food & Drink",
+      "question": "What bright red herbal tea, popular in Mexico, Egypt, and West Africa, is called agua de Jamaica in Mexico and karkadé in Egypt?",
+      "answer": "Hibiscus tea",
+      "hint": "It's made by steeping the dried flowers of a tropical plant",
+      "difficulty": 2,
+      "id": 4127
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "What is the name of the bone that forms the back of the heel and is the largest bone in the human foot?",
+      "answer": "Calcaneus",
+      "hint": "When people break their heel bone in a fall from height, this is the bone that fractures",
+      "difficulty": 3,
+      "id": 4128
+    },
+    {
+      "question": "Finish these lyrics: \"But between the drinks and subtle things, the holes in my...\"",
+      "answer": "apologies",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "fun. — We Are Young",
+      "id": 4129
+    },
+    {
+      "question": "Finish these lyrics: \"Said, I only want to die...\"",
+      "answer": "alive",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Ariana Grande — Break Free",
+      "id": 4130
+    },
+    {
+      "question": "Finish these lyrics: \"All my windows still are broken, but I'm standing on my...\"",
+      "answer": "feet",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Demi Lovato — Skyscraper",
+      "id": 4131
+    },
+    {
+      "question": "Finish these lyrics: \"We freak and we're cheap, so play the songs on the...\"",
+      "answer": "stereo",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Katy Perry — California Gurls",
+      "id": 4132
+    },
+    {
+      "question": "Finish these lyrics: \"Cause with your hand in my hand and a pocket full of...\"",
+      "answer": "soul",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Justin Timberlake — Mirrors",
+      "id": 4133
+    },
+    {
+      "question": "Finish these lyrics: \"The world is beating you down, I'm around through every...\"",
+      "answer": "mood",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "John Legend — All of Me",
+      "id": 4134
+    },
+    {
+      "question": "Finish these lyrics: \"I played my part and kept you in the...\"",
+      "answer": "dark",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Backstreet Boys — Shape of My Heart",
+      "id": 4135
+    },
+    {
+      "question": "Finish these lyrics: \"I'm just a notch in your bedpost, but you're just a line in a...\"",
+      "answer": "song",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Fall Out Boy — Sugar, We're Goin Down",
+      "id": 4136
+    },
+    {
+      "question": "Finish these lyrics: \"And driving down the road I get the feeling that I should have been home...\"",
+      "answer": "yesterday",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "John Denver — Take Me Home Country Roads",
+      "id": 4137
+    },
+    {
+      "question": "Finish these lyrics: \"How could we not talk about family when family's all that we...\"",
+      "answer": "got",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Wiz Khalifa — See You Again",
+      "id": 4138
+    },
+    {
+      "category": "Music",
+      "question": "What 2010 hit by Katy Perry featured Snoop Dogg and topped the Billboard Hot 100?",
+      "answer": "California Gurls",
+      "hint": "The music video features candy-themed imagery and Snoop Dogg rapping alongside Katy.",
+      "difficulty": 2,
+      "id": 4139
+    },
+    {
+      "category": "Music",
+      "question": "What 2019 album by Taylor Swift contains the singles 'ME!' and 'You Need to Calm Down'?",
+      "answer": "Lover",
+      "hint": "The album's title track is a romantic waltz-inspired song, and the album cover features pastel rainbow colors.",
+      "difficulty": 2,
+      "id": 4140
+    },
+    {
+      "category": "Music",
+      "question": "What 2021 album by Olivia Rodrigo includes the tracks 'good 4 u' and 'deja vu'?",
+      "answer": "SOUR",
+      "hint": "The album title is printed in all caps and sums up the bittersweet feelings of teenage heartbreak.",
+      "difficulty": 2,
+      "id": 4141
+    },
+    {
+      "category": "Music",
+      "question": "What 2012 album by Bruno Mars contains the hit singles 'Locked Out of Heaven' and 'When I Was Your Man'?",
+      "answer": "Unorthodox Jukebox",
+      "hint": "The album title nods to Bruno's eclectic mix of musical styles ranging from reggae to soul to pop-rock.",
+      "difficulty": 3,
+      "id": 4143
+    },
+    {
+      "category": "Music",
+      "question": "What 2017 Ed Sheeran hit, which opens with the line 'The club isn't the best place to find a lover', spent 12 weeks at number one on the Billboard Hot 100?",
+      "answer": "Shape of You",
+      "hint": "It was a lead single from his album ÷ (Divide), released alongside 'Castle on the Hill'.",
+      "difficulty": 2,
+      "id": 4144
     }
   ],
-  "updated": "2026-12-30T13:21:36Z"
+  "updated": "2026-12-31T13:40:08Z"
 }

@@ -2143,5 +2143,40 @@
     "question": "How many career regular-season goals did Brendan Shanahan score in the NHL?",
     "answer": "656",
     "hint": "He is the only NHL player to score 600 or more goals and accumulate over 2,000 penalty minutes."
+  },
+  {
+    "question": "How many career regular-season points did Mark Messier score in the NHL, placing him third all-time behind Gretzky and Jágr?",
+    "answer": "1,887",
+    "hint": "He won six Stanley Cup championships and is considered one of the greatest leaders in hockey history."
+  },
+  {
+    "question": "How many worldwide box office dollars did Titanic (1997) gross in its 2012 3D re-release alone?",
+    "answer": "343,550,770",
+    "hint": "The re-release was timed to coincide with the 100th anniversary of the ship sinking."
+  },
+  {
+    "question": "What year did the original Street Fighter II arcade game debut?",
+    "answer": "1991",
+    "hint": "It became a massive hit in arcades and was later ported to the Super Nintendo, helping define the fighting game genre."
+  },
+  {
+    "question": "How many feet long is the wingspan of a Concorde supersonic passenger jet?",
+    "answer": "84",
+    "hint": "Its narrow, delta-wing design was quite different from conventional wide-body jets of the era."
+  },
+  {
+    "question": "What year was the original The Legend of Zelda video game released in Japan?",
+    "answer": "1986",
+    "hint": "It launched on the Famicom Disk System in Japan, a year before it arrived in North America."
+  },
+  {
+    "question": "How many career NBA regular-season assists did Oscar Robertson accumulate, the first player ever to average a triple-double for a full season?",
+    "answer": "9,887",
+    "hint": "He played through the 1960s and early 1970s and is considered one of the greatest point guards ever."
+  },
+  {
+    "question": "How many career strikeouts did Don Sutton accumulate in his MLB pitching career?",
+    "answer": "3,574",
+    "hint": "He pitched for the Dodgers for most of his career and was known for remarkable consistency over two decades."
   }
 ]
