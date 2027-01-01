@@ -16675,7 +16675,111 @@
       "hint": "It was a lead single from his album ÷ (Divide), released alongside 'Castle on the Hill'.",
       "difficulty": 2,
       "id": 4144
+    },
+    {
+      "category": "Brands & Business",
+      "question": "The Roomba robotic vacuum cleaner was introduced in 2002 by what company?",
+      "answer": "iRobot",
+      "hint": "The company name is a nod to Isaac Asimov's science fiction",
+      "difficulty": 2,
+      "id": 4150
+    },
+    {
+      "question": "Finish these lyrics: \"So you blast to the left and you sail to the...\"",
+      "answer": "right",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Justin Timberlake — Rock Your Body",
+      "id": 4151
+    },
+    {
+      "question": "Finish these lyrics: \"Somewhere between like Rocky and...\"",
+      "answer": "Cosby",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Macklemore & Ryan Lewis — Can't Hold Us",
+      "id": 4152
+    },
+    {
+      "question": "Finish these lyrics: \"I found a martyr in my bed tonight, she stops my bones from...\"",
+      "answer": "wondering",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "fun. — Some Nights",
+      "id": 4153
+    },
+    {
+      "question": "Finish these lyrics: \"I loved you with a fire red, now it's turning...\"",
+      "answer": "blue",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "OneRepublic — Apologize",
+      "id": 4154
+    },
+    {
+      "question": "Finish these lyrics: \"Coulda sworn I was dreamin', for her I was...\"",
+      "answer": "feenin'",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Akon — Lonely",
+      "id": 4155
+    },
+    {
+      "question": "Finish these lyrics: \"Can't nobody tell me how it's gonna be, nobody gonna make a fool outta...\"",
+      "answer": "me, baby",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Kelly Clarkson — Mr. Know It All",
+      "id": 4156
+    },
+    {
+      "question": "Finish these lyrics: \"Shine a light through an open door, love and life I will...\"",
+      "answer": "divide",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Rihanna — We Found Love",
+      "id": 4157
+    },
+    {
+      "question": "Finish these lyrics: \"It's a long day living in...\"",
+      "answer": "Reseda",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Tom Petty — Free Fallin",
+      "id": 4158
+    },
+    {
+      "question": "Finish these lyrics: \"Well, I should probably warn you, I'll be just fine, no offense to you, don't waste your...\"",
+      "answer": "time",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Pharrell Williams — Happy",
+      "id": 4159
+    },
+    {
+      "category": "Music",
+      "question": "What 2013 Bruno Mars hit features the line 'I should have bought you flowers' and topped the Billboard Hot 100?",
+      "answer": "When I Was Your Man",
+      "hint": "It's a piano ballad about regret",
+      "difficulty": 2,
+      "id": 4161
+    },
+    {
+      "category": "Music",
+      "question": "What Lizzo song, originally released in 2017, went viral and topped the Billboard Hot 100 in 2019?",
+      "answer": "Truth Hurts",
+      "hint": "It starts with the lyric referencing a DNA test",
+      "difficulty": 2,
+      "id": 4163
+    },
+    {
+      "category": "Music",
+      "question": "What 2022 Taylor Swift album made her the first artist to occupy the entire top 10 of the Billboard Hot 100 at once?",
+      "answer": "Midnights",
+      "hint": "Its lead single was 'Anti-Hero'",
+      "difficulty": 2,
+      "id": 4165
     }
   ],
-  "updated": "2026-12-31T13:40:08Z"
+  "updated": "2027-01-01T14:06:47Z"
 }
