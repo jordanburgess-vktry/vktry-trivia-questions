@@ -16779,7 +16779,146 @@
       "hint": "Its lead single was 'Anti-Hero'",
       "difficulty": 2,
       "id": 4165
+    },
+    {
+      "category": "History & Geography",
+      "question": "The Scramble for Africa in the late 1800s carved the continent into European colonies. Which two African nations were never colonized and remained independent throughout that era?",
+      "answer": "Ethiopia and Liberia",
+      "hint": "One repelled an Italian invasion at a famous battle in 1896; the other was founded by freed American slaves.",
+      "difficulty": 3,
+      "id": 4167
+    },
+    {
+      "category": "Math",
+      "question": "If a store marks a jacket up 50% and then puts it on sale for 50% off, what percentage of the original price do you actually pay?",
+      "answer": "75",
+      "hint": "The discount sounds like it cancels out the markup, but the percentages are applied to different prices.",
+      "difficulty": 2,
+      "numeric_type": "exact",
+      "id": 4168
+    },
+    {
+      "category": "Math",
+      "question": "Exactly how many feet are in a mile?",
+      "answer": "5280",
+      "hint": "It's an oddly specific number fixed by English statute in 1593 as eight furlongs: five thousand and a bit more.",
+      "difficulty": 2,
+      "numeric_type": "exact",
+      "id": 4169
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "In text messaging, what does the 'S' at the start of 'SMS' stand for?",
+      "answer": "Short",
+      "hint": "___ Message Service: it refers to the character limit of early text messages.",
+      "difficulty": 2,
+      "id": 4172
+    },
+    {
+      "category": "Acronyms & Terms",
+      "question": "Starting with R, what word means to locate and bring back something, like a dog fetching a thrown ball or a computer accessing stored data?",
+      "answer": "Retrieve",
+      "hint": "A golden ___ is named after its natural talent for doing exactly this with game birds.",
+      "difficulty": 2,
+      "id": 4173
+    },
+    {
+      "category": "Animals & the Body",
+      "question": "Roughly how many taste buds does the average human tongue have?",
+      "answer": "About 10,000",
+      "hint": "They're grouped into papillae — the small bumps you can see on your tongue — and they replace themselves roughly every two weeks.",
+      "difficulty": 2,
+      "numeric_type": "approximation",
+      "id": 4174
+    },
+    {
+      "question": "Finish these lyrics: \"Some dance to remember, some dance to...\"",
+      "answer": "forget",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Eagles — Hotel California",
+      "id": 4175
+    },
+    {
+      "question": "Finish these lyrics: \"Built a home and watched it...\"",
+      "answer": "burn",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Miley Cyrus — Flowers",
+      "id": 4176
+    },
+    {
+      "question": "Finish these lyrics: \"But it's the wrongs that make the words come to...\"",
+      "answer": "life",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Fall Out Boy — Thnks fr th Mmrs",
+      "id": 4177
+    },
+    {
+      "question": "Finish these lyrics: \"You cling to your papers and...\"",
+      "answer": "pens",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Ariana Grande — We Can't Be Friends (Wait for Your Love)",
+      "id": 4178
+    },
+    {
+      "question": "Finish these lyrics: \"A girl like you should never look so...\"",
+      "answer": "blue",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Bruno Mars — Treasure",
+      "id": 4179
+    },
+    {
+      "question": "Finish these lyrics: \"I guess I'll go sit with tomboy, at least I'll know how to...\"",
+      "answer": "hit",
+      "difficulty": 3,
+      "category": "Music",
+      "hint": "Pink — So What",
+      "id": 4180
+    },
+    {
+      "question": "Finish these lyrics: \"Hand me the world on a silver...\"",
+      "answer": "platter",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Alicia Keys — If I Ain't Got You",
+      "id": 4182
+    },
+    {
+      "question": "Finish these lyrics: \"I guess that therapist I found for you, she really...\"",
+      "answer": "helped",
+      "difficulty": 2,
+      "category": "Music",
+      "hint": "Olivia Rodrigo — Good 4 U",
+      "id": 4183
+    },
+    {
+      "category": "Music",
+      "question": "What 2023 hit by Olivia Rodrigo was the lead single from her second album and described an ex who used and manipulated her?",
+      "answer": "vampire",
+      "hint": "The title is a creature of the night known for draining others",
+      "difficulty": 2,
+      "id": 4185
+    },
+    {
+      "category": "Music",
+      "question": "What 2021 hit by Doja Cat featured SZA and appeared on her album 'Planet Her'?",
+      "answer": "Kiss Me More",
+      "hint": "The title is a romantic request with three words",
+      "difficulty": 3,
+      "id": 4186
+    },
+    {
+      "category": "Music",
+      "question": "What 2024 hit by Sabrina Carpenter became a viral summer anthem with the line 'I'm working late, 'cause I'm a singer'?",
+      "answer": "Espresso",
+      "hint": "The title is a type of strong coffee drink",
+      "difficulty": 2,
+      "id": 4187
     }
   ],
-  "updated": "2027-01-01T14:06:47Z"
+  "updated": "2027-01-02T12:47:20Z"
 }
